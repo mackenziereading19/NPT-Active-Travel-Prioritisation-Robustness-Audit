@@ -1,0 +1,6 @@
+scenario_id	community_spearman_score_vs_high_or_very_high_share	community_spearman_score_vs_very_high_share	community_spearman_score_vs_low_or_very_low_share	top5_community_n	top5_route_n	top5_high_or_very_high_route_n	top5_route_weighted_high_share	outside_top5_route_n	outside_top5_high_or_very_high_route_n	outside_top5_route_weighted_high_share	top5_unweighted_mean_community_high_share	outside_top5_unweighted_mean_community_high_share	unweighted_mean_high_share_difference
+S0_BALANCED	0.689223	0.680036	-0.327657	5	324	164	0.506173	92	6	0.065217	0.429364	0.036674	0.392690
+S1_POPULATION_EMPHASIS	0.706542	0.664435	-0.413345	5	342	161	0.470760	74	9	0.121622	0.343650	0.075635	0.268015
+S2_EQUITY_EMPHASIS	0.408368	0.422822	-0.400011	5	261	145	0.555556	155	25	0.161290	0.318114	0.087242	0.230872
+S3_PT_DEFICIT_EMPHASIS	0.502358	0.647177	-0.074076	5	284	155	0.545775	132	15	0.113636	0.313650	0.089271	0.224379
+S4_SAFETY_EMPHASIS	0.478402	0.384275	-0.127505	5	163	91	0.558282	253	79	0.312253	0.293015	0.098650	0.194364

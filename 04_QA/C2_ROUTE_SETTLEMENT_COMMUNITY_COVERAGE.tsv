@@ -1,0 +1,21 @@
+settlement	route_n	classification	candidate_community	direct_community_matches	direct_locality_matches	qualified_locality_matches	top_candidate_1	top_candidate_2	top_candidate_3
+Blaengwrach	2	DIRECT_COMMUNITY_MATCH	Blaengwrach	Blaengwrach	Blaengwrach::Blaengwrach		1.000|Blaengwrach|COMMUNITY|Blaengwrach	0.522|Blaenhonddan|COMMUNITY|Blaenhonddan	0.500|Baglan Bay|COMMUNITY|Baglan Bay
+Brynamman	7	QUALIFIED_LOCALITY_MATCH	Gwaun-Cae-Gurwen			Gwaun-Cae-Gurwen::Lower Brynamman	0.783|Gwaun-Cae-Gurwen|LOCALITY|Lower Brynamman	0.625|Crynant|COMMUNITY|Crynant	0.615|Bryn|COMMUNITY|Bryn
+Bryncoch	18	UNRESOLVED					0.762|Blaenhonddan|LOCALITY|Bryn-Coch North	0.667|Bryn|COMMUNITY|Bryn	0.556|Briton Ferry|LOCALITY|Brynhyfryd
+Cilfrew	7	DIRECT_LOCALITY_MATCH	Blaenhonddan		Blaenhonddan::Cilfrew		1.000|Blaenhonddan|LOCALITY|Cilfrew	0.471|Cilybebyll|COMMUNITY|Cilybebyll	0.462|Neath|LOCALITY|Castle
+Croeserw	4	UNRESOLVED					0.640|Gwynfi and Croeserw|COMMUNITY|Gwynfi and Croeserw	0.533|Blaenhonddan|LOCALITY|Cilfrew	0.500|Resolven|COMMUNITY|Resolven
+Crynant	3	DIRECT_COMMUNITY_MATCH	Crynant	Crynant	Crynant::Crynant		1.000|Crynant|COMMUNITY|Crynant	0.800|Neath|LOCALITY|Crynallt	0.545|Bryn|COMMUNITY|Bryn
+Cwmafan	15	UNRESOLVED					0.714|Cwmavon|COMMUNITY|Cwmavon	0.471|Coedffranc|COMMUNITY|Coedffranc	0.462|Margam|COMMUNITY|Margam
+Cwmavon	1	DIRECT_COMMUNITY_MATCH	Cwmavon	Cwmavon	Cwmavon::Cwmavon		1.000|Cwmavon|COMMUNITY|Cwmavon	0.571|Gwaun-Cae-Gurwen|LOCALITY|Cwmgors	0.533|Blaenhonddan|LOCALITY|Cadoxton
+Cymmer	5	DIRECT_LOCALITY_MATCH	Cymer and Glyncorrwg		Cymer and Glyncorrwg::Cymmer		1.000|Cymer and Glyncorrwg|LOCALITY|Cymmer	0.462|Gwaun-Cae-Gurwen|LOCALITY|Cwmgors	0.462|Glynneath|LOCALITY|Central
+Glynneath	7	DIRECT_COMMUNITY_MATCH	Glynneath	Glynneath			1.000|Glynneath|COMMUNITY|Glynneath	0.714|Neath|COMMUNITY|Neath	0.500|Pelenna|COMMUNITY|Pelenna
+Gwaun Cae Gurwen	6	DIRECT_COMMUNITY_MATCH	Gwaun-Cae-Gurwen	Gwaun-Cae-Gurwen	Gwaun-Cae-Gurwen::Gwaun-Cae-Gurwen		1.000|Gwaun-Cae-Gurwen|COMMUNITY|Gwaun-Cae-Gurwen	0.516|Gwynfi and Croeserw|COMMUNITY|Gwynfi and Croeserw	0.417|Resolven|LOCALITY|Abergarwed
+Gwaun-Cae-Gurwen	1	DIRECT_COMMUNITY_MATCH	Gwaun-Cae-Gurwen	Gwaun-Cae-Gurwen	Gwaun-Cae-Gurwen::Gwaun-Cae-Gurwen		1.000|Gwaun-Cae-Gurwen|COMMUNITY|Gwaun-Cae-Gurwen	0.516|Gwynfi and Croeserw|COMMUNITY|Gwynfi and Croeserw	0.417|Resolven|LOCALITY|Abergarwed
+Margam	1	DIRECT_COMMUNITY_MATCH	Margam	Margam	Margam::Margam		1.000|Margam|COMMUNITY|Margam	0.706|Margam Moors|COMMUNITY|Margam Moors	0.500|Resolven|LOCALITY|Abergarwed
+Neath	126	DIRECT_COMMUNITY_MATCH	Neath	Neath			1.000|Neath|COMMUNITY|Neath	0.714|Glynneath|COMMUNITY|Glynneath	0.600|Coedffranc|LOCALITY|North
+Pontardawe	40	DIRECT_COMMUNITY_MATCH	Pontardawe	Pontardawe	Pontardawe::Pontardawe		1.000|Pontardawe|COMMUNITY|Pontardawe	0.636|Pelenna|LOCALITY|Pont-rhyd-y-fen	0.476|Cwmllynfell|LOCALITY|Penrhiw Fawr
+Port Talbot	119	DIRECT_COMMUNITY_MATCH	Port Talbot	Port Talbot	Port Talbot::Port Talbot		1.000|Port Talbot|COMMUNITY|Port Talbot	0.444|Neath|LOCALITY|Crynallt	0.435|Glynneath|LOCALITY|West Central
+Resolven	11	DIRECT_COMMUNITY_MATCH	Resolven	Resolven			1.000|Resolven|COMMUNITY|Resolven	0.533|Pelenna|COMMUNITY|Pelenna	0.444|Neath|LOCALITY|Cefn Saeson
+Seven Sisters	6	DIRECT_COMMUNITY_MATCH	Seven Sisters	Seven Sisters	Seven Sisters::Seven Sisters		1.000|Seven Sisters|COMMUNITY|Seven Sisters	0.519|Resolven|LOCALITY|Resolven South	0.435|Glynneath|LOCALITY|West Central
+Skewen	32	UNRESOLVED					0.462|Pelenna|COMMUNITY|Pelenna	0.462|Cilybebyll|LOCALITY|Allt-wen	0.444|Seven Sisters|COMMUNITY|Seven Sisters
+Tonna	5	DIRECT_COMMUNITY_MATCH	Tonna	Tonna	Tonna::Tonna		1.000|Tonna|COMMUNITY|Tonna	0.667|Pelenna|LOCALITY|Tonmawr	0.500|Onllwyn|COMMUNITY|Onllwyn

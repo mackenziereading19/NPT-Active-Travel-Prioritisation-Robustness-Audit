@@ -1,0 +1,21 @@
+route_settlement,route_n,community,mapping_basis,evidence_note
+Blaengwrach,2,Blaengwrach,DIRECT_COMMUNITY_MATCH,Derived directly from frozen official community/locality attributes
+Brynamman,7,Gwaun-Cae-Gurwen,QUALIFIED_LOCALITY_MATCH,Derived directly from frozen official community/locality attributes
+Bryncoch,18,Blaenhonddan,OFFICIAL_LOCALITY_FAMILY,Community layer name field lists Bryn-Coch North and Bryn-Coch South within Blaenhonddan
+Cilfrew,7,Blaenhonddan,DIRECT_LOCALITY_MATCH,Derived directly from frozen official community/locality attributes
+Croeserw,4,Gwynfi and Croeserw,OFFICIAL_COMPOUND_COMMUNITY_NAME,Route settlement is an explicit component of the official community name Gwynfi and Croeserw
+Crynant,3,Crynant,DIRECT_COMMUNITY_MATCH,Derived directly from frozen official community/locality attributes
+Cwmafan,15,Cwmavon,OFFICIAL_ORTHOGRAPHIC_BILINGUAL_EQUIVALENCE,"NPT sources use Cwmafan and Cwmavon for the same locality, including Cwmafan routes/stops with Cwmavon Garage"
+Cwmavon,1,Cwmavon,DIRECT_COMMUNITY_MATCH,Derived directly from frozen official community/locality attributes
+Cymmer,5,Cymer and Glyncorrwg,DIRECT_LOCALITY_MATCH,Derived directly from frozen official community/locality attributes
+Glynneath,7,Glynneath,DIRECT_COMMUNITY_MATCH,Derived directly from frozen official community/locality attributes
+Gwaun Cae Gurwen,6,Gwaun-Cae-Gurwen,DIRECT_COMMUNITY_MATCH,Derived directly from frozen official community/locality attributes
+Gwaun-Cae-Gurwen,1,Gwaun-Cae-Gurwen,DIRECT_COMMUNITY_MATCH,Derived directly from frozen official community/locality attributes
+Margam,1,Margam,DIRECT_COMMUNITY_MATCH,Derived directly from frozen official community/locality attributes
+Neath,126,Neath,DIRECT_COMMUNITY_MATCH,Derived directly from frozen official community/locality attributes
+Pontardawe,40,Pontardawe,DIRECT_COMMUNITY_MATCH,Derived directly from frozen official community/locality attributes
+Port Talbot,119,Port Talbot,DIRECT_COMMUNITY_MATCH,Derived directly from frozen official community/locality attributes
+Resolven,11,Resolven,DIRECT_COMMUNITY_MATCH,Derived directly from frozen official community/locality attributes
+Seven Sisters,6,Seven Sisters,DIRECT_COMMUNITY_MATCH,Derived directly from frozen official community/locality attributes
+Skewen,32,Coedffranc,OFFICIAL_ADMINISTRATIVE_ASSOCIATION,NPT settlement/planning evidence places Skewen within Coedffranc wards and Coedffranc Town Council parish
+Tonna,5,Tonna,DIRECT_COMMUNITY_MATCH,Derived directly from frozen official community/locality attributes

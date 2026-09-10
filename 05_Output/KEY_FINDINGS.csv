@@ -1,0 +1,6 @@
+finding,value,interpretation
+Robust alignment community,Port Talbot,Top five under all five synthetic weight scenarios and first by official VERY_HIGH/HIGH route share.
+Largest weight-driven rank range,11 places,"Observed for Blaengwrach, Gwynfi and Croeserw, Margam, and Tonna."
+Largest normalisation-driven change,6 places,Normalisation matters locally but less than policy-weight choice overall.
+Official benchmark association,Spearman 0.408 to 0.707,Positive but incomplete community-level alignment across all five scenarios.
+Routes in multi-route context ties,415 of 416 (99.76%),A precise independent 1-to-416 route ranking is not defensible.

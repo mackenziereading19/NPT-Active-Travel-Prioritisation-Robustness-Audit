@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "NPT Active Travel Prioritisation Robustness Audit"
+type: software
+authors:
+  - family-names: Reading
+    given-names: Mackenzie
+year: 2026
+license: MIT
+abstract: >-
+  Independent reproducible audit of the robustness of public active-travel
+  prioritisation evidence in Neath Port Talbot under alternative weighting
+  and normalisation assumptions.
+keywords:
+  - active travel
+  - spatial decision support
+  - MCDA
+  - accessibility
+  - transport planning
+  - robustness analysis

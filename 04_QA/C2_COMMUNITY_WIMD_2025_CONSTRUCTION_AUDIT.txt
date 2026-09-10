@@ -1,0 +1,48 @@
+NPT C2 COMMUNITY WIMD 2025 CONSTRUCTION AUDIT
+
+METHOD=OA_POPULATION_WEIGHTED_PARENT_LSOA_WIMD_SCORE
+WIMD_RANKS_USED=NO
+WIMD_SCORES_USED=YES
+OA_ASSIGNMENT_RULE=FROZEN_POINT_ON_SURFACE
+OA_PARENT_LSOA_RULE=FROZEN_POINT_ON_SURFACE
+
+OA_N=295
+COMMUNITY_N=16
+POPULATION_TOTAL=86915
+WIMD_DIMENSION_N=9
+
+WIMD_DIMENSIONS
+WIMD 2025
+Income
+Employment
+Health
+Education
+Access to Services
+Housing
+Community Safety
+Physical Environment
+
+COMMUNITY_QA
+Blaengwrach	oa_n=4	parent_lsoa_n=1	population=1071	WIMD_2025=24.900000
+Blaenhonddan	oa_n=40	parent_lsoa_n=7	population=11417	WIMD_2025=15.627223
+Coedffranc	oa_n=36	parent_lsoa_n=8	population=12713	WIMD_2025=17.031645
+Crynant	oa_n=6	parent_lsoa_n=1	population=1936	WIMD_2025=17.200000
+Cwmavon	oa_n=19	parent_lsoa_n=4	population=5669	WIMD_2025=22.418434
+Cymer and Glyncorrwg	oa_n=10	parent_lsoa_n=2	population=2623	WIMD_2025=44.753831
+Glynneath	oa_n=15	parent_lsoa_n=3	population=4216	WIMD_2025=27.862998
+Gwaun-Cae-Gurwen	oa_n=15	parent_lsoa_n=3	population=4216	WIMD_2025=29.729981
+Gwynfi and Croeserw	oa_n=9	parent_lsoa_n=2	population=2110	WIMD_2025=60.920284
+Margam	oa_n=9	parent_lsoa_n=2	population=2739	WIMD_2025=14.486747
+Neath	oa_n=68	parent_lsoa_n=13	population=18428	WIMD_2025=33.171153
+Pontardawe	oa_n=22	parent_lsoa_n=4	population=7172	WIMD_2025=22.225920
+Port Talbot	oa_n=19	parent_lsoa_n=4	population=5753	WIMD_2025=26.774900
+Resolven	oa_n=8	parent_lsoa_n=2	population=2165	WIMD_2025=24.683095
+Seven Sisters	oa_n=7	parent_lsoa_n=1	population=2022	WIMD_2025=33.900000
+Tonna	oa_n=8	parent_lsoa_n=2	population=2665	WIMD_2025=15.028518
+
+C2_COMMUNITY_WIMD_VALUES_CALCULATED=YES
+C2_DEPRIVATION_CONSTRUCT_SELECTED=NO
+C2_ROUTE_WIMD_VALUES_ASSIGNED=NO
+C2_NORMALISATION_PERFORMED=NO
+POLICY_WEIGHTS_ASSIGNED=NO
+MCDA_RESULTS_CALCULATED=NO

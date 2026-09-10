@@ -1,0 +1,176 @@
+NPT C2 COMMUNITY LOCAL AUTHORITY VALUE DIAGNOSTIC
+
+FEATURE_N=878
+UNIQUE_LOCAL_AUTH_N=22
+
+ALL_LOCAL_AUTH_VALUES
+'ABERTAWE_-_SWANSEA'	feature_n=41
+'BLAENAU_GWENT_-_BLAENAU_GWENT'	feature_n=12
+'BRO_MORGANNWG_-_THE_VALE_OF_GLAMORGAN'	feature_n=27
+'CAERDYDD_-_CARDIFF'	feature_n=36
+'CAERFFILI_-_CAERPHILLY'	feature_n=27
+'CASNEWYDD_-_NEWPORT'	feature_n=29
+'CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	feature_n=33
+'CONWY_-_CONWY'	feature_n=35
+'GWYNEDD_-_GWYNEDD'	feature_n=64
+'MERTHYR_TUDFUL_-_MERTHYR_TYDFIL'	feature_n=12
+'PEN-Y-BONT_AR_OGWR_-_BRIDGEND'	feature_n=20
+'POWYS_-_POWYS'	feature_n=110
+'RHONDDA_CYNON_TAF_-_RHONDDA_CYNON_TAF'	feature_n=39
+'SIR_BENFRO_-_PEMBROKESHIRE'	feature_n=77
+'SIR_CEREDIGION_-_CEREDIGION'	feature_n=51
+'SIR_DDINBYCH_-_DENBIGHSHIRE'	feature_n=39
+'SIR_FYNWY_-_MONMOUTHSHIRE'	feature_n=30
+'SIR_GAERFYRDDIN_-_CARMARTHENSHIRE'	feature_n=72
+'SIR_Y_FFLINT_-_FLINTSHIRE'	feature_n=34
+'SIR_YNYS_MON_-_ISLE_OF_ANGLESEY'	feature_n=40
+'TORFAEN_-_TORFAEN'	feature_n=16
+'WRECSAM_-_WREXHAM'	feature_n=34
+
+LOCAL_AUTH_VALUES_CONTAINING_NEATH_OR_TALBOT
+'CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	feature_n=33
+
+COMMUNITY_ROWS_WITH_NEATH_TALBOT_RELATED_LOCAL_AUTH
+community='Aberavon'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Aberavon'
+community='Baglan'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Baglan'
+community='Baglan Bay'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Baglan Bay'
+community='Baglan Moors'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Baglan Moors'
+community='Blaengwrach'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Blaengwrach'
+community='Blaenhonddan'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Bryn-Coch North,Bryn-Coch South,Cilfrew,Aberdulais,Cadoxton'
+community='Briton Ferry'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Brynhyfryd,Craig-y-darren,Cwrt Sart,Shelone Wood'
+community='Bryn'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Bryn'
+community='Cilybebyll'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Gellinudd,Rhos,Allt-wen'
+community='Clyne and Melincourt'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Clyne and Melincourt'
+community='Coedffranc'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='West Central,West,Central,East Central,North'
+community='Crynant'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Crynant'
+community='Cwmavon'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Cwmavon'
+community='Cwmllynfell'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Cwmllynfell,Penrhiw Fawr'
+community='Cymer and Glyncorrwg'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Glyncorrwg,Cymmer'
+community='Dyffryn Clydach'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Dyffryn Clydach'
+community='Glynneath'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='West,Central,East,West Central'
+community='Gwaun-Cae-Gurwen'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name="Gwaun-Cae-Gurwen,Cwmgors,Lower Brynamman,Tai'r Gwaith"
+community='Gwynfi and Croeserw'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Gwynfi'
+community='Margam'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Margam'
+community='Margam Moors'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Margam Moors'
+community='Neath'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Castle,Gnoll,Cefn Saeson,Melyncrythan,Llantwit,Mount Pleasant,Crynallt,Penrhiwtyn'
+community='Onllwyn'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Onllwyn'
+community='Pelenna'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Tonmawr,Pont-rhyd-y-fen'
+community='Pontardawe'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Rhyd-y-fro,Pontardawe,Trebanos'
+community='Port Talbot'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Port Talbot'
+community='Resolven'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Resolven North,Resolven South,Abergarwed'
+community='Sandfields East'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Sandfields East'
+community='Sandfields West'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Sandfields West'
+community='Seven Sisters'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Seven Sisters'
+community='Tai-Bach'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Tai-Bach'
+community='Tonna'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Tonna'
+community='Ystalyfera'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name="Godre'r Graig,Ystalyfera"
+
+COMMUNITY_NAMES_CONTAINING_ROUTE_PLACE_TERMS
+community='Abbey Cwmhir'	local_auth='POWYS_-_POWYS'	name='Abbey Cwmhir'
+community='Aberavon'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Aberavon'
+community='Abersychan'	local_auth='TORFAEN_-_TORFAEN'	name='Abersychan and Cwmavon,Garndiffaith and Varteg'
+community='Abertillery'	local_auth='BLAENAU_GWENT_-_BLAENAU_GWENT'	name='Abertillery,Cwmtillery,Six Bells'
+community='Baglan'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Baglan'
+community='Baglan Bay'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Baglan Bay'
+community='Baglan Moors'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Baglan Moors'
+community='Blaengwrach'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Blaengwrach'
+community='Blaenhonddan'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Bryn-Coch North,Bryn-Coch South,Cilfrew,Aberdulais,Cadoxton'
+community='Botwnnog'	local_auth='GWYNEDD_-_GWYNEDD'	name='Bryncroes,Botwnnog,Meillteyrn'
+community='Briton Ferry'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Brynhyfryd,Craig-y-darren,Cwrt Sart,Shelone Wood'
+community='Bro Machno'	local_auth='CONWY_-_CONWY'	name='Penmachno,Cwm'
+community='Broughton'	local_auth='WRECSAM_-_WREXHAM'	name='Brynteg,Gwenfro,New Broughton,Bryn Cefn'
+community='Bryn'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Bryn'
+community='Bryn-Crug'	local_auth='GWYNEDD_-_GWYNEDD'	name='Bryn-Crug'
+community='Bryneglwys'	local_auth='SIR_DDINBYCH_-_DENBIGHSHIRE'	name='Bryneglwys'
+community='Brynford'	local_auth='SIR_Y_FFLINT_-_FLINTSHIRE'	name='Brynford'
+community='Bryngwran'	local_auth='SIR_YNYS_MON_-_ISLE_OF_ANGLESEY'	name='Llanbeulan,Bryngwran'
+community='Brynmawr'	local_auth='BLAENAU_GWENT_-_BLAENAU_GWENT'	name='Brynmawr South,Brynmawr North'
+community='Caerphilly'	local_auth='CAERFFILI_-_CAERPHILLY'	name='Castle,Cwrt Rawlins,Watford,Bryncenydd,Parcyfelin,Tonyfelin,Twyn'
+community='Cefn'	local_auth='WRECSAM_-_WREXHAM'	name='Acrefair and Penybryn,Cefn,Rhosymedre and Cefn Bychan,Plas Madoc'
+community='Cilybebyll'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Gellinudd,Rhos,Allt-wen'
+community='Cilycwm'	local_auth='SIR_GAERFYRDDIN_-_CARMARTHENSHIRE'	name='South,North'
+community='Clyne and Melincourt'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Clyne and Melincourt'
+community='Coedffranc'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='West Central,West,Central,East Central,North'
+community='Colwyn Bay'	local_auth='CONWY_-_CONWY'	name='Glyn,Rhiw'
+community='Crucorney'	local_auth='SIR_FYNWY_-_MONMOUTHSHIRE'	name='Cwmyoy,Bwlch,Trewyn and Oldcastle,Forest and Ffwddog,Llanvihangel Crucorney,Pandy'
+community='Crynant'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Crynant'
+community='Cwm'	local_auth='BLAENAU_GWENT_-_BLAENAU_GWENT'	name='Cwm'
+community='Cwm'	local_auth='SIR_DDINBYCH_-_DENBIGHSHIRE'	name='Cwm'
+community='Cwm Cadnant'	local_auth='SIR_YNYS_MON_-_ISLE_OF_ANGLESEY'	name='Llandegfan,Llansadwrn'
+community='Cwm Clydach'	local_auth='RHONDDA_CYNON_TAF_-_RHONDDA_CYNON_TAF'	name='Cwm Clydach'
+community='Cwm Gwaun'	local_auth='SIR_BENFRO_-_PEMBROKESHIRE'	name='Cwm Gwaun'
+community='Cwmamman'	local_auth='SIR_GAERFYRDDIN_-_CARMARTHENSHIRE'	name='Pistillwyd,Grenig,Tircoed,Twyn'
+community='Cwmavon'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Cwmavon'
+community='Cwmbach'	local_auth='RHONDDA_CYNON_TAF_-_RHONDDA_CYNON_TAF'	name='Cwmbach'
+community='Cwmbran Central'	local_auth='TORFAEN_-_TORFAEN'	name='Southville,St. Dials,Northville,Two Locks'
+community='Cwmbwrla'	local_auth='ABERTAWE_-_SWANSEA'	name='Cwmbwrla'
+community='Cwmdu and District'	local_auth='POWYS_-_POWYS'	name='Cwmdu,Tretower,Bwlch'
+community='Cwmllynfell'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Cwmllynfell,Penrhiw Fawr'
+community='Cymer and Glyncorrwg'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Glyncorrwg,Cymmer'
+community='Dolbenmaen'	local_auth='GWYNEDD_-_GWYNEDD'	name='Bryncir,Garn,Penmorfa,Golan,Treflys,Prenteg'
+community='Dyffryn Clydach'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Dyffryn Clydach'
+community="Geneu'r Glyn"	local_auth='SIR_CEREDIGION_-_CEREDIGION'	name="Geneu'r Glyn"
+community='Glascwm'	local_auth='POWYS_-_POWYS'	name='Glascwm'
+community='Glyn-Tarell'	local_auth='POWYS_-_POWYS'	name='Glyn Tarell'
+community='Glynneath'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='West,Central,East,West Central'
+community='Glyntraian'	local_auth='WRECSAM_-_WREXHAM'	name='Glyntraian'
+community='Gwaun-Cae-Gurwen'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name="Gwaun-Cae-Gurwen,Cwmgors,Lower Brynamman,Tai'r Gwaith"
+community='Gwynfi and Croeserw'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Gwynfi'
+community='Laleston'	local_auth='PEN-Y-BONT_AR_OGWR_-_BRIDGEND'	name='Cefn Glas 2,Cefn Glas 1,Laleston/Bryntirion'
+community='Llanafanfawr'	local_auth='POWYS_-_POWYS'	name='Llanfihangel Brynpabuan and Llysdin,Llanafanfawr'
+community='Llanarth'	local_auth='SIR_FYNWY_-_MONMOUTHSHIRE'	name='Kemeys Commander and Llancayo,Llanarth,Clytha,Bryngwyn'
+community='Llanbrynmair'	local_auth='POWYS_-_POWYS'	name='Llanbrynmair'
+community='Llanddeiniolen'	local_auth='GWYNEDD_-_GWYNEDD'	name='Brynrefail,Clwt y Bont,Dinorwic,Deiniolen,Bethel,Rhiwlas,Penisarwaun'
+community='Llanelli Rural'	local_auth='SIR_GAERFYRDDIN_-_CARMARTHENSHIRE'	name='Hengoed,Pemberton,Bynea,Swiss Valley,Dafen,Felinfoel,Glyn'
+community='Llanfair-Mathafarn-Eithaf'	local_auth='SIR_YNYS_MON_-_ISLE_OF_ANGLESEY'	name="Benllech 'A',Brynteg,Benllech 'B',Llanbedrgoch"
+community='Llanfair-ar-y-Bryn'	local_auth='SIR_GAERFYRDDIN_-_CARMARTHENSHIRE'	name='Cynghordy,Pentre-ty-gwyn,Rhandirmwyn'
+community='Llanfairfechan'	local_auth='CONWY_-_CONWY'	name='Lafan,Pandy,Bryn'
+community='Llanfihangel Glyn Myfyr'	local_auth='CONWY_-_CONWY'	name='Llanfihangel Glyn Myfyr'
+community='Llangynwyd Middle'	local_auth='PEN-Y-BONT_AR_OGWR_-_BRIDGEND'	name='Pont-rhyd-y-cyff,Cwmfelin'
+community='Llangywer'	local_auth='GWYNEDD_-_GWYNEDD'	name='Gwalia,Cwm y Glyn'
+community='Llanharan'	local_auth='RHONDDA_CYNON_TAF_-_RHONDDA_CYNON_TAF'	name='Llaniliad,Brynna,Llanharan'
+community='Llanrug'	local_auth='GWYNEDD_-_GWYNEDD'	name='Ceunant,Cwm y Glo,Llanrug'
+community='Llansanffraid Glan Conwy'	local_auth='CONWY_-_CONWY'	name='Bryn Rhys,Fforddlas'
+community='Llansantffraid Glyn Ceiriog'	local_auth='WRECSAM_-_WREXHAM'	name='Llansantffraid Glyn Ceiriog'
+community='Llay'	local_auth='WRECSAM_-_WREXHAM'	name='Bryn,Park'
+community='Maesycwmmer'	local_auth='CAERFFILI_-_CAERPHILLY'	name='Maesycwmmer'
+community='Manordeilo and Salem'	local_auth='SIR_GAERFYRDDIN_-_CARMARTHENSHIRE'	name='Cwmifor,Salem'
+community='Margam'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Margam'
+community='Margam Moors'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Margam Moors'
+community='Mitchel Troy'	local_auth='SIR_FYNWY_-_MONMOUTHSHIRE'	name='Pen-y-Clawdd,Wonastow,Dingestow,Cwmcarvan,Mitchell Troy,Tregare'
+community='Nantglyn'	local_auth='SIR_DDINBYCH_-_DENBIGHSHIRE'	name='Nantglyn'
+community='Neath'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Castle,Gnoll,Cefn Saeson,Melyncrythan,Llantwit,Mount Pleasant,Crynallt,Penrhiwtyn'
+community='New Tredegar'	local_auth='CAERFFILI_-_CAERPHILLY'	name='Cwmsyfiog,Tir-phil,New Tredegar,Phillipstown,Brithdir'
+community='Offa'	local_auth='WRECSAM_-_WREXHAM'	name='Erddig,Hermitage,Offa,Brynyffynnon'
+community='Onllwyn'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Onllwyn'
+community='Pelenna'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Tonmawr,Pont-rhyd-y-fen'
+community='Penbryn'	local_auth='SIR_CEREDIGION_-_CEREDIGION'	name='Penbryn'
+community='Penyrheol, Trecenydd and Energlyn'	local_auth='CAERFFILI_-_CAERPHILLY'	name='Penyrheol,Energlyn,Trecenydd'
+community='Pontardawe'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Rhyd-y-fro,Pontardawe,Trebanos'
+community='Pontymoile'	local_auth='TORFAEN_-_TORFAEN'	name='Pontypool,Brynwern,Cwmyniscoy'
+community='Pontypridd Town'	local_auth='RHONDDA_CYNON_TAF_-_RHONDDA_CYNON_TAF'	name='Rhydfelen Central,Upper Rhydfelen and Glyn-taf,Hawthorn and Lower Rhydfelen,Treforest,Rhondda,Graig,Town,Trallwng,Glyncoch,Cilfynydd'
+community='Port Talbot'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Port Talbot'
+community='Quarter Bach'	local_auth='SIR_GAERFYRDDIN_-_CARMARTHENSHIRE'	name='Quarter Bach,Llynfell,Brynamman'
+community='Resolven'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Resolven North,Resolven South,Abergarwed'
+community='Rhayader'	local_auth='POWYS_-_POWYS'	name='Rhayader Town,Llansantffraed-Cwmdeuddwr'
+community='Rhyl'	local_auth='SIR_DDINBYCH_-_DENBIGHSHIRE'	name='Foryd,Bodfor,Plastirion,Brynhedydd,Cefndy,Pendyffryn,Ty Newydd,Trellewelyn,Derwen'
+community='Sandfields East'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Sandfields East'
+community='Sandfields West'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Sandfields West'
+community='Seven Sisters'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Seven Sisters'
+community="St. Bride's Minor"	local_auth='PEN-Y-BONT_AR_OGWR_-_BRIDGEND'	name='Bryncoch,Sarn,Bryncethin'
+community='Tai-Bach'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Tai-Bach'
+community='Tonna'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name='Tonna'
+community='Tonyrefail'	local_auth='RHONDDA_CYNON_TAF_-_RHONDDA_CYNON_TAF'	name='Coedely,Collena,Tynybryn,Penrhiw-fer,Thomastown,Tylcha'
+community='Trefeglwys'	local_auth='POWYS_-_POWYS'	name='Trefeglwys,Llanwrglyn'
+community='Upper Cwmbran'	local_auth='TORFAEN_-_TORFAEN'	name='Upper Cwmbran West,Upper Cwmbran East,Thornhill'
+community='Van'	local_auth='CAERFFILI_-_CAERPHILLY'	name='Lansbury,Porset,Brynau'
+community='Ynysawdre'	local_auth='PEN-Y-BONT_AR_OGWR_-_BRIDGEND'	name='Brynmenyn,Tondu'
+community='Ynysybwl and Coed-y-Cwm'	local_auth='RHONDDA_CYNON_TAF_-_RHONDDA_CYNON_TAF'	name='Upper,Lower'
+community='Ystalyfera'	local_auth='CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT'	name="Godre'r Graig,Ystalyfera"
+community='Ystradgynlais'	local_auth='POWYS_-_POWYS'	name='Aber-Craf,Ystradgynlais,Ynyscedwyn,Cwm-Twrch'
+
+DIAGNOSTIC_ONLY=YES
+COMMUNITY_GEOGRAPHY_SELECTED=NO
+SETTLEMENT_CROSSWALK_FROZEN=NO
+WIMD_VALUES_ASSIGNED_TO_ROUTES=NO
+MCDA_RESULTS_CALCULATED=NO

@@ -1,0 +1,784 @@
+atcocode	community	stoptype	mode_group	commonname	busstoptype	indicator	status
+5820AWC52733	Blaengwrach	BCT	BUS_COACH	Cwmgwrach High Street	MKD	after	active
+5820AWC52732	Blaengwrach	BCT	BUS_COACH	Cwmgwrach Roundabout	MKD	after	active
+5820AWC52735	Blaengwrach	BCT	BUS_COACH	Dunraven Arms	MKD	before	active
+5820AWC52734	Blaengwrach	BCT	BUS_COACH	Dunraven Road	MKD	before	active
+5820AWC52736	Blaengwrach	BCT	BUS_COACH	Fothergill Road	MKD	in	active
+5820AWC52737	Blaengwrach	BCT	BUS_COACH	Heol Wenallt	MKD	o/s School	active
+5820AWC52517	Blaenhonddan	BCT	BUS_COACH	Aberdulais Falls	MKD	after	active
+5820AWC52518	Blaenhonddan	BCT	BUS_COACH	Aberdulais Falls	MKD	o/s	active
+5820AWC53022	Blaenhonddan	BCT	BUS_COACH	Blaenhonddan Primary	MKD	opp	active
+5820AWC53023	Blaenhonddan	BCT	BUS_COACH	Blaenhonddan Primary	MKD	o/s	active
+5820AWC52640	Blaenhonddan	BCT	BUS_COACH	Broadawel Houses	MKD	opp	active
+5820AWC52641	Blaenhonddan	BCT	BUS_COACH	Broadawel Houses	MKD	o/s	active
+5820WDB48468	Blaenhonddan	BCT	BUS_COACH	Bryn Catwg	HAR		active
+5820AWC53020	Blaenhonddan	BCT	BUS_COACH	Bryn Glas	MKD	before	active
+5820AWC53021	Blaenhonddan	BCT	BUS_COACH	Bryn Glas	MKD	before	active
+5820AWC53034	Blaenhonddan	BCT	BUS_COACH	Bryncoch	CUS	o/s	active
+5820AWC53017	Blaenhonddan	BCT	BUS_COACH	Bryncoch Community Centre	MKD	after	active
+5820FCX18369	Blaenhonddan	BCT	BUS_COACH	Bryncoch Community Centre	CUS	before	active
+5820AWC53015	Blaenhonddan	BCT	BUS_COACH	Bryncoch Nursing Home	MKD	opp	active
+5820WDB48401	Blaenhonddan	BCT	BUS_COACH	Bryncoch Nursing Home	MKD	o/s	active
+5820AWC53036	Blaenhonddan	BCT	BUS_COACH	Cae Derw	CUS	after	active
+5820AWC53033	Blaenhonddan	BCT	BUS_COACH	Chestnut Close	MKD	before	active
+5820AWO27955	Blaenhonddan	BCT	BUS_COACH	Chestnut Close	MKD	before	active
+5820AWC52509	Blaenhonddan	BCT	BUS_COACH	Cilfrew Hill	MKD	nr	active
+5820AWC52510	Blaenhonddan	BCT	BUS_COACH	Cilfrew Hill	MKD	nr	active
+5820AWC52514	Blaenhonddan	BCT	BUS_COACH	Cilfrew Hotel	MKD	o/s  former	active
+5820AWC52511	Blaenhonddan	BCT	BUS_COACH	Cilfrew Post Office	MKD	nr former	active
+5820AWC52512	Blaenhonddan	BCT	BUS_COACH	Cilfrew Post Office	MKD	nr former	active
+5820AWC52507	Blaenhonddan	BCT	BUS_COACH	Cilfrew Primary School	MKD	after	active
+5820AWC52498	Blaenhonddan	BCT	BUS_COACH	Crown & Sceptre	MKD	opp	active
+5820AWC52499	Blaenhonddan	BCT	BUS_COACH	Crown & Sceptre	MKD	after	active
+5820WDB48397	Blaenhonddan	BCT	BUS_COACH	Crud-yr-Awel	MKD	opp junct	active
+5820WDB48400	Blaenhonddan	BCT	BUS_COACH	Crud-yr-Awel	MKD	before	active
+5820AWC52502	Blaenhonddan	BCT	BUS_COACH	Danygraig	MKD	nr	active
+5820WDB48367	Blaenhonddan	BCT	BUS_COACH	Danygraig	MKD	before	active
+5820AWC52492	Blaenhonddan	BCT	BUS_COACH	Days	MKD	opp	active
+5820AWC52493	Blaenhonddan	BCT	BUS_COACH	Days Car Hire	MKD	before	active
+5820AWO26264	Blaenhonddan	BCT	BUS_COACH	Derwen Fawr	MKD	nr	active
+5820AWO27887	Blaenhonddan	BCT	BUS_COACH	Derwen Fawr	MKD	nr	active
+5820AWC52504	Blaenhonddan	BCT	BUS_COACH	Drusgol Goch	MKD	nr	active
+5820AWC52519	Blaenhonddan	BCT	BUS_COACH	Dulais Drive	MKD	before	active
+5820AWC52520	Blaenhonddan	BCT	BUS_COACH	Dulais Drive	MKD	after	active
+5820AWC53028	Blaenhonddan	BCT	BUS_COACH	Dwr-y-Felin Road Junction	MKD	before	active
+5820FCX18367	Blaenhonddan	BCT	BUS_COACH	Dwr-y-Felin Road Junction	MKD	after	active
+5820AWC53025	Blaenhonddan	BCT	BUS_COACH	Dwr-y-Felin Upper School	MKD	o/s	active
+5820WDB48053	Blaenhonddan	BCT	BUS_COACH	Dwr-y-Felin Upper School	MKD	opp	active
+5820AWC53013	Blaenhonddan	BCT	BUS_COACH	Dyffryn Arms	MKD	before	active
+5820AWC53014	Blaenhonddan	BCT	BUS_COACH	Dyffryn Arms	MKD	after	active
+5820AWC53018	Blaenhonddan	BCT	BUS_COACH	Elias Road	MKD	before	active
+5820AWC53019	Blaenhonddan	BCT	BUS_COACH	Elias Road	MKD	after	active
+5820AWO26282	Blaenhonddan	BCT	BUS_COACH	Forest Hill	MKD	after	active
+5820AWO26284	Blaenhonddan	BCT	BUS_COACH	Forest Hill	MKD	nr	active
+5820AWC52521	Blaenhonddan	BCT	BUS_COACH	Ger-yr-Afon	CUS	after	active
+5820AWC52500	Blaenhonddan	BCT	BUS_COACH	Green Dragon	MKD	after	active
+5820AWC52501	Blaenhonddan	BCT	BUS_COACH	Green Dragon	MKD	before	active
+5820AWC53037	Blaenhonddan	BCT	BUS_COACH	Hazel Tree Court	CUS	nr	active
+5820WDB23760	Blaenhonddan	BCT	BUS_COACH	Heol Glyn Derwen	CUS	in	active
+5820WDB23761	Blaenhonddan	BCT	BUS_COACH	Heol Glyn Derwen	CUS	in	active
+5820WDB24032	Blaenhonddan	BCT	BUS_COACH	Heol Glyn Derwen Middle	CUS	at	active
+5820AWC53026	Blaenhonddan	BCT	BUS_COACH	Heol Glynderwen	MKD	after	active
+5820FCX18365	Blaenhonddan	BCT	BUS_COACH	Heol Glynderwen	MKD	after	active
+5820AWC52515	Blaenhonddan	BCT	BUS_COACH	Iron Bridge	MKD	after	active
+5820AWC52516	Blaenhonddan	BCT	BUS_COACH	Iron Bridge	MKD	before	active
+5820FCZ03372	Blaenhonddan	BCT	BUS_COACH	Leiros Park	MKD	after	active
+5820WDB48366	Blaenhonddan	BCT	BUS_COACH	Leiros Park	MKD	nr	active
+5820AWO26263	Blaenhonddan	BCT	BUS_COACH	Llangatwg School	MKD	o/s	active
+5820AWO26265	Blaenhonddan	BCT	BUS_COACH	Llangatwg School	MKD	opp	active
+5820AWC53030	Blaenhonddan	BCT	BUS_COACH	Llygad-yr-Haul Roundabout	MKD	before	active
+5820AWC53031	Blaenhonddan	BCT	BUS_COACH	Llygad-yr-Haul Roundabout	MKD	after	active
+5820AWC53029	Blaenhonddan	BCT	BUS_COACH	Llygad-yr-Haul Shops	MKD	adj	active
+5820FCX18356	Blaenhonddan	BCT	BUS_COACH	Llygad-yr-Haul Shops	MKD	opp	active
+5820AWC53027	Blaenhonddan	BCT	BUS_COACH	Lon Brynteg	MKD	after	active
+5820FCX18366	Blaenhonddan	BCT	BUS_COACH	Lon Brynteg	MKD	after	active
+5820AWO27885	Blaenhonddan	BCT	BUS_COACH	Maes-y-Deri	MKD	nr	active
+5820AWO27889	Blaenhonddan	BCT	BUS_COACH	Maes-y-Deri	MKD	nr	active
+5820AWC52513	Blaenhonddan	BCT	BUS_COACH	March Hywel	MKD	o/s 88	active
+5820AWC52494	Blaenhonddan	BCT	BUS_COACH	Neath College	MKD	opp	active
+5820WDB48398	Blaenhonddan	BCT	BUS_COACH	Neath College	MKD	opp	active
+5820WDB48399	Blaenhonddan	BCT	BUS_COACH	Neath College	MKD	o/s	active
+5820AWC52495	Blaenhonddan	BCT	BUS_COACH	Neath Port Talbot College	MKD	o/s	active
+5820AWC53024	Blaenhonddan	BCT	BUS_COACH	Neath Port Talbot College	MKD	opp	active
+5820AWC53038	Blaenhonddan	BCT	BUS_COACH	Oakland Drive	CUS	before	active
+5820AWC52497	Blaenhonddan	BCT	BUS_COACH	Pen-y-Wern Corner	MKD	nr	active
+5820AWC52496	Blaenhonddan	BCT	BUS_COACH	Pen-y-Wern Hill	MKD	nr	active
+5820AWC53032	Blaenhonddan	BCT	BUS_COACH	Pen-y-Wern Hill	MKD	after	active
+5820FCX18359	Blaenhonddan	BCT	BUS_COACH	Pen-y-Wern Hill	MKD	bottom	active
+5820AWC52506	Blaenhonddan	BCT	BUS_COACH	Penscynor	MKD	o/s 12	active
+5820AWC52508	Blaenhonddan	BCT	BUS_COACH	Penscynor	MKD	opp 12	active
+5820AWC52505	Blaenhonddan	BCT	BUS_COACH	Penscynor House	MKD	nr	active
+5820AWC53035	Blaenhonddan	BCT	BUS_COACH	Priory Court	CUS	before	active
+5820AWC52738	Blaenhonddan	BCT	BUS_COACH	Rock and Fountain	MKD	opp	active
+5820AWC52637	Blaenhonddan	BCT	BUS_COACH	TRT Welding	MKD	opp	active
+5820AWC52638	Blaenhonddan	BCT	BUS_COACH	TRT Welding	CUS	o/s	active
+5820AWO26281	Blaenhonddan	BCT	BUS_COACH	Tai`r Felen	MKD	in	active
+5820AWC52639	Blaenhonddan	BCT	BUS_COACH	Tir Isaf Farm	MKD	o/s	active
+5820AWO26266	Blaenhonddan	BCT	BUS_COACH	Tir-isaf Farm	MKD	opp	active
+5820AWC52503	Blaenhonddan	BCT	BUS_COACH	Underwood Road	MKD	after	active
+5820AWO26260	Blaenhonddan	BCT	BUS_COACH	Underwood Road	MKD	before	active
+5820AWO27886	Blaenhonddan	BCT	BUS_COACH	Wern Olau	MKD	after	active
+5820AWO27888	Blaenhonddan	BCT	BUS_COACH	Wern Olau	MKD	before	active
+5820AWO26283	Blaenhonddan	BCT	BUS_COACH	Ymyl-yr-afon	MKD	nr	active
+5820AWC52634	Blaenhonddan	BCT	BUS_COACH	Ynysgerwyn Cricket Club	MKD	after	active
+5820AWC52635	Blaenhonddan	BCT	BUS_COACH	Ynysygerwn Avenue Turn	MKD	after	active
+5820AWC52636	Blaenhonddan	BCT	BUS_COACH	Ynysygerwn Avenue West	MKD	o/s Cricket Club	active
+5820AWC53016	Blaenhonddan	BCT	BUS_COACH	Ysgol Hendre	MKD	opp	active
+5820FCX18370	Blaenhonddan	BCT	BUS_COACH	Ysgol Hendre	MKD	o/s	active
+5820WDB48432	Coedffranc	BCT	BUS_COACH	Amazon	MKD		active
+5820WDB48433	Coedffranc	BCT	BUS_COACH	Amazon	MKD		active
+5820AWC52440	Coedffranc	BCT	BUS_COACH	BP Coed Darcy	MKD	nr former	active
+5820AWC52441	Coedffranc	BCT	BUS_COACH	BP Llandarcy	MKD	nr former	active
+5820AWO26278	Coedffranc	BCT	BUS_COACH	BP Sports Club	MKD	nr former	active
+5820AWC50673	Coedffranc	BCT	BUS_COACH	Baldwin's Crescent	MKD	nr Blazers	active
+5820AWC50674	Coedffranc	BCT	BUS_COACH	Baldwin`s Crescent	MKD	o/s Blazers	active
+5820AWC50344	Coedffranc	BCT	BUS_COACH	Bay Campus	MKD	opp	active
+5820AWC50678	Coedffranc	BCT	BUS_COACH	Bay Campus	MKD	o/s	active
+5820WDB48437	Coedffranc	BCT	BUS_COACH	Bay Campus	MKD	nr	active
+5810WDB48106	Coedffranc	BCT	BUS_COACH	Bay Field Hospital	MKD	in grounds	active
+5820AWC52442	Coedffranc	BCT	BUS_COACH	Bay View Gardens	MKD	after	active
+5820AWC52443	Coedffranc	BCT	BUS_COACH	Bay View Gardens	MKD	after	active
+5820AWO26277	Coedffranc	BCT	BUS_COACH	Bay View Gardens	MKD	before	active
+5820AWC52436	Coedffranc	BCT	BUS_COACH	British Gas	MKD	o/s	active
+5820AWO26279	Coedffranc	BCT	BUS_COACH	British Gas	MKD	o/s	active
+5820AWC52459	Coedffranc	BCT	BUS_COACH	Caewathan	MKD	nr	active
+5820AWO26255	Coedffranc	BCT	BUS_COACH	Cefn Parc	MKD	nr	active
+5820AWC52444	Coedffranc	BCT	BUS_COACH	Cefn Parc Health Clinic	MKD	nr	active
+5820AWC52445	Coedffranc	BCT	BUS_COACH	Cefn Parc Health Clinic	MKD	nr	active
+5820AWC52466	Coedffranc	BCT	BUS_COACH	Christopher Road	MKD	opp 24	active
+5820AWC52469	Coedffranc	BCT	BUS_COACH	Colliers` Arms	MKD	opp	active
+5820AWC52470	Coedffranc	BCT	BUS_COACH	Colliers` Arms	MKD	adj	active
+5820AWC52467	Coedffranc	BCT	BUS_COACH	Cresci's	MKD	nr	active
+5820AWC52468	Coedffranc	BCT	BUS_COACH	Cresci's	MKD	nr	active
+5820WDB23759	Coedffranc	BCT	BUS_COACH	Crymlyn Gardens	MKD	in	active
+5820WDB48461	Coedffranc	BCT	BUS_COACH	Crymlyn Gardens	MKD		active
+5820WDB48462	Coedffranc	BCT	BUS_COACH	Crymlyn Parc	MKD		active
+5820WDB48371	Coedffranc	BCT	BUS_COACH	Crymlyn Road	MKD	nr 90	active
+5820WDB48463	Coedffranc	BCT	BUS_COACH	Crymlyn Road	MKD		active
+5820AWC52481	Coedffranc	BCT	BUS_COACH	Cwrt-y-clafdy Road	MKD	after	active
+5820WDB48299	Coedffranc	BCT	BUS_COACH	Cwrt-y-clafdy Road	MKD	before	active
+5820WDB48300	Coedffranc	BCT	BUS_COACH	Dynevor Road	MKD	o/s 26	active
+5820AWN26372	Coedffranc	BCT	BUS_COACH	Earlswood	MKD	nr	active
+5820AWC50676	Coedffranc	BCT	BUS_COACH	Elba Crescent Car Park	MKD	nr	active
+5820AWC50677	Coedffranc	BCT	BUS_COACH	Elba Crescent Car Park	MKD	nr	active
+5820AWC52462	Coedffranc	BCT	BUS_COACH	Evelyn Road	MKD	after	active
+5820AWC52435	Coedffranc	BCT	BUS_COACH	Gas Board Entrance	MKD	nr	active
+5820AWO26252	Coedffranc	BCT	BUS_COACH	Golf Course	MKD	nr	active
+5820AWO26253	Coedffranc	BCT	BUS_COACH	Golf Course	MKD	nr	active
+5820AWC52479	Coedffranc	BCT	BUS_COACH	Graham Terrace	MKD	before	active
+5820AWC50345	Coedffranc	BCT	BUS_COACH	Jersey Marine	MKD	nr	active
+5820AWC50347	Coedffranc	BCT	BUS_COACH	Jersey Marine	MKD	nr	active
+5820AWN26401	Coedffranc	BCT	BUS_COACH	Jersey Marine Community Centre	MKD	nr	active
+5820AWC52427	Coedffranc	BCT	BUS_COACH	Jersey Marine Golf Club	MKD	nr	active
+5820AWC52438	Coedffranc	BCT	BUS_COACH	Llandarcy Terminus	CUS	at	active
+5820AWC52439	Coedffranc	BCT	BUS_COACH	Llandarcy Village Hall	MKD	opp	active
+5820AWC52429	Coedffranc	BCT	BUS_COACH	New Road	MKD	opp 4	active
+5820AWC52430	Coedffranc	BCT	BUS_COACH	New Road	MKD	o/s 8	active
+5820AWC52432	Coedffranc	BCT	BUS_COACH	Pant-y-Sais	MKD	opp junct	active
+5820AWC52433	Coedffranc	BCT	BUS_COACH	Pant-y-Sais	MKD	after	active
+5820AWC52453	Coedffranc	BCT	BUS_COACH	Parc Andrew Path	MKD	adj	active
+5820AWC52454	Coedffranc	BCT	BUS_COACH	Parc Andrew Path	MKD	after	active
+5820AWC52457	Coedffranc	BCT	BUS_COACH	Parc Glas	MKD	before	active
+5820AWC52458	Coedffranc	BCT	BUS_COACH	Parc Glas	MKD	after	active
+5820AWO26256	Coedffranc	BCT	BUS_COACH	Parc Onen	MKD	after	active
+5820AWC52455	Coedffranc	BCT	BUS_COACH	Parc Onnen	MKD	o/s 31	active
+5820AWC52460	Coedffranc	BCT	BUS_COACH	Parc Wern	MKD	o/s 78	active
+5820AWO26257	Coedffranc	BCT	BUS_COACH	Parc Wern	MKD	o/s 39	active
+5820AWC52456	Coedffranc	BCT	BUS_COACH	Parc-y-Deri	MKD	o/s 24	active
+5820WDB48373	Coedffranc	BCT	BUS_COACH	Parc-y-Deri	MKD	o/s 19	active
+5820AWC52463	Coedffranc	BCT	BUS_COACH	Park Drive	MKD	before	active
+5820WDB48435	Coedffranc	BCT	BUS_COACH	Park Drive	MKD	before	active
+5820AWC52447	Coedffranc	BCT	BUS_COACH	Pen-yr-alley Avenue Top	MKD	at	active
+5820AWC52437	Coedffranc	BCT	BUS_COACH	Prettyman Drive	MKD	nr Postbox	active
+5820AWC52451	Coedffranc	BCT	BUS_COACH	Rock & Fountain Inn	MKD	o/s	active
+5820AWC52452	Coedffranc	BCT	BUS_COACH	Rock & Fountain Inn	MKD	after	active
+5820WDB48370	Coedffranc	BCT	BUS_COACH	Station Road	MKD	before	active
+5820AWC52482	Coedffranc	BCT	BUS_COACH	Sunnyland Crescent	MKD	before	active
+5820WDB48439	Coedffranc	BCT	BUS_COACH	Swansea University Bay Campus	MKD	nr	active
+5820AWC52461	Coedffranc	BCT	BUS_COACH	Talbot Road	CUS	after	active
+5820AWO26285	Coedffranc	BCT	BUS_COACH	Talbot Road	MKD	before	active
+5820WDB48372	Coedffranc	BCT	BUS_COACH	The Greenway	MKD	o/s 12	active
+5820AWC52446	Coedffranc	BCT	BUS_COACH	Top of Pen-yr-Alley	MKD	at	active
+5820AWC52428	Coedffranc	BCT	BUS_COACH	Tower Hotel	MKD	nr	active
+5820AWC52449	Coedffranc	BCT	BUS_COACH	Travellers Well	MKD	before	active
+5820AWC52450	Coedffranc	BCT	BUS_COACH	Travellers Well	MKD	before	active
+5820AWC52478	Coedffranc	BCT	BUS_COACH	Travellers Well	MKD	before	active
+5820AWC52464	Coedffranc	BCT	BUS_COACH	UPS Depot	MKD	opp	active
+5820AWC52465	Coedffranc	BCT	BUS_COACH	UPS Depot	MKD	o/s	active
+5820AWC52448	Coedffranc	BCT	BUS_COACH	Winifred Road	MKD	nr 17	active
+5820AWC52480	Coedffranc	BCT	BUS_COACH	Woodland Road	MKD	after	active
+5820WDB48298	Coedffranc	BCT	BUS_COACH	Woodland Road	MKD	opp junct	active
+5820SKEWEN0	Coedffranc	RSE	RAIL	Skewen Rail Station		NE Entrance	active
+5820SKEWEN1	Coedffranc	RSE	RAIL	Skewen Rail Station		SW Entrance	active
+9100SKEWEN	Coedffranc	RLY	RAIL	Skewen Rail Station			active
+5820SRX16452	Crynant	BCT	BUS_COACH	Cefn Coed Colliery Museum	MKD	after	active
+5820AWC52642	Crynant	BCT	BUS_COACH	Cefn Coed Museum	MKD	before	active
+5820AWC52649	Crynant	BCT	BUS_COACH	Crynant Business Park	MKD	after	active
+5820AWC52650	Crynant	BCT	BUS_COACH	Crynant Business Park	MKD	before	active
+5820AWC52653	Crynant	BCT	BUS_COACH	Crynant Junction	MKD	before	active
+5820AWC52647	Crynant	BCT	BUS_COACH	Crynant Rugby Club	MKD	after	active
+5820AWC52648	Crynant	BCT	BUS_COACH	Crynant Rugby Club	MKD	before	active
+5820AWC52646	Crynant	BCT	BUS_COACH	Crynant Square	MKD	at	active
+5820SRX16451	Crynant	BCT	BUS_COACH	Crynant Square	MKD	at	active
+5820AWC52651	Crynant	BCT	BUS_COACH	Gradon Arms	MKD	before	active
+5820AWC52652	Crynant	BCT	BUS_COACH	Gradon Arms	MKD	after	active
+5820AWC52643	Crynant	BCT	BUS_COACH	Mary Street	MKD	after	active
+5820AWC52644	Crynant	BCT	BUS_COACH	Mary Street	MKD	before	active
+5820AWC52654	Crynant	BCT	BUS_COACH	Penybont Terrace	MKD	nr 16	active
+5820AWC52655	Crynant	BCT	BUS_COACH	Penybont Terrace	MKD	o/s 24	active
+5820AWC52645	Crynant	BCT	BUS_COACH	The Crescent	MKD	after	active
+5820AWO26268	Crynant	BCT	BUS_COACH	The Crescent	MKD	after	active
+5820AWC52799	Crynant	BCT	BUS_COACH	Tre-Forgan Village	MKD	in	active
+5820AWC52656	Crynant	BCT	BUS_COACH	Tywern Farm	MKD	nr	active
+5820AWC52657	Crynant	BCT	BUS_COACH	Western Automotive	MKD	o/s	active
+5820AWC52658	Crynant	BCT	BUS_COACH	Western Automotive	MKD	opp	active
+5820AWO26267	Crynant	BCT	BUS_COACH	Ynys March	MKD	nr	active
+5820AWO26275	Crynant	BCT	BUS_COACH	Ynys March	MKD	nr	active
+5820WDB48417	Crynant	BCT	BUS_COACH	Ynyswen Terrace	MKD	opp	active
+5820AWN26311	Cwmavon	BCT	BUS_COACH	Aelfryn Terrace	MKD	opp 20	active
+5820AWC53127	Cwmavon	BCT	BUS_COACH	Aneddfan	MKD	nr	active
+5820AWC53128	Cwmavon	BCT	BUS_COACH	Aneddfan	MKD	nr	active
+5820WDB48349	Cwmavon	BCT	BUS_COACH	Avon Villas	MKD	before	active
+5820WDB48355	Cwmavon	BCT	BUS_COACH	Avon Villas	MKD	after	active
+5820AWN26307	Cwmavon	BCT	BUS_COACH	Brynbryddan South	MKD	before	active
+5820AWN26310	Cwmavon	BCT	BUS_COACH	Brynna Road West	MKD	o/s 58	active
+5820AWN26309	Cwmavon	BCT	BUS_COACH	Bwlch Road	MKD	in	active
+5820AWN26492	Cwmavon	BCT	BUS_COACH	Cae Glas	MKD	after	active
+5820AWC53132	Cwmavon	BCT	BUS_COACH	Cattybrook Terrace	MKD	o/s 8	active
+5820AWC53133	Cwmavon	BCT	BUS_COACH	Cattybrook Terrace	MKD	opp 17	active
+5820WDB23945	Cwmavon	BCT	BUS_COACH	Cefn Coed Road	MKD	before	active
+5820AWN26304	Cwmavon	BCT	BUS_COACH	Co-op	MKD	before	active
+5820AWN26316	Cwmavon	BCT	BUS_COACH	Copperhouse	MKD	opp 21	active
+5820AWC53134	Cwmavon	BCT	BUS_COACH	Cunnard Row	MKD	o/s Ty Cwmafan	active
+5820AWN26319	Cwmavon	BCT	BUS_COACH	Cwmavon Co-op	MKD	opp	active
+5820AWN26301	Cwmavon	BCT	BUS_COACH	Cwmavon Garage	MKD	nr	active
+5820AWN26493	Cwmavon	BCT	BUS_COACH	Cwmavon Garage	MKD	nr	active
+5820AWC53135	Cwmavon	BCT	BUS_COACH	Cwmavon Police Station	MKD	nr former	active
+5820AWC53136	Cwmavon	BCT	BUS_COACH	Cwmavon Police Station	MKD	nr former	active
+5820WDB23943	Cwmavon	BCT	BUS_COACH	Cwmclais Road	MKD	opp 45	active
+5820AWN26305	Cwmavon	BCT	BUS_COACH	Dan-Y-Coed	MKD	in	active
+5820AWC53137	Cwmavon	BCT	BUS_COACH	Depot Road	MKD	opp 22	active
+5820AWC53138	Cwmavon	BCT	BUS_COACH	Depot Road	MKD	opp 1	active
+5820AWN26348	Cwmavon	BCT	BUS_COACH	Forest Lodge Lane	MKD	after	active
+5820AWN26390	Cwmavon	BCT	BUS_COACH	Forest Lodge Lane	MKD	after	active
+5820AWC53117	Cwmavon	BCT	BUS_COACH	Forestry Houses	MKD	nr	active
+5820AWC53118	Cwmavon	BCT	BUS_COACH	Forestry Houses	MKD	nr	active
+5820AWN26303	Cwmavon	BCT	BUS_COACH	Gatties	MKD	nr	active
+5820AWN26320	Cwmavon	BCT	BUS_COACH	Gatties	MKD	before	active
+5820AWN26315	Cwmavon	BCT	BUS_COACH	Heol Camlas	MKD	opp 46	active
+5820AWN26312	Cwmavon	BCT	BUS_COACH	Heol Cwmmawr	MKD	o/s 18	active
+5820AWN26337	Cwmavon	BCT	BUS_COACH	Heol Jiwbili	MKD	by steps	active
+5820WDB23946	Cwmavon	BCT	BUS_COACH	Heol Jiwbili	MKD	in	active
+5820AWN26318	Cwmavon	BCT	BUS_COACH	Heol Mabon	MKD	opp 7	active
+5820AWN26314	Cwmavon	BCT	BUS_COACH	Heol Tewgoed	MKD	o/s flats	active
+5820WDB48311	Cwmavon	BCT	BUS_COACH	Heol Tewgoed Corner	MKD	before	active
+5820AWC53124	Cwmavon	BCT	BUS_COACH	Maes-y-Bettws	MKD	o/s 9	active
+5820AWC53125	Cwmavon	BCT	BUS_COACH	Maes-y-Bettws	MKD	opp 9	active
+5820AWC53119	Cwmavon	BCT	BUS_COACH	Oakwood	MKD	before	active
+5820AWC53120	Cwmavon	BCT	BUS_COACH	Oakwood	MKD	after	active
+5820AWN26300	Cwmavon	BCT	BUS_COACH	Pantddu	MKD	behind	active
+5820AWN26321	Cwmavon	BCT	BUS_COACH	Pantddu	MKD	opp back of	active
+5820WDB23944	Cwmavon	BCT	BUS_COACH	Pine Valley	MKD	before	active
+5820AWN26458	Cwmavon	BCT	BUS_COACH	Pont-y-Cymer	MKD	nr	active
+5820AWC53123	Cwmavon	BCT	BUS_COACH	Pont-y-Cymmer	MKD	at	active
+5820AWC53126	Cwmavon	BCT	BUS_COACH	Pwll-y-Glaw	MKD	nr	active
+5820AWN26491	Cwmavon	BCT	BUS_COACH	Pwll-y-Glaw	MKD	opp junct	active
+5820AWC53129	Cwmavon	BCT	BUS_COACH	Salem Road	MKD	opp 29	active
+5820AWC53131	Cwmavon	BCT	BUS_COACH	Salem Road	MKD	o/s 31	active
+5820AWN26335	Cwmavon	BCT	BUS_COACH	Tabernacle Chapel	MKD	o/s	active
+5820WDB48310	Cwmavon	BCT	BUS_COACH	Tabor	MKD	nr	active
+5820AWN26313	Cwmavon	BCT	BUS_COACH	The Avenue	MKD	before	active
+5820AWN26302	Cwmavon	BCT	BUS_COACH	Vicarage	MKD	nr	active
+5820AWN26349	Cwmavon	BCT	BUS_COACH	Ynysygwas	MKD	opp junct	active
+5820AWN26389	Cwmavon	BCT	BUS_COACH	Ynysygwas	MKD	after	active
+5820WDB46597	Cymer and Glyncorrwg	BCT	BUS_COACH	Abercregan Hall	CUS	nr former	active
+5820AWN26459	Cymer and Glyncorrwg	BCT	BUS_COACH	Afan Argoed Country Park	MKD	opp	active
+5820WDB48350	Cymer and Glyncorrwg	BCT	BUS_COACH	Afan Road	MKD	o/s 28	active
+5820WDB48354	Cymer and Glyncorrwg	BCT	BUS_COACH	Afan Road	MKD	opp 28	active
+5820AWN26465	Cymer and Glyncorrwg	BCT	BUS_COACH	Avondale Square	MKD	after	active
+5820AWN26473	Cymer and Glyncorrwg	BCT	BUS_COACH	Avondale Square	MKD	after	active
+5820AWG60317	Cymer and Glyncorrwg	BCT	BUS_COACH	Bethania	MKD	after	active
+5820AWG60318	Cymer and Glyncorrwg	BCT	BUS_COACH	Bethania	MKD	after	active
+5820AWG60313	Cymer and Glyncorrwg	BCT	BUS_COACH	Bridge Street	MKD	opp Cafe	active
+5820AWN26470	Cymer and Glyncorrwg	BCT	BUS_COACH	Bridge Street	MKD	before Cafe	active
+5820AWN26463	Cymer and Glyncorrwg	BCT	BUS_COACH	Cymmer Council Depot	MKD	o/s	active
+5820AWN26340	Cymer and Glyncorrwg	BCT	BUS_COACH	Cymmer Police Station	MKD	nr	active
+5820WDB48351	Cymer and Glyncorrwg	BCT	BUS_COACH	Cymmer Police Station	MKD	opp	active
+5820AWN26468	Cymer and Glyncorrwg	BCT	BUS_COACH	Cymmer Road	MKD	before Institute	active
+5820AWN26471	Cymer and Glyncorrwg	BCT	BUS_COACH	Cymmer Road	MKD	opp Institute	active
+5820AWN26341	Cymer and Glyncorrwg	BCT	BUS_COACH	Cymmer Swimming Pool	MKD	opp	active
+5820AWN26460	Cymer and Glyncorrwg	BCT	BUS_COACH	Cynonville	MKD	at	active
+5820AWN26489	Cymer and Glyncorrwg	BCT	BUS_COACH	Cynonville	MKD	at	active
+5820AWN26462	Cymer and Glyncorrwg	BCT	BUS_COACH	Dyffryn Rhondda	MKD	nr	active
+5820AWN26487	Cymer and Glyncorrwg	BCT	BUS_COACH	Dyffryn Rhondda	MKD	nr	active
+5820AWN26461	Cymer and Glyncorrwg	BCT	BUS_COACH	Dyffryn Rhondda Post Office	MKD	after	active
+5820AWN26488	Cymer and Glyncorrwg	BCT	BUS_COACH	Dyffryn Rhondda Post Office	MKD	before	active
+5820AWC53116	Cymer and Glyncorrwg	BCT	BUS_COACH	Forest Park	MKD	o/s	active
+5820AWN26469	Cymer and Glyncorrwg	BCT	BUS_COACH	Glycorrwg Primary School	MKD	o/s	active
+5820AWN26467	Cymer and Glyncorrwg	BCT	BUS_COACH	Glyncorrwg Playing Field	MKD	nr	active
+5820AWN26472	Cymer and Glyncorrwg	BCT	BUS_COACH	Glyncorrwg Playing Field	MKD	nr	active
+5820AWG60312	Cymer and Glyncorrwg	BCT	BUS_COACH	Glyncorrwg Primary School	MKD	opp	active
+5820AWG60316	Cymer and Glyncorrwg	BCT	BUS_COACH	Glyncorrwg Terminus	MKD	at	active
+5820AWG60309	Cymer and Glyncorrwg	BCT	BUS_COACH	Heol-y-Glyn	MKD	opp 42	active
+5820AWG60310	Cymer and Glyncorrwg	BCT	BUS_COACH	Heol-y-Glyn	MKD	adj 70	active
+5820AWG60311	Cymer and Glyncorrwg	BCT	BUS_COACH	Heol-y-Glyn	MKD	opp 70	active
+5820WDB48381	Cymer and Glyncorrwg	BCT	BUS_COACH	Heol-y-Glyn	MKD	nr	active
+5820WDB48382	Cymer and Glyncorrwg	BCT	BUS_COACH	Heol-y-Glyn	MKD	nr	active
+5820WDB48383	Cymer and Glyncorrwg	BCT	BUS_COACH	Heol-y-Glyn	MKD	nr	active
+5820AWG60293	Cymer and Glyncorrwg	BCT	BUS_COACH	Pencastell Bungalow	MKD	nr	active
+5820WDB48374	Cymer and Glyncorrwg	BCT	BUS_COACH	Railway Crescent	MKD	before viaduct	active
+5820AWN26464	Cymer and Glyncorrwg	BCT	BUS_COACH	Refreshment Rooms	MKD	o/s	active
+5820AWN26399	Cymer and Glyncorrwg	BCT	BUS_COACH	Station Road	MKD	o/s 2	active
+5820AWG60308	Cymer and Glyncorrwg	BCT	BUS_COACH	Sunnyside Terrace	MKD	adj 18	active
+5820AWN26466	Cymer and Glyncorrwg	BCT	BUS_COACH	Sunnyside Terrace	MKD	nr	active
+5820WDB24129	Cymer and Glyncorrwg	BCT	BUS_COACH	Turning Circle	MKD	at	active
+5820WDB46598	Cymer and Glyncorrwg	BCT	BUS_COACH	Turning Circle	MKD	at	active
+5820AWC52709	Glynneath	BCT	BUS_COACH	Aberdare Road Turn	MKD	before	active
+5820WDB48361	Glynneath	BCT	BUS_COACH	Aberpergwm	MKD	at	active
+5820WDB48362	Glynneath	BCT	BUS_COACH	Aberpergwm	MKD	at	active
+5820AWC52712	Glynneath	BCT	BUS_COACH	Angel Inn	CUS	after	active
+5820WDB48431	Glynneath	BCT	BUS_COACH	Angel Inn	CUS	o/s	active
+5820AWC52718	Glynneath	BCT	BUS_COACH	Capel-y-Glyn	MKD	nr	active
+5820PWX18814	Glynneath	BCT	BUS_COACH	Capel-y-Glyn	MKD	nr	active
+5820AWC52753	Glynneath	BCT	BUS_COACH	Chain Road	MKD	after	active
+5820AWC52754	Glynneath	BCT	BUS_COACH	Chain Road	MKD	opp junct	active
+5820AWC52730	Glynneath	BCT	BUS_COACH	Chain Walk	MKD	adj	active
+5820AWC52731	Glynneath	BCT	BUS_COACH	Chain Walk	MKD	opp	active
+5820AWC52719	Glynneath	BCT	BUS_COACH	Co-op	MKD	o/s	active
+5820AWC52711	Glynneath	BCT	BUS_COACH	Glyn-neath Cemetery	MKD	nr	active
+5820AWO27843	Glynneath	BCT	BUS_COACH	Glyn-neath Cemetery	MKD	nr	active
+5820AWC52728	Glynneath	BCT	BUS_COACH	Glynneath Fire Station	MKD	before	active
+5820AWC52729	Glynneath	BCT	BUS_COACH	Glynneath Fire Station	MKD	after	active
+5820AWC52721	Glynneath	BCT	BUS_COACH	Glynneath Library	MKD	o/s	active
+5820AWC52722	Glynneath	BCT	BUS_COACH	Glynneath Library	MKD	opp	active
+5820AWC52727	Glynneath	BCT	BUS_COACH	Golwg-y-coed	MKD	nr	active
+5820AWO27832	Glynneath	BCT	BUS_COACH	Golwg-y-coed	MKD	after	active
+5820AWC52708	Glynneath	BCT	BUS_COACH	Halfway Inn	MKD	opp	active
+5820AWO27841	Glynneath	BCT	BUS_COACH	Halfway Inn	MKD	nr	active
+5820AWO27910	Glynneath	BCT	BUS_COACH	Hillbrook	MKD	nr	active
+5820AWC52726	Glynneath	BCT	BUS_COACH	Maes-yr-Eglwys	MKD	after	active
+5820AWO27833	Glynneath	BCT	BUS_COACH	Maes-yr-Eglwys	MKD	after	active
+5820AWO27838	Glynneath	BCT	BUS_COACH	Min-y-coed East	MKD	nr	active
+5820AWO27846	Glynneath	BCT	BUS_COACH	Min-y-coed East	MKD	in	active
+5820AWC52723	Glynneath	BCT	BUS_COACH	Min-y-coed West	MKD	at	active
+5820AWO27837	Glynneath	BCT	BUS_COACH	Min-y-coed West	MKD	nr	active
+5820AWC52725	Glynneath	BCT	BUS_COACH	Morfa Glas East	MKD	nr 90	active
+5820AWO27835	Glynneath	BCT	BUS_COACH	Morfa Glas East	MKD	o/s 85	active
+5820AWC52724	Glynneath	BCT	BUS_COACH	Morfa Glas Middle	MKD	nr 56	active
+5820AWO27836	Glynneath	BCT	BUS_COACH	Morfa Glas Middle	MKD	o/s 56	active
+5820AWO27834	Glynneath	BCT	BUS_COACH	Nant Hir	MKD	o/s 33	active
+5820AWO27847	Glynneath	BCT	BUS_COACH	Nant Hir	MKD	nr 34	active
+5820AWC52751	Glynneath	BCT	BUS_COACH	Pentreclwydau	MKD	at	active
+5820AWC52752	Glynneath	BCT	BUS_COACH	Pentreclwydau	MKD	at	active
+5820AWC52710	Glynneath	BCT	BUS_COACH	Pontneath Vaughan Road	MKD	in	active
+5820AWC52716	Glynneath	BCT	BUS_COACH	Pontwalby Bridge	MKD	before	active
+5820AWC52717	Glynneath	BCT	BUS_COACH	Pontwalby Bridge	MKD	after	active
+5820AWC52749	Glynneath	BCT	BUS_COACH	Rheola Market	MKD	nr	active
+5820AWC52750	Glynneath	BCT	BUS_COACH	Rheola Works	MKD	nr former	active
+5820AWO27839	Glynneath	BCT	BUS_COACH	Whitefield Close	MKD	after	active
+5820AWO27840	Glynneath	BCT	BUS_COACH	Whitefield Close	MKD	before	active
+5820AWC52720	Glynneath	BCT	BUS_COACH	Woolpack	MKD	o/s	active
+5820AWC52935	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Banwen Place	MKD	before	active
+5820AWC52936	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Banwen Place	MKD	after	active
+5820AWC52939	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Barry Road Lower	MKD	opp junct	active
+5820WDB48308	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Barry Road Lower	MKD	before	active
+5820WDB23905	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Barry Road North	MKD	before	active
+5820AWC52938	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Barry Road Upper	MKD	opp junct	active
+5820AWC52978	Gwaun-Cae-Gurwen	BCT	BUS_COACH	CKs	MKD	o/s	active
+5820AWC52945	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Community Hall	MKD	o/s	active
+5820AWC52969	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Corn & Corperia	MKD	nr	active
+5820AWC52976	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Crescis Cafe	MKD	after	active
+5820AWC52977	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Crescis Cafe	MKD	opp	active
+5820AWC52942	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Cwmgors Club	MKD	o/s	active
+5820WDB48302	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Cwmgors Club	MKD	opp	active
+5820AWC52968	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Cwmgors Primary School	MKD	after	active
+5820WDB21747	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Cwmgors Primary School	CUS	after	active
+5820AWC52972	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Cwmgors Spar	MKD	after	active
+5820AWC52973	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Cwmgors Spar	MKD	o/s	active
+5820AWC52974	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Ger-yr-Afon	MKD	after	active
+5820AWC52943	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Gorsto Road	MKD	before	active
+5820WDB23902	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Gorsto Road	MKD	after	active
+5820AWC52946	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Gwaun Cae Gurwen Square	MKD	after	active
+5820AWC52979	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Gwaun Cae Gurwen Square	MKD	after	active
+5820AWC52940	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Heol-Y-Neuadd	MKD	opp junct	active
+5820WDB48303	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Heol-Y-Neuadd	MKD	adj junct	active
+5820AWC52965	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Heol-y-Gors	MKD	before	active
+5820AWC52966	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Heol-y-Gors	MKD	after	active
+5820AWC52967	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Llwynberllan	MKD	nr	active
+5820AWC52941	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Llys Nant Fer	MKD	before	active
+5820AWC52937	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Lower Brynamman Post Office	MKD	o/s Post Box	active
+5820WDB23904	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Lower Brynamman Post Office	MKD	after Post Box	active
+5820WDB22051	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Maes-y-Glyn	CUS	o/s 29	active
+5820AWC52944	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Old Bakers Arms	MKD	nr	active
+5820WDB23903	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Old Bakers Arms	MKD	nr	active
+5820AWC52975	Gwaun-Cae-Gurwen	BCT	BUS_COACH	Pont y Groes	MKD	after	active
+5820WDB22052	Gwaun-Cae-Gurwen	BCT	BUS_COACH	School Road	CUS	o/s 27	active
+5820WDB22053	Gwaun-Cae-Gurwen	BCT	BUS_COACH	School Road	CUS	o/s 28	active
+5820AWC52970	Gwaun-Cae-Gurwen	BCT	BUS_COACH	TJ's Pub	MKD	after	active
+5820AWC52971	Gwaun-Cae-Gurwen	BCT	BUS_COACH	TJ's Pub	MKD	before	active
+5820AWN26475	Gwynfi and Croeserw	BCT	BUS_COACH	Alder Terrace	MKD	opp	active
+5820AWN26486	Gwynfi and Croeserw	BCT	BUS_COACH	Alder Terrace	MKD	o/s 2	active
+5820AWG60326	Gwynfi and Croeserw	BCT	BUS_COACH	Blaengwynfi Terminus	MKD	at	active
+5820AWN26482	Gwynfi and Croeserw	BCT	BUS_COACH	Blaengwynfi Terminus	MKD	at	active
+5820AWG60335	Gwynfi and Croeserw	BCT	BUS_COACH	Church Street	MKD	adj 6	active
+5820AWG60336	Gwynfi and Croeserw	BCT	BUS_COACH	Church Street	MKD	opp 4	active
+5820WDB46493	Gwynfi and Croeserw	BCT	BUS_COACH	Commercial Street	CUS	opp 17	active
+5820AWG60330	Gwynfi and Croeserw	BCT	BUS_COACH	Coronation Avenue	MKD	in	active
+5820AWN26342	Gwynfi and Croeserw	BCT	BUS_COACH	Coronation Avenue	MKD	before corner	active
+5820AWG60341	Gwynfi and Croeserw	BCT	BUS_COACH	Croeserw Club	MKD	after	active
+5820AWN26398	Gwynfi and Croeserw	BCT	BUS_COACH	Croeserw Club	MKD	opp	active
+5820AWG60331	Gwynfi and Croeserw	BCT	BUS_COACH	Eastern Avenue	MKD	adj 14	active
+5820WDB48428	Gwynfi and Croeserw	BCT	BUS_COACH	Eastern Avenue	MKD	nr 14	active
+5820AWG60337	Gwynfi and Croeserw	BCT	BUS_COACH	Fairfield Road	MKD	after	active
+5820AWG60338	Gwynfi and Croeserw	BCT	BUS_COACH	Fairfield Road	MKD	before	active
+5820AWN26480	Gwynfi and Croeserw	BCT	BUS_COACH	Gelli Hotel	MKD	opp former	active
+5820AWG60329	Gwynfi and Croeserw	BCT	BUS_COACH	Gelli Houses	CUS	o/s 6	active
+5820AWN26477	Gwynfi and Croeserw	BCT	BUS_COACH	Gelli Houses	MKD	nr	active
+5820AWG60328	Gwynfi and Croeserw	BCT	BUS_COACH	Graig Terrace	CUS	before	active
+5820AWN26485	Gwynfi and Croeserw	BCT	BUS_COACH	Graig Terrace	MKD	after	active
+5820AWG60319	Gwynfi and Croeserw	BCT	BUS_COACH	Heol Treharne	MKD	nr 30	active
+5820AWN26478	Gwynfi and Croeserw	BCT	BUS_COACH	Heol Treharne	MKD	opp houses	active
+5820AWG60320	Gwynfi and Croeserw	BCT	BUS_COACH	Heol-y-Felin	CUS	below	active
+5820AWN26479	Gwynfi and Croeserw	BCT	BUS_COACH	Heol-y-Felin	MKD	after	active
+5820AWN26503	Gwynfi and Croeserw	BCT	BUS_COACH	Heol-y-nant Path	MKD	nr	active
+5820AWG60321	Gwynfi and Croeserw	BCT	BUS_COACH	High Street	MKD	adj 164	active
+5820AWG60325	Gwynfi and Croeserw	BCT	BUS_COACH	Jersey Road	MKD	adj 164	active
+5820WDB48353	Gwynfi and Croeserw	BCT	BUS_COACH	Jersey Road Chemist	MKD	o/s	active
+5820AWN26484	Gwynfi and Croeserw	BCT	BUS_COACH	Jersey Road Co-op	MKD	o/s	active
+5820WDB48352	Gwynfi and Croeserw	BCT	BUS_COACH	Jersey Road Co-op	MKD	opp	active
+5820AWG60324	Gwynfi and Croeserw	BCT	BUS_COACH	Jersey Road Library	MKD	opp	active
+5820AWG60322	Gwynfi and Croeserw	BCT	BUS_COACH	Jersey Road Square	MKD	at	active
+5820AWG60323	Gwynfi and Croeserw	BCT	BUS_COACH	Jersey Road Square	MKD	at	active
+5820AWG60339	Gwynfi and Croeserw	BCT	BUS_COACH	Nant-y-Fedw Road	MKD	after	active
+5820AWG60340	Gwynfi and Croeserw	BCT	BUS_COACH	Nant-y-Fedw Road	MKD	after	active
+5820AWN26483	Gwynfi and Croeserw	BCT	BUS_COACH	Old Police Station	MKD	nr former	active
+5820AWG60332	Gwynfi and Croeserw	BCT	BUS_COACH	Sunny Crescent	MKD	opp junct	active
+5820AWG60334	Gwynfi and Croeserw	BCT	BUS_COACH	Sunny Crescent	MKD	before	active
+5820AWG60327	Gwynfi and Croeserw	BCT	BUS_COACH	The Gelli	MKD	nr former	active
+5820AWN26476	Gwynfi and Croeserw	BCT	BUS_COACH	Viaduct Road	MKD	in	active
+5820WDB46485	Gwynfi and Croeserw	BCT	BUS_COACH	Viaduct Road	MKD	in	active
+5820AWN26270	Margam	BCT	BUS_COACH	Cefn Ffynon	MKD	before	active
+5820AWG60382	Margam	BCT	BUS_COACH	Coed Hirwaun Primary School	MKD	o/s	active
+5820AWG60380	Margam	BCT	BUS_COACH	Cwrt-y-Defaid	MKD	nr	active
+5820AWG60381	Margam	BCT	BUS_COACH	Cwrt-y-Defaid	MKD	nr	active
+5820AWG60383	Margam	BCT	BUS_COACH	Cwrt-y-Defaid Farm	MKD	nr	active
+5820AWG60384	Margam	BCT	BUS_COACH	Cwrt-y-Defaid Farm	MKD	nr	active
+5820WDB48466	Margam	BCT	BUS_COACH	Margam Cemetery	CUS	Opp	active
+5820WDB48467	Margam	BCT	BUS_COACH	Margam Cemetery	CUS	O/S	active
+5820AWG60372	Margam	BCT	BUS_COACH	Margam Crematorium	MKD	nr	active
+5820AWG60373	Margam	BCT	BUS_COACH	Margam Crematorium	MKD	nr	active
+5820WDB48460	Margam	BCT	BUS_COACH	Margam Crematorium	CUS	Car Park	active
+5820AWG60374	Margam	BCT	BUS_COACH	Margam Park	MKD	before	active
+5820AWG60375	Margam	BCT	BUS_COACH	Margam Park	MKD	after	active
+5820AWG60378	Margam	BCT	BUS_COACH	Old Park Road	MKD	after	active
+5820AWG60379	Margam	BCT	BUS_COACH	Old Park Road	MKD	before	active
+5820AWG60376	Margam	BCT	BUS_COACH	Pont-yr-Offeiriad	MKD	before	active
+5820AWG60377	Margam	BCT	BUS_COACH	Pont-yr-Offeiriad	MKD	after	active
+5820AWN26271	Margam	BCT	BUS_COACH	Tollgate Park	MKD	o/s	active
+5820AWN26419	Margam	BCT	BUS_COACH	Tollgate Park	MKD	nr	active
+5820AWN26269	Margam	BCT	BUS_COACH	Tollgate Shops	MKD	nr	active
+5820AWN26428	Margam	BCT	BUS_COACH	Twelve Nights	MKD	before	active
+5820WDB48337	Margam	BCT	BUS_COACH	Ysgol Cwmbrombil	MKD	Grounds	active
+5820WDB21805	Neath	BCT	BUS_COACH	Alfred Street	MKD	Stop 2	active
+5820AWC53063	Neath	BCT	BUS_COACH	Beacons View	MKD	adj 1	active
+5820AWC53064	Neath	BCT	BUS_COACH	Beacons View	MKD	o/s 91	active
+5820WDB48295	Neath	BCT	BUS_COACH	Bridge Street	MKD	in	active
+5820AWC53062	Neath	BCT	BUS_COACH	Bryn Awel	CUS	o/s 45	active
+5820WDB48324	Neath	BCT	BUS_COACH	Bryn Awel	MKD	o/s 40	active
+5820AWC53061	Neath	BCT	BUS_COACH	Bryn Nedd	MKD	before	active
+5820AWC53054	Neath	BCT	BUS_COACH	Bryn Road	CUS	bottom	active
+5820WDB48326	Neath	BCT	BUS_COACH	Bryn Road	MKD	o/s 1	active
+5820AWC53056	Neath	BCT	BUS_COACH	Burnside	MKD	before	active
+5820AWO26304	Neath	BCT	BUS_COACH	Busmans Club	MKD	o/s	active
+5820AWC53065	Neath	BCT	BUS_COACH	Bwlch Crescent	MKD	before junct	active
+5820WDB24169	Neath	BCT	BUS_COACH	Bwlch Road	MKD	in	active
+5820AWO26347	Neath	BCT	BUS_COACH	Castle Bingo	MKD	opp	active
+5820AWO27901	Neath	BCT	BUS_COACH	Castle Bingo	MKD	nr	active
+5820AWC53086	Neath	BCT	BUS_COACH	Castle Drive	MKD	nr 39	active
+5820AWO26297	Neath	BCT	BUS_COACH	Castle Drive	MKD	o/s shops	active
+5820WDB48464	Neath	BCT	BUS_COACH	Castle Surgery	MKD		active
+5820WDB48465	Neath	BCT	BUS_COACH	Castle Surgery	MKD		active
+5820AWC53071	Neath	BCT	BUS_COACH	Cedar Road	MKD	before	active
+5820AWO27851	Neath	BCT	BUS_COACH	Cefn Saeson Playing Fields	MKD	opp	active
+5820AWC53092	Neath	BCT	BUS_COACH	Cefn Saeson School	MKD	after	active
+5820AWO26288	Neath	BCT	BUS_COACH	Cefn Saeson School	MKD	o/s	active
+5820AWO26291	Neath	BCT	BUS_COACH	Cefn Saeson School Layby	MKD	adj	active
+5820AWC53082	Neath	BCT	BUS_COACH	Cimla Court Hotel	MKD	nr former	active
+5820AWO26289	Neath	BCT	BUS_COACH	Cimla Court Hotel	MKD	nr	active
+5820AWO26298	Neath	BCT	BUS_COACH	Cimla Crescent	MKD	in	active
+5820AWO26300	Neath	BCT	BUS_COACH	Cimla Crescent	MKD	in	active
+5820AWC53073	Neath	BCT	BUS_COACH	Cimla Crescent North	CUS	adj	active
+5820AWO26302	Neath	BCT	BUS_COACH	Cimla Crescent North	MKD	in	active
+5820AWC53077	Neath	BCT	BUS_COACH	Cimla Fire Station	MKD	before	active
+5820AWC53078	Neath	BCT	BUS_COACH	Cimla Fire Station	MKD	after	active
+5820AWC53079	Neath	BCT	BUS_COACH	Cimla Hotel	MKD	o/s Rugby Club	active
+5820AWC53080	Neath	BCT	BUS_COACH	Cimla Hotel	MKD	before Rugby	active
+5820AWO26292	Neath	BCT	BUS_COACH	Cobham Drive	MKD	before	active
+5820AWC53057	Neath	BCT	BUS_COACH	Cook Rees Avenue	MKD	adj 4	active
+5820AWO26306	Neath	BCT	BUS_COACH	Cook Rees Avenue	MKD	in	active
+5820AWC53043	Neath	BCT	BUS_COACH	Croft Road	MKD	in	active
+5820AWC52796	Neath	BCT	BUS_COACH	Digby Road	MKD	opp junct	active
+5820AWC52797	Neath	BCT	BUS_COACH	Digby Road	MKD	before	active
+5820WDB23329	Neath	BCT	BUS_COACH	Eastland Place	MKD	in	active
+5820WDB48328	Neath	BCT	BUS_COACH	Fairyland Road	MKD	before	active
+5820WDB48329	Neath	BCT	BUS_COACH	Fairyland Road	MKD	after	active
+5820AWG60407	Neath	BCT	BUS_COACH	Fairyland Terminus	MKD	at	active
+5820AWC53066	Neath	BCT	BUS_COACH	Forest View	MKD	after	active
+5820AWC53067	Neath	BCT	BUS_COACH	Forest View	MKD	before	active
+5820AWO26349	Neath	BCT	BUS_COACH	Furnace Terrace	MKD	nr	active
+5820AWO27899	Neath	BCT	BUS_COACH	Furnace Terrace	MKD	nr	active
+5820AWO27864	Neath	BCT	BUS_COACH	Gardeners Lane	MKD	nr	active
+5820AWC53053	Neath	BCT	BUS_COACH	George Street	CUS	before	active
+5820AWO26310	Neath	BCT	BUS_COACH	George Street	MKD	nr	active
+5820AWC53088	Neath	BCT	BUS_COACH	Glannant Way	CUS	after	active
+5820AWO26295	Neath	BCT	BUS_COACH	Glannant Way	MKD	before	active
+5820WDB48315	Neath	BCT	BUS_COACH	Glannant Way	MKD	o/s 74	active
+5820AWG60405	Neath	BCT	BUS_COACH	Glen Road	CUS	opp 78	active
+5820AWG60408	Neath	BCT	BUS_COACH	Gnoll Bank	MKD	junct	active
+5820AWG60406	Neath	BCT	BUS_COACH	Gnoll Park	CUS	in	active
+5820AWC52798	Neath	BCT	BUS_COACH	Gnoll Park Road	MKD	opp Rugby Ground	active
+5820AWO27902	Neath	BCT	BUS_COACH	Gnoll Park Road	MKD	nr 102	active
+5820AWC53072	Neath	BCT	BUS_COACH	Gnoll Primary School	MKD	opp	active
+5820AWO26353	Neath	BCT	BUS_COACH	Grandison Hotel	MKD	nr former	active
+5820AWC53091	Neath	BCT	BUS_COACH	Greenwood Drive	MKD	o/s 30	active
+5820AWC53058	Neath	BCT	BUS_COACH	Groves Road	CUS	opp shop	active
+5820WDB48325	Neath	BCT	BUS_COACH	Groves Road	MKD	o/s 57	active
+5820AWC53074	Neath	BCT	BUS_COACH	Hawthorn Avenue	MKD	before	active
+5820AWC53087	Neath	BCT	BUS_COACH	Heol Celyn	CUS	after	active
+5820AWO26296	Neath	BCT	BUS_COACH	Heol Celyn	MKD	before	active
+5820AWC53090	Neath	BCT	BUS_COACH	Heol-Y-Ffynon	MKD	before	active
+5820WDB48316	Neath	BCT	BUS_COACH	Heol-y-Ffynon	MKD	after	active
+5820AWO26362	Neath	BCT	BUS_COACH	Herbert Road	MKD	after	active
+5820AWO26371	Neath	BCT	BUS_COACH	Herbert Road	MKD	after	active
+5820AWG60403	Neath	BCT	BUS_COACH	Idwal Street	CUS	in	active
+5820AWG60404	Neath	BCT	BUS_COACH	Illtyd Street	CUS	in	active
+5820AWG60402	Neath	BCT	BUS_COACH	Leonard Street	CUS	opp 17	active
+5820WDB48365	Neath	BCT	BUS_COACH	Leonard Street	MKD	before	active
+5820WDB48320	Neath	BCT	BUS_COACH	Lewis Road	MKD	in	active
+5820WDB48327	Neath	BCT	BUS_COACH	Lewis Road	MKD	in	active
+5820AWC53045	Neath	BCT	BUS_COACH	London Road	MKD	o/s 107	active
+5820AWC53089	Neath	BCT	BUS_COACH	Mackworth Drive	MKD	nr	active
+5820AWO26293	Neath	BCT	BUS_COACH	Mackworth Drive	MKD	o/s 55	active
+5820AWO27862	Neath	BCT	BUS_COACH	Meadow Road	MKD	o/s 32	active
+5820AWO27863	Neath	BCT	BUS_COACH	Meadow Road	MKD	in	active
+5820AWO26348	Neath	BCT	BUS_COACH	Metal Box	MKD	opp former	active
+5820AWO27900	Neath	BCT	BUS_COACH	Metal Box	MKD	o/s former	active
+5820AWC53059	Neath	BCT	BUS_COACH	Moorland Road	MKD	opp 4	active
+5820AWC53060	Neath	BCT	BUS_COACH	Moorland Road	MKD	o/s	active
+5820WDB48054	Neath	BCT	BUS_COACH	Morrisons	MKD	opp	active
+5820AWK65501	Neath	BCS	BUS_COACH	Neath Bus Station Stand 1		at	active
+5820AWK65499	Neath	BCS	BUS_COACH	Neath Bus Station Stand 10		at	active
+5820AWK65497	Neath	BCS	BUS_COACH	Neath Bus Station Stand 11		at	active
+5820AWK65500	Neath	BCS	BUS_COACH	Neath Bus Station Stand 2		at	active
+5820AWK65498	Neath	BCS	BUS_COACH	Neath Bus Station Stand 3		at	active
+5820AWC53044	Neath	BCS	BUS_COACH	Neath Bus Station Stand 4		at	active
+5820AWK65494	Neath	BCS	BUS_COACH	Neath Bus Station Stand 5		at	active
+5820AWK65493	Neath	BCS	BUS_COACH	Neath Bus Station Stand 6		at	active
+5820AWK65492	Neath	BCS	BUS_COACH	Neath Bus Station Stand 7		at	active
+5820AWK65495	Neath	BCS	BUS_COACH	Neath Bus Station Stand 8		at	active
+5820AWK65496	Neath	BCS	BUS_COACH	Neath Bus Station Stand 9		at	active
+5820AWC53047	Neath	BCT	BUS_COACH	Neath Library	MKD	opp	active
+5820AWC53041	Neath	BCT	BUS_COACH	Neath Railway Station	MKD	o/s	active
+5820AWC53042	Neath	BCT	BUS_COACH	Neath Railway Station	MKD	nr	active
+5820WDB48321	Neath	BCT	BUS_COACH	Oak Grove	MKD	before	active
+5820WDB48323	Neath	BCT	BUS_COACH	Oak Grove	MKD	o/s 30	active
+5820AWC53069	Neath	BCT	BUS_COACH	Oak Grove Roundabout	CUS	after	active
+5820AWG60023	Neath	BCT	BUS_COACH	Old Road	MKD	at	active
+5820AWO26363	Neath	BCT	BUS_COACH	Old Road	MKD	o/s Bungalow	active
+5820AWO26370	Neath	BCT	BUS_COACH	Old Road	MKD	in	active
+5820WDB48341	Neath	BCT	BUS_COACH	Old Road	MKD	o/s Wyevern	active
+5820AWC53095	Neath	BCT	BUS_COACH	Osprey Drive	MKD	after	active
+5820AWO26309	Neath	BCT	BUS_COACH	Osprey Drive	MKD	opp junct	active
+5820AWC53070	Neath	BCT	BUS_COACH	Pine Grove	MKD	o/s 45	active
+5820WDB48322	Neath	BCT	BUS_COACH	Pine Grove	MKD	o/s 4	active
+5820AWC53068	Neath	BCT	BUS_COACH	Pine Grove Roundabout	MKD	before	active
+5820AWO27850	Neath	BCT	BUS_COACH	Playing Fields	MKD	o/s	active
+5820AWO27861	Neath	BCT	BUS_COACH	Primrose Road	MKD	before	active
+5820AWO27865	Neath	BCT	BUS_COACH	Primrose Road	MKD	nr 36	active
+5820AWC53093	Neath	BCT	BUS_COACH	Ridgewood Gardens	CUS	o/s 106	active
+5820AWC53094	Neath	BCT	BUS_COACH	Ridgewood Gardens	CUS	o/s 70	active
+5820WDB48317	Neath	BCT	BUS_COACH	Ridgewood Gardens	MKD	o/s 147	active
+5820AWO26290	Neath	BCT	BUS_COACH	Ridgewood Gardens East	MKD	before	active
+5820WDB48318	Neath	BCT	BUS_COACH	Ridgewood Gardens Terminus	MKD	adj 181	active
+5820WDB48313	Neath	BCT	BUS_COACH	Rockfield Terrace	MKD	nr	active
+5820AWO26373	Neath	BCT	BUS_COACH	Southgate Street	MKD	before	active
+5820AWO26361	Neath	BCT	BUS_COACH	St Catherine`s	MKD	opp	active
+5820AWO26372	Neath	BCT	BUS_COACH	St Catherine`s	MKD	o/s	active
+5820AWC53075	Neath	BCT	BUS_COACH	Sycamore Avenue	MKD	opp junct	active
+5820AWO26301	Neath	BCT	BUS_COACH	Sycamore Avenue	MKD	nr	active
+5820AWC53046	Neath	BCT	BUS_COACH	The Big Cam	MKD	o/s	active
+5820AWC53083	Neath	BCT	BUS_COACH	The Hollins	MKD	before	active
+5820AWC53084	Neath	BCT	BUS_COACH	The Hollins	MKD	before	active
+5820AWC53052	Neath	BCT	BUS_COACH	The Laurels	CUS	nr	active
+5820AWO26311	Neath	BCT	BUS_COACH	The Laurels	MKD	nr	active
+5820AWC53085	Neath	BCT	BUS_COACH	Trevallen Avenue	MKD	before	active
+5820AWO26286	Neath	BCT	BUS_COACH	Trevallen Avenue	MKD	after	active
+5820AWG60409	Neath	BCT	BUS_COACH	Ty Gnoll Newydd	CUS	o/s	active
+5820AWO26307	Neath	BCT	BUS_COACH	Valley View	MKD	nr	active
+5820AWC53055	Neath	BCT	BUS_COACH	Wallace Road	MKD	o/s 29	active
+5820AWO26303	Neath	BCT	BUS_COACH	Wallace Road	MKD	o/s 16	active
+5820AWC53051	Neath	BCT	BUS_COACH	Wellfield Avenue	CUS	opp junct	active
+5820AWO26312	Neath	BCT	BUS_COACH	Wellfield Avenue	MKD	after	active
+5820AWO27866	Neath	BCT	BUS_COACH	Wembley	MKD	nr 66	active
+5820AWO26351	Neath	BCT	BUS_COACH	Westbourne Road	MKD	after	active
+5820AWC53039	Neath	BCT	BUS_COACH	Windsor Road	MKD	o/s former Windsor	active
+5820AWC53050	Neath	BCT	BUS_COACH	Woodside Avenue	CUS	before	active
+5820AWO26313	Neath	BCT	BUS_COACH	Woodside Avenue	MKD	after	active
+5820WDB48314	Neath	BCT	BUS_COACH	Y Berllan	MKD	o/s 1	active
+5820WDB48319	Neath	BCT	BUS_COACH	Y Berllan	MKD	o/s 2	active
+5820NEATH0	Neath	RSE	RAIL	Neath Rail Station		Main Entrance	active
+5820NEATH1	Neath	RSE	RAIL	Neath Rail Station		West Entrance	active
+5820NEATH2	Neath	RSE	RAIL	Neath Rail Station		Side Entrance	active
+9100NEATH	Neath	RLY	RAIL	Neath Rail Station			active
+5820AWC52961	Pontardawe	BCT	BUS_COACH	Abernant Garth Farm	MKD	before	active
+5820AWC52962	Pontardawe	BCT	BUS_COACH	Abernant Garth Farm	MKD	before	active
+5820AWC52842	Pontardawe	BCT	BUS_COACH	Afon Veterinary Centre	MKD	o/s	active
+5820AWC52949	Pontardawe	BCT	BUS_COACH	Alltywerin	MKD	o/s 2	active
+5820AWC52834	Pontardawe	BCT	BUS_COACH	Arts Centre	MKD	adj	active
+5820WDB48409	Pontardawe	BCT	BUS_COACH	Autoglass	MKD	nr	active
+5820AWC52868	Pontardawe	BCT	BUS_COACH	Bethesda Chapel	MKD	opp	active
+5820AWC52869	Pontardawe	BCT	BUS_COACH	Bethesda Chapel	MKD	o/s	active
+5820WDB48376	Pontardawe	BCT	BUS_COACH	Cefn Llan Stores	MKD	nr	active
+5820AWC52853	Pontardawe	BCT	BUS_COACH	Colliers	MKD	after	active
+5820AWC52854	Pontardawe	BCT	BUS_COACH	Colliers	MKD	after	active
+5820AWC52955	Pontardawe	BCT	BUS_COACH	Compass Row	MKD	nr	active
+5820AWC52858	Pontardawe	BCT	BUS_COACH	Craig Road	MKD	nr	active
+5820AWC52960	Pontardawe	BCT	BUS_COACH	Cwm Cartref Nursing Home	MKD	opp	active
+5820WDB48414	Pontardawe	BCT	BUS_COACH	Cwm Cartref Nursing Home	MKD	after	active
+5820WDB48052	Pontardawe	BCT	BUS_COACH	Cwmtawe Comprehensive School	CUS	o/s	active
+5820AWC52864	Pontardawe	BCT	BUS_COACH	Danybryn	MKD	nr	active
+5820WDB48410	Pontardawe	BCT	BUS_COACH	Danybryn	MKD	o/s	active
+5820WDB48380	Pontardawe	BCT	BUS_COACH	Depot	MKD	opp	active
+5820AWC52859	Pontardawe	BCT	BUS_COACH	Derw Road	MKD	opp junct	active
+5820AWC52950	Pontardawe	BCT	BUS_COACH	East Crossways	MKD	after	active
+5820WDB48377	Pontardawe	BCT	BUS_COACH	East Crossways	MKD	before	active
+5820AWC52951	Pontardawe	BCT	BUS_COACH	Fairway Drive	MKD	after	active
+5820WDB48416	Pontardawe	BCT	BUS_COACH	Ffordd Cefn Llan	MKD	before	active
+5820AWC52947	Pontardawe	BCT	BUS_COACH	Ffordd Silkin	MKD	before	active
+5820AWC52948	Pontardawe	BCT	BUS_COACH	Ffordd Silkin	MKD	before	active
+5820AWC52840	Pontardawe	BCT	BUS_COACH	Focus	MKD	o/s	active
+5820AWC52953	Pontardawe	BCT	BUS_COACH	Gelliderw	MKD	after	active
+5820WDB48393	Pontardawe	BCT	BUS_COACH	Heol-y-Ffin	MKD	after	active
+5820AWC52837	Pontardawe	BCT	BUS_COACH	Kitty`s	MKD	o/s	active
+5820AWC52838	Pontardawe	BCT	BUS_COACH	Kitty`s	MKD	opp	active
+5820AWC52865	Pontardawe	BCT	BUS_COACH	New Church Temple	MKD	nr	active
+5820AWC52855	Pontardawe	BCT	BUS_COACH	New Road	CUS	after	active
+5820AWC52866	Pontardawe	BCT	BUS_COACH	New Road	MKD	o/s 113	active
+5820WDB48392	Pontardawe	BCT	BUS_COACH	New Road	MKD	after	active
+5820AWC52867	Pontardawe	BCT	BUS_COACH	Old Road Turn	MKD	before	active
+5820AWC52963	Pontardawe	BCT	BUS_COACH	Old Star Inn	MKD	nr	active
+5820AWC52964	Pontardawe	BCT	BUS_COACH	Old Star Inn	MKD	nr	active
+5820AWC52841	Pontardawe	BCT	BUS_COACH	Pontardawe Jubilee	MKD	on	active
+5820AWC52839	Pontardawe	BCT	BUS_COACH	Pontardawe Post Office	MKD	after Post Box	active
+5820FCX18354	Pontardawe	BCT	BUS_COACH	Pontardawe Post Office	MKD	opp Post Box	active
+5820AWC52954	Pontardawe	BCT	BUS_COACH	Re-habilitation Unit	MKD	o/s	active
+5820AWC52956	Pontardawe	BCT	BUS_COACH	Rhyd-y-Fro	MKD	at	active
+5820AWC52957	Pontardawe	BCT	BUS_COACH	Rhyd-y-Fro	MKD	at	active
+5820AWC52959	Pontardawe	BCT	BUS_COACH	Royal Oak	MKD	after	active
+5820AWC52835	Pontardawe	BCT	BUS_COACH	St Peters Church	MKD	before	active
+5820AWC52836	Pontardawe	BCT	BUS_COACH	St Peters Church	MKD	o/s	active
+5820WDB48403	Pontardawe	BCT	BUS_COACH	Swansea Road	MKD	o/s 220	active
+5820AWC52862	Pontardawe	BCT	BUS_COACH	The Ivy Bush	MKD	before	active
+5820AWC52861	Pontardawe	BCT	BUS_COACH	Thomas Street	MKD	before	active
+5820AWC52856	Pontardawe	BCT	BUS_COACH	Trebanos Primary School	MKD	nr	active
+5820AWC52857	Pontardawe	BCT	BUS_COACH	Trebanos Primary School	MKD	nr	active
+5820AWC52958	Pontardawe	BCT	BUS_COACH	Waunsterw	MKD	opp junct	active
+5820WDB48415	Pontardawe	BCT	BUS_COACH	Waunsterw	MKD	before	active
+5820AWC52860	Pontardawe	BCT	BUS_COACH	Western Road	MKD	before	active
+5820WDB48402	Pontardawe	BCT	BUS_COACH	Western Road	MKD	after	active
+5820AWC52863	Pontardawe	BCT	BUS_COACH	Woodland Court	MKD	after	active
+5820AWC52870	Pontardawe	BCT	BUS_COACH	Ynysmeudwy Arms	MKD	before	active
+5820WDB48408	Pontardawe	BCT	BUS_COACH	Ynysmeudwy Arms	MKD	o/s	active
+5820AWN26260	Port Talbot	BCT	BUS_COACH	Abbey Road	MKD	nr	active
+5820AWN26358	Port Talbot	BCT	BUS_COACH	Abbey Road	MKD	after	active
+5820AWN26297	Port Talbot	BCT	BUS_COACH	Blackwells	MKD	nr	active
+5820AWN26323	Port Talbot	BCT	BUS_COACH	Blackwells	MKD	nr	active
+5820WDB25084	Port Talbot	BCT	BUS_COACH	Bridge Terrace	MKD	before	active
+5820WDB25085	Port Talbot	BCT	BUS_COACH	Bridge Terrace	MKD	after	active
+5820WDB23947	Port Talbot	BCT	BUS_COACH	Caer Hendy	MKD	in	active
+5820WDB23948	Port Talbot	BCT	BUS_COACH	Caer Hendy	MKD	in	active
+5820AWN26353	Port Talbot	BCT	BUS_COACH	Capel Saron	MKD	nr	active
+5820WDB48340	Port Talbot	BCT	BUS_COACH	Central Infant School	MKD	o/s	active
+5820WDB48339	Port Talbot	BCT	BUS_COACH	Central Junior School	MKD	o/s	active
+5820AWN26355	Port Talbot	BCT	BUS_COACH	Chapel of Ease	MKD	o/s	active
+5820AWN26384	Port Talbot	BCT	BUS_COACH	Chapel of Ease	MKD	opp	active
+5820AWN26356	Port Talbot	BCT	BUS_COACH	Connaught Street	MKD	before	active
+5820AWN26383	Port Talbot	BCT	BUS_COACH	Connaught Street	MKD	after	active
+5820WDB24012	Port Talbot	BCT	BUS_COACH	Dan-y-Bryn Road	MKD	in	active
+5820WDB24013	Port Talbot	BCT	BUS_COACH	Dan-y-Bryn Road	MKD	in	active
+5820WDB25086	Port Talbot	BCT	BUS_COACH	Glyndwr Street	MKD	after	active
+5820WDB25087	Port Talbot	BCT	BUS_COACH	Glyndwr Street	MKD	before	active
+5820AWN26357	Port Talbot	BCT	BUS_COACH	Gower Street	MKD	after	active
+5820AWN26382	Port Talbot	BCT	BUS_COACH	Gower Street	MKD	before	active
+5820AWN26354	Port Talbot	BCT	BUS_COACH	Gwar-y-Caeau	MKD	after	active
+5820AWN26385	Port Talbot	BCT	BUS_COACH	Gwar-y-Caeau	MKD	nr 40	active
+5820WDB25088	Port Talbot	BCT	BUS_COACH	Jersey Street	MKD	nr	active
+5820AWN26387	Port Talbot	BCT	BUS_COACH	Lletty Harri	MKD	nr 25 to 38	active
+5820AWN26352	Port Talbot	BCT	BUS_COACH	Llety Harri	MKD	at	active
+5820AWN26261	Port Talbot	BCT	BUS_COACH	Memorial Park	MKD	o/s	active
+5820AWN26350	Port Talbot	BCT	BUS_COACH	Oaklands	MKD	after	active
+5820AWN26388	Port Talbot	BCT	BUS_COACH	Oaklands	MKD	before	active
+5820AWN26259	Port Talbot	BCT	BUS_COACH	Plaza	MKD	nr	active
+5820WDB48451	Port Talbot	BCS	BUS_COACH	Port Talbot Parkway Stand 1			active
+5820WDB48452	Port Talbot	BCS	BUS_COACH	Port Talbot Parkway Stand 2			active
+5820WDB48453	Port Talbot	BCS	BUS_COACH	Port Talbot Parkway Stand 3			active
+5820WDB48454	Port Talbot	BCS	BUS_COACH	Port Talbot Parkway Stand 4			active
+5820WDB48455	Port Talbot	BCS	BUS_COACH	Port Talbot Parkway Stand 5			active
+5820WDB48456	Port Talbot	BCS	BUS_COACH	Port Talbot Parkway Stand 6			active
+5820AWN26386	Port Talbot	BCT	BUS_COACH	Saron	MKD	opp	active
+5820WDB25082	Port Talbot	BCT	BUS_COACH	Talcennau Road	MKD	after	active
+5820WDB25083	Port Talbot	BCT	BUS_COACH	Talcennau Road	MKD	before	active
+5820AWN26274	Port Talbot	BCT	BUS_COACH	The Legion	MKD	o/s	active
+5820WDB25089	Port Talbot	BCT	BUS_COACH	Trefelin Street	MKD	after	active
+5820AWN26298	Port Talbot	BCT	BUS_COACH	Trinity Cottages	MKD	nr	active
+5820AWN26322	Port Talbot	BCT	BUS_COACH	Trinity Cottages	MKD	nr	active
+5820WDB48338	Port Talbot	BCT	BUS_COACH	Villiers Street	MKD	after	active
+5820PTALBOT2	Port Talbot	RSE	RAIL	Port Talbot Parkway Rail Station		South Entrance	active
+5820WDB48360	Resolven	BCT	BUS_COACH	Canal	MKD	before	active
+5820AWC52758	Resolven	BCT	BUS_COACH	Church Hall	MKD	opp	active
+5820AWC52760	Resolven	BCT	BUS_COACH	Church Hall	MKD	o/s	active
+5820AWC52741	Resolven	BCT	BUS_COACH	Edwards Terrace	MKD	o/s 21	active
+5820AWC52742	Resolven	BCT	BUS_COACH	Edwards Terrace	MKD	o/s 18	active
+5820AWC52745	Resolven	BCT	BUS_COACH	Farmer Arms	MKD	before	active
+5820AWC52747	Resolven	BCT	BUS_COACH	Forest Lodge	MKD	nr	active
+5820AWC52748	Resolven	BCT	BUS_COACH	Forest Lodge	MKD	nr	active
+5820AWC52761	Resolven	BCT	BUS_COACH	Health Centre	MKD	o/s	active
+5820AWC52762	Resolven	BCT	BUS_COACH	Heol Herbert	MKD	after	active
+5820AWO27908	Resolven	BCT	BUS_COACH	Heol Herbert	MKD	before	active
+5820AWO27919	Resolven	BCT	BUS_COACH	Heol Tonmaen	MKD	in	active
+5820AWC52756	Resolven	BCT	BUS_COACH	John Street	MKD	before	active
+5820WDB48364	Resolven	BCT	BUS_COACH	John Street	MKD	before	active
+5820AWC52765	Resolven	BCT	BUS_COACH	Melincourt Waterfalls	MKD	before	active
+5820AWC52763	Resolven	BCT	BUS_COACH	Police Houses	MKD	nr	active
+5820AWC52764	Resolven	BCT	BUS_COACH	Police Houses	MKD	nr	active
+5820AWC52755	Resolven	BCT	BUS_COACH	Resolven Canal	MKD	adj	active
+5820AWO27909	Resolven	BCT	BUS_COACH	Resolven Health Centre	MKD	opp	active
+5820AWC52757	Resolven	BCT	BUS_COACH	Resolven Post Office	MKD	before	active
+5820AWC52746	Resolven	BCT	BUS_COACH	Resolven Turn	MKD	after	active
+5820AWC52743	Resolven	BCT	BUS_COACH	Stag Terrace	MKD	o/s 7	active
+5820AWC52744	Resolven	BCT	BUS_COACH	Stag Terrace	MKD	opp 6	active
+5820AWC52739	Resolven	BCT	BUS_COACH	Ynys-arwed Cottages	MKD	before	active
+5820AWC52740	Resolven	BCT	BUS_COACH	Ynys-arwed Cottages	MKD	o/s	active
+5820AWC52669	Seven Sisters	BCT	BUS_COACH	Bryndulais Hotel	MKD	o/s former	active
+5820AWC52670	Seven Sisters	BCT	BUS_COACH	Bryndulais Hotel	MKD	after	active
+5820WDB48420	Seven Sisters	BCT	BUS_COACH	Church Road	MKD	after Church	active
+5820WDB48425	Seven Sisters	BCT	BUS_COACH	Church Road	MKD	opp Church	active
+5820AWC52663	Seven Sisters	BCT	BUS_COACH	Dulais Road Garage	MKD	after	active
+5820AWC52664	Seven Sisters	BCT	BUS_COACH	Dulais Road Garage	MKD	before	active
+5820WDB48459	Seven Sisters	BCT	BUS_COACH	Dulais Valley Surgery	MKD	nr	active
+5820AWC52665	Seven Sisters	BCT	BUS_COACH	Garden City	MKD	nr	active
+5820AWC52666	Seven Sisters	BCT	BUS_COACH	Garden City	MKD	nr	active
+5820AWC52671	Seven Sisters	BCT	BUS_COACH	High Street	MKD	o/s 4	active
+5820AWC52672	Seven Sisters	BCT	BUS_COACH	High Street	MKD	nr 4	active
+5820AWC52677	Seven Sisters	BCT	BUS_COACH	Marigold Place	MKD	before	active
+5820AWC52678	Seven Sisters	BCT	BUS_COACH	Marigold Place	MKD	before	active
+5820AWC52679	Seven Sisters	BCT	BUS_COACH	Miners Welfare	MKD	after	active
+5820AWO26269	Seven Sisters	BCT	BUS_COACH	Miners Welfare	MKD	o/s	active
+5820AWC52660	Seven Sisters	BCT	BUS_COACH	Nant-y-Cafn	MKD	after	active
+5820WDB48418	Seven Sisters	BCT	BUS_COACH	Nant-y-Cafn	MKD	before	active
+5820AWC52661	Seven Sisters	BCT	BUS_COACH	Nant-y-Cafn Club	MKD	nr	active
+5820AWC52662	Seven Sisters	BCT	BUS_COACH	Nant-y-Cafn Club	MKD	nr	active
+5820AWC52667	Seven Sisters	BCT	BUS_COACH	Sawmills	CUS	nr	active
+5820AWC52668	Seven Sisters	BCT	BUS_COACH	Sawmills	MKD	nr	active
+5820AWC52675	Seven Sisters	BCT	BUS_COACH	Seven Sisters Community Centre	MKD	o/s	active
+5820AWC52676	Seven Sisters	BCT	BUS_COACH	Seven Sisters Community Centre	MKD	opp	active
+5820AWC52673	Seven Sisters	BCT	BUS_COACH	Seven Sisters Post Office	MKD	o/s	active
+5820AWC52674	Seven Sisters	BCT	BUS_COACH	Seven Sisters Post Office	MKD	opp	active
+5820AWC52659	Seven Sisters	BCT	BUS_COACH	Ynys Fforch Fawr	MKD	nr	active
+5820AWO26274	Seven Sisters	BCT	BUS_COACH	Ynys Fforch Fawr	MKD	nr	active
+5820AWO27904	Tonna	BCT	BUS_COACH	Boarding Kennels	MKD	opp	active
+5820AWO27905	Tonna	BCT	BUS_COACH	Boarding Kennels	MKD	o/s	active
+5820AWC52790	Tonna	BCT	BUS_COACH	Dolcoed Place	MKD	nr	active
+5820AWC52791	Tonna	BCT	BUS_COACH	Dolcoed Place	MKD	nr	active
+5820AWC52792	Tonna	BCT	BUS_COACH	Lock Hill	MKD	nr	active
+5820AWC52793	Tonna	BCT	BUS_COACH	Lock Hill	MKD	nr	active
+5820AWC52794	Tonna	BCT	BUS_COACH	Neath Road	MKD	nr 4	active
+5820AWC52795	Tonna	BCT	BUS_COACH	Neath Road	MKD	o/s 25	active
+5820AWC52787	Tonna	BCT	BUS_COACH	Park Street	MKD	o/s 70	active
+5820AWC52784	Tonna	BCT	BUS_COACH	Tonna Hospital	MKD	before	active
+5820AWC52785	Tonna	BCT	BUS_COACH	Tonna Hospital	MKD	after	active
+5820AWC52786	Tonna	BCT	BUS_COACH	Tonna Spar	MKD	o/s	active
+5820AWC52788	Tonna	BCT	BUS_COACH	Whittington Arms	MKD	o/s	active
+5820AWC52789	Tonna	BCT	BUS_COACH	Whittington Arms	MKD	opp	active
+5820AWC52783	Tonna	BCT	BUS_COACH	Ynys Nedd Farm	MKD	nr	active
+5820AWO27906	Tonna	BCT	BUS_COACH	Ynys Nedd Farm	MKD	nr	active

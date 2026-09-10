@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local backups / temporary files
+*.bak
+*.bak.*
+*.tmp
+*~
+
+# Non-canonical route repair candidate
+02_Data/canonical_route_evidence_repair_candidate.csv
+
+# Large upstream public datasets retained locally.
+# Reproduction/provenance instructions belong in 01_Source/README.md.
+01_Source/C10_STATS19_2021_2025/dft_collision_last_5_years.csv
+01_Source/C2_Census_2021_OA/npt_candidate_oa_2021.geojson
+01_Source/C2_Community_Geography/communities_wales.geojson
+01_Source/C2_Geography_Discovery/lsoa_2021_w_hwm.geojson
+01_Source/C2_Geography_Discovery/lsoa_wales_2021_hwm.geojson
+
+# Upstream third-party source snapshots
+# Keep provenance documentation public; retain source bytes locally.
+01_Source/**
+!01_Source/README.md

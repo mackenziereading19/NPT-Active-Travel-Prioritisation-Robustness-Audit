@@ -1,0 +1,21 @@
+settlement	route_n	settlement_normalized	classification	candidate_lsoa_n	exact_matches	prefix_matches	numeric_suffix_matches
+Blaengwrach	2	blaengwrach	EXACT_NAME_MATCH	1	Blaengwrach		
+Brynamman	7	brynamman	NO_SIMPLE_NAME_MATCH	0			
+Bryncoch	18	bryncoch	NO_SIMPLE_NAME_MATCH	0			
+Cilfrew	7	cilfrew	NO_SIMPLE_NAME_MATCH	0			
+Croeserw	4	croeserw	NO_SIMPLE_NAME_MATCH	0			
+Crynant	3	crynant	EXACT_NAME_MATCH	1	Crynant		
+Cwmafan	15	cwmafan	NO_SIMPLE_NAME_MATCH	0			
+Cwmavon	1	cwmavon	NO_SIMPLE_NAME_MATCH	0			
+Cymmer	5	cymmer	NO_SIMPLE_NAME_MATCH	0			
+Glynneath	7	glynneath	NUMERIC_SUFFIX_FAMILY	4		Glynneath 1 | Glynneath 2	Glynneath 1 | Glynneath 2
+Gwaun Cae Gurwen	6	gwaun cae gurwen	NUMERIC_SUFFIX_FAMILY	4		Gwaun-Cae-Gurwen 1 | Gwaun-Cae-Gurwen 2	Gwaun-Cae-Gurwen 1 | Gwaun-Cae-Gurwen 2
+Gwaun-Cae-Gurwen	1	gwaun cae gurwen	NUMERIC_SUFFIX_FAMILY	4		Gwaun-Cae-Gurwen 1 | Gwaun-Cae-Gurwen 2	Gwaun-Cae-Gurwen 1 | Gwaun-Cae-Gurwen 2
+Margam	1	margam	NUMERIC_SUFFIX_FAMILY	4		Margam 1 | Margam 2	Margam 1 | Margam 2
+Neath	126	neath	PREFIX_RELATED	10		Neath East 1 | Neath East 2 | Neath East 3 | Neath East 4 | Neath North 1 | Neath North 2 | Neath North 3 | Neath South 1 | Neath South 2 | Neath South 3	
+Pontardawe	40	pontardawe	NUMERIC_SUFFIX_FAMILY	6		Pontardawe 1 | Pontardawe 2 | Pontardawe 3	Pontardawe 1 | Pontardawe 2 | Pontardawe 3
+Port Talbot	119	port talbot	NUMERIC_SUFFIX_FAMILY	8		Port Talbot 1 | Port Talbot 2 | Port Talbot 3 | Port Talbot 4	Port Talbot 1 | Port Talbot 2 | Port Talbot 3 | Port Talbot 4
+Resolven	11	resolven	NUMERIC_SUFFIX_FAMILY	4		Resolven 1 | Resolven 2	Resolven 1 | Resolven 2
+Seven Sisters	6	seven sisters	EXACT_NAME_MATCH	1	Seven Sisters		
+Skewen	32	skewen	NO_SIMPLE_NAME_MATCH	0			
+Tonna	5	tonna	NUMERIC_SUFFIX_FAMILY	4		Tonna 1 | Tonna 2	Tonna 1 | Tonna 2

@@ -1,0 +1,91 @@
+LSOA code,LSOA name,Local Authority name,WIMD 2025,Income,Employment,Health,Education,Access to Services,Housing,Community Safety,Physical Environment
+W01000883,Aberavon 1,Neath Port Talbot,12.9,2.1,10.4,10.8,28.3,20.2,1.1,8.2,44.8
+W01000884,Aberavon 2,Neath Port Talbot,39.2,35.0,49.1,31.9,48.3,11.6,38.9,34.5,75.1
+W01000885,Aberavon 3,Neath Port Talbot,45.3,48.6,52.5,56.4,59.7,15.9,11.0,21.8,72.5
+W01000886,Aberavon 4,Neath Port Talbot,57.8,58.6,67.7,68.4,77.4,4.0,31.5,67.3,73.9
+W01000887,Aberdulais,Neath Port Talbot,22.5,22.0,25.8,23.0,20.3,45.9,6.7,11.6,8.6
+W01000888,Allt-wen,Neath Port Talbot,12.3,9.5,12.3,15.7,11.6,26.6,4.6,6.5,6.6
+W01000889,Baglan 1,Neath Port Talbot,17.9,7.7,17.2,10.2,11.9,32.0,6.2,23.2,93.0
+W01000890,Baglan 2,Neath Port Talbot,6.4,0.7,6.1,3.9,3.9,23.1,1.3,0.3,29.7
+W01000891,Baglan 3,Neath Port Talbot,25.4,28.3,27.4,24.5,39.5,23.6,9.1,13.5,12.8
+W01000892,Baglan 4,Neath Port Talbot,10.1,8.6,11.1,9.0,12.8,10.7,2.5,2.2,28.0
+W01000893,Blaengwrach,Neath Port Talbot,24.9,24.1,28.5,17.2,43.8,6.4,15.2,18.6,44.3
+W01000894,Briton Ferry East 1,Neath Port Talbot,23.0,16.2,27.5,16.6,27.1,23.7,19.7,16.7,52.7
+W01000895,Briton Ferry East 2,Neath Port Talbot,38.9,38.3,48.5,40.8,48.2,6.7,20.5,31.3,76.4
+W01000896,Briton Ferry West 1,Neath Port Talbot,62.3,71.9,78.4,69.9,91.0,35.0,20.0,30.8,14.9
+W01000897,Briton Ferry West 2,Neath Port Talbot,39.3,31.6,43.6,35.6,59.2,35.2,27.8,8.6,70.1
+W01000898,Bryn and Cwmavon 1,Neath Port Talbot,19.0,13.5,17.3,19.9,24.1,45.2,9.5,10.2,5.9
+W01000899,Bryn and Cwmavon 2,Neath Port Talbot,8.8,6.0,7.5,7.5,11.2,15.6,2.2,6.1,24.4
+W01000900,Bryn and Cwmavon 3,Neath Port Talbot,38.7,43.3,58.6,50.6,39.3,14.1,13.4,18.7,17.1
+W01000901,Bryn and Cwmavon 4,Neath Port Talbot,23.5,28.6,29.5,23.4,33.3,15.4,7.4,15.5,3.5
+W01000904,Bryn-coch South 1,Neath Port Talbot,4.9,1.7,3.9,0.9,2.5,29.8,0.0,1.4,4.8
+W01000905,Bryn-coch South 2,Neath Port Talbot,14.8,13.2,15.8,13.9,22.7,24.4,1.2,8.7,9.3
+W01000907,Bryn-coch South 4,Neath Port Talbot,30.2,36.1,42.5,33.8,30.5,31.2,4.9,9.7,7.3
+W01000908,Cadoxton,Neath Port Talbot,9.8,6.0,9.2,5.8,8.6,33.4,2.4,4.6,16.0
+W01000909,Cimla 1,Neath Port Talbot,23.6,20.5,24.8,20.4,47.9,33.3,4.9,6.7,4.7
+W01000910,Cimla 2,Neath Port Talbot,9.6,3.1,8.9,8.3,14.1,31.1,0.6,5.7,9.4
+W01000911,Cimla 3,Neath Port Talbot,7.9,3.0,6.0,7.8,8.0,34.8,1.4,0.4,2.2
+W01000912,Coedffranc Central 1,Neath Port Talbot,20.0,17.8,28.0,21.8,21.3,5.4,16.2,10.9,33.2
+W01000913,Coedffranc Central 2,Neath Port Talbot,22.1,19.0,25.5,21.9,29.2,3.5,28.8,25.1,24.3
+W01000914,Coedffranc Central 3,Neath Port Talbot,42.5,44.0,46.1,45.9,62.3,36.8,12.1,28.0,35.8
+W01000915,Coedffranc North 1,Neath Port Talbot,22.3,18.3,20.7,32.7,22.7,21.5,6.1,9.4,57.7
+W01000916,Coedffranc North 2,Neath Port Talbot,15.1,8.8,10.0,15.0,8.7,33.0,21.8,9.8,37.8
+W01000918,Crynant,Neath Port Talbot,17.2,16.0,21.7,19.0,15.4,30.7,8.4,7.6,2.7
+W01000919,Cwmllynfell,Neath Port Talbot,22.0,13.5,22.9,22.0,19.9,32.0,50.9,2.8,9.8
+W01000921,Cymer (Neath Port Talbot) 2,Neath Port Talbot,70.3,78.4,96.6,75.4,100.0,36.0,19.6,58.6,1.4
+W01000922,Dyffryn 1,Neath Port Talbot,27.5,27.5,32.0,30.6,24.5,39.3,7.8,12.3,35.0
+W01000925,Glynneath 1,Neath Port Talbot,40.1,41.5,48.1,41.0,48.5,35.1,10.4,17.9,61.8
+W01000926,Glynneath 2,Neath Port Talbot,19.1,12.8,14.3,14.3,25.7,31.6,8.4,8.5,65.6
+W01000927,Godre'r Graig,Neath Port Talbot,21.9,19.3,20.3,21.7,13.9,65.8,5.3,18.5,8.8
+W01000928,Gwaun-Cae-Gurwen 1,Neath Port Talbot,26.8,30.2,36.0,29.5,29.3,6.5,27.9,15.8,9.3
+W01000929,Gwaun-Cae-Gurwen 2,Neath Port Talbot,37.9,42.1,52.7,30.3,42.0,46.0,17.7,16.0,13.8
+W01000930,Gwynfi,Neath Port Talbot,53.0,50.7,69.1,59.3,95.1,22.1,19.4,21.6,15.4
+W01000931,Lower Brynamman,Neath Port Talbot,25.6,23.4,26.8,25.9,28.2,27.6,42.2,9.9,3.7
+W01000932,Margam 1,Neath Port Talbot,28.8,26.9,27.8,29.3,45.7,34.3,10.8,4.8,37.0
+W01000933,Margam 2,Neath Port Talbot,9.0,6.6,4.9,2.7,5.0,37.8,1.1,1.6,29.3
+W01000934,Neath East 1,Neath Port Talbot,52.0,49.7,63.8,64.6,59.3,17.3,27.0,42.4,81.1
+W01000935,Neath East 2,Neath Port Talbot,49.1,42.8,70.1,63.1,45.8,3.9,21.5,63.1,86.0
+W01000936,Neath East 3,Neath Port Talbot,45.7,52.0,50.1,51.1,60.0,38.6,9.6,37.4,32.3
+W01000937,Neath East 4,Neath Port Talbot,37.8,37.3,41.1,45.3,39.0,24.8,13.2,25.9,83.2
+W01000938,Neath North 1,Neath Port Talbot,10.3,8.5,13.3,10.7,5.1,3.0,9.4,3.5,43.1
+W01000939,Neath North 2,Neath Port Talbot,56.5,61.5,84.1,85.5,34.8,0.9,12.6,71.7,73.0
+W01000940,Neath North 3,Neath Port Talbot,40.8,52.4,53.2,51.6,44.5,21.1,12.2,24.3,5.2
+W01000941,Neath South 1,Neath Port Talbot,39.6,50.6,51.1,34.4,55.5,17.9,14.3,37.9,7.7
+W01000942,Neath South 2,Neath Port Talbot,46.4,53.7,54.8,50.3,68.4,38.8,7.9,34.0,3.9
+W01000943,Neath South 3,Neath Port Talbot,5.8,2.9,4.9,3.1,8.5,18.4,4.6,4.2,2.0
+W01000944,Onllwyn,Neath Port Talbot,34.8,34.8,44.9,26.4,38.6,42.3,32.3,15.7,17.7
+W01000945,Pelenna,Neath Port Talbot,25.1,22.9,25.1,21.5,27.8,62.9,9.2,7.1,8.5
+W01000946,Pontardawe 1,Neath Port Talbot,19.4,15.7,17.1,20.1,18.4,42.9,14.9,10.9,14.2
+W01000947,Pontardawe 2,Neath Port Talbot,27.7,34.7,38.4,31.6,22.3,26.0,12.6,13.1,2.1
+W01000948,Pontardawe 3,Neath Port Talbot,18.2,18.6,23.8,30.0,9.4,2.4,11.3,25.2,19.6
+W01000949,Port Talbot 1,Neath Port Talbot,18.5,12.1,15.7,13.3,23.4,37.9,10.0,11.1,43.4
+W01000950,Port Talbot 2,Neath Port Talbot,27.2,21.3,23.0,17.8,49.1,13.0,32.2,19.7,63.1
+W01000951,Port Talbot 3,Neath Port Talbot,35.9,30.0,42.3,45.2,33.7,8.5,29.4,48.1,68.9
+W01000952,Port Talbot 4,Neath Port Talbot,21.6,16.7,18.4,15.4,19.4,4.1,35.3,22.3,89.8
+W01000953,Resolven 1,Neath Port Talbot,29.8,26.7,33.6,31.7,26.7,52.7,16.3,15.5,23.2
+W01000954,Resolven 2,Neath Port Talbot,19.9,13.8,17.3,16.3,30.2,30.6,20.4,8.1,27.8
+W01000955,Rhos 1,Neath Port Talbot,11.5,10.0,13.1,9.8,7.0,34.1,4.1,4.1,3.9
+W01000956,Rhos 2,Neath Port Talbot,6.3,1.7,7.1,8.0,4.6,21.8,1.3,0.2,6.8
+W01000957,Sandfields East 1,Neath Port Talbot,49.5,57.5,65.2,59.7,75.4,16.9,11.3,31.5,0.7
+W01000958,Sandfields East 2,Neath Port Talbot,60.6,72.8,77.4,81.9,88.1,8.2,19.0,26.0,13.9
+W01000959,Sandfields East 3,Neath Port Talbot,17.5,11.8,19.5,17.8,32.6,18.2,1.8,24.2,12.0
+W01000960,Sandfields East 4,Neath Port Talbot,30.0,33.0,33.4,30.3,47.1,17.7,8.5,16.9,31.0
+W01000961,Sandfields West 1,Neath Port Talbot,35.6,34.3,39.7,42.9,57.5,22.9,13.8,23.5,19.1
+W01000962,Sandfields West 2,Neath Port Talbot,63.3,76.1,74.2,88.7,89.2,18.7,20.7,23.0,20.1
+W01000963,Sandfields West 3,Neath Port Talbot,45.4,51.9,53.6,54.1,70.9,20.7,15.0,22.8,12.5
+W01000964,Sandfields West 4,Neath Port Talbot,41.4,39.7,44.9,56.1,71.7,20.6,11.6,30.5,13.3
+W01000965,Seven Sisters,Neath Port Talbot,33.9,30.5,38.6,30.9,45.5,47.2,22.8,23.8,11.0
+W01000966,Tai-bach 1,Neath Port Talbot,26.1,26.0,34.8,21.2,24.2,27.1,23.1,14.6,26.6
+W01000967,Tai-bach 2,Neath Port Talbot,44.5,41.3,50.9,45.5,73.0,2.4,32.3,30.9,69.1
+W01000968,Tai-bach 3,Neath Port Talbot,22.4,20.2,19.4,17.8,32.1,18.3,5.4,17.9,74.2
+W01000969,Tonna 1,Neath Port Talbot,9.0,5.1,8.5,4.7,8.4,38.7,0.8,2.8,3.9
+W01000970,Tonna 2,Neath Port Talbot,23.5,21.8,25.6,30.9,27.4,29.7,9.7,6.7,19.5
+W01000971,Trebanos,Neath Port Talbot,22.5,16.9,19.2,19.0,26.4,40.9,36.7,7.9,12.6
+W01000973,Ystalyfera 2,Neath Port Talbot,37.1,42.0,45.5,54.4,43.2,7.8,12.3,27.0,25.5
+W01001900,Ystalyfera 1,Neath Port Talbot,32.2,32.0,42.7,38.8,35.0,18.7,29.2,24.5,4.3
+W01001985,Bryn-coch North,Neath Port Talbot,8.1,2.2,6.7,5.2,3.5,39.5,6.1,0.5,8.3
+W01001986,Bryn-coch South 3 and Dyffryn 2,Neath Port Talbot,12.9,6.0,10.9,6.8,18.7,37.0,5.2,10.0,21.5
+W01001987,Coedffranc Central 4,Neath Port Talbot,11.8,7.4,8.9,15.9,9.9,27.7,3.4,5.6,25.6
+W01001988,Coedffranc West 1,Neath Port Talbot,6.8,1.9,2.1,5.5,5.2,41.5,0.3,2.8,1.6
+W01001989,Coedffranc West 2,Neath Port Talbot,7.6,0.4,0.2,2.3,9.8,44.9,1.4,1.9,20.0
+W01001990,Cymer (Neath Port Talbot) 3,Neath Port Talbot,38.9,33.6,43.1,35.9,55.6,49.2,18.2,16.6,45.7

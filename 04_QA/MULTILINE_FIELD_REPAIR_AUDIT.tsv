@@ -1,0 +1,80 @@
+route_id	field	old_value	new_value	block_start	block_end
+FR-NEA-SU084	description		London Road to Lewis Road roundabout via Geoffrey Street, Bilton Road, Wellfield Avenue, Llewellyn Street and Lewis Road.	100	102
+FR-NEA-W012	description		Eastland Road (B4434) to Cimla Road (B4287) via Lewis Road & Westernmoor Road, Mount Pleasant	108	110
+FR-NEA-W023	description		Shelone Road crossing to Olive Branch Crescent via Elm Road, Gethin Street & Glanymor Street, Brynhyfryd	116	118
+FR-PT-SU001	description		Port Talbot to Llettyharri via Grove Place, Oakwood Street, King Street & Ynys Y Gored	120	122
+FR-PT-SU034	description		Water Street to Harbourside Road (A4241) via Green Park Street, Port Talbot	144	146
+FR-PT-SU036	description		Water Street (A4241) to The Princess Margaret Way, Aberavon via Ysguthan Road & Victoria Road, Aberavon	150	152
+FR-PT-SU041	description		Victoria Road, Aberavon to Southdown Road, Sandfields via Hospital Road, Park Drive & Acacia Avenue, Aberavon	160	162
+FR-PT-SU044	description		Afan Way (A4241) extension to Victoria Road, Aberavon avoiding overpass	164	166
+FR-PT-SU045	description		Water Street (A4241) to Neath Port Talbot Hospital via Corporation Road, Julian Terrace & Rhodes Avenue, Port Talbot	168	170
+FR-PT-SU046	description		Corporation Road Roundabout to Newton Avenue via Bailey Street, John Street & Hopkin Street, Port Talbot	172	174
+FR-PT-SU091	description		Dalton Road to Victoria Road via Moorland Road & Sandown Road, Aberavon	192	194
+FR-PT-SU113	description		NCN887 Port Talbot Town Centre around Port Talbot Multistorey Car Park and Civic Centre.	208	210
+FR-PT-SU122	description		Talbot Road to Theodore Road via Eagle Street, Devonshire Place, Gower Street, and Rice Street.	212	214
+FR-PT-W016	description		Park View to Pen Y Cae via Connaught Street & Talcennau Road, Port Talbot	220	222
+FR-PT-W018	description		Evelyn Terrace to Tan Y Groes Street to Beverley Street to Grange Street, Port Talbot	228	230
+FR-SKW-SU002	settlement		Skewen	242	244
+FR-SKW-SU002	description		Station Road to New Road (A4230) to Stanley Road to Old Road to Burrows Road (A4290), Skewen	242	244
+FR-NEA-SU083	description		Briton Ferry towards Efail Fach via Incline which is listed with Cadw for its archaeological importance.	318	320
+FR-NEA-W012-1	description		Wellfield Avenue between Wellfield Avenue T-junction and Westernmoor Road	330	332
+FR-PON-SU002	description		Herbert Street to High Street (A4603) via Holly Street, Arthur Terrace, Grove Road, Woodland Road & Brecon Road (A4603), Pontardawe	346	348
+FR-PON-W004	description		Herbert Street to James Street (A474) to Gelligron Road (A474), Pontardawe	356	358
+FR-PT-SU012	description		Margam Road (A48) to Harbour Way (A4241) via Penrhyn Street & Central Road, Taibach	370	372
+FR-PT-SU016	description		Ty Fry Road, Margam to Margam Road, Taibach via Wern Road, Geifr Road, Penderyn Avenue, Groeswen Park & Groes Wen Lane, Taibach	376	378
+FR-PT-SU047	description		Afan Way (A4241) to Rhodes Avenue via Pendarvis Street & Brwyna Avenue, Port Talbot	386	388
+FR-PT-SU059	description		Golden Avenue to Purcell Avenue via Citrine Avenue, Silver Avenue & Parry Road, Sandfields	398	400
+FR-PT-SU087	description		Baglan Primary School to Blaenbaglan Primary School via Lodge Drive, Willow Grove & Maes Ty Canol, Baglan	410	412
+FR-PT-SU099	description		Newbridge Road to Moorland Road via Lake Road, St Paul's Road & Sunny Road, Aberavon	414	416
+FR-PT-SU105	description		New crossing or replacement bridge over the A48 from Briton Ferry McDonalds to the Quays	418	420
+FR-PT-W0050	description		Commercial Road to Harbour Way / Port Talbot Works West Gate roundabout via Central Road and Harbour Way	432	434
+FR-PT-W022	description		Commercial Road to Dyffryn Road via Caradog Street & Constant Road, Taibach	440	442
+FR-CROE-W003	description		Viaduct Road to Croeserw via Eastern Avenue, South Avenue and Bryn Siriol	466	468
+FR-GCG-SU001	settlement		Gwaun Cae Gurwen	500	502
+FR-GCG-SU002	settlement		Gwaun Cae Gurwen	506	508
+FR-GCG-SU003	settlement		Gwaun Cae Gurwen	510	512
+FR-GCG-SU004	settlement		Gwaun Cae Gurwen	514	516
+FR-PT-SU053	description		RNLI Port Talbot Lifeboat Station to Purcell Avenue via The Princess Margaret Way and Scarlet Avenue	582	584
+FR-PT-SU067	description		Christchurch Road to Neath Port Talbot Hospital via Aberavon Road, Port Talbot	588	590
+FR-PT-SU069	description		Seaway Parade (A4241) to Neath Port Talbot Hospital via Baglan Way, Port Talbot	594	596
+FR-PT-SU080	description		Sunnycroft Roundabout to Baglan Way via Seaway Parade (A4241), Baglan	600	602
+FR-ADU-SU001	description		Ffynnon Dawel, access to residential area from Main Road (A4230, A4109), Aberdulais	661	663
+FR-ADU-SU002	description		Tonna to Cadoxton via Main Road (A4230, A4109, A465), Station Road & Dulais Fach Road (B4434), Neath	665	667
+FR-BLAE-SU001	description		Cwmgwrach to B4242 via Blaengwrach, Heol Wenallt - High Street - Chain Road - A465, Neath	669	671
+FR-BLAE-SU002	description		Blaengwrach to Glyn Neath via Empire Avenue & Parish Road, Neath	673	675
+FR-BRYN-SU005	settlement		Bryncoch	679	681
+FR-BRYN-SU005	description		Dŵr y Felin to Penywern Road via Llygad Yr Haul, Caerwern	679	681
+FR-BRYN-SU008	settlement		Bryncoch	685	687
+FR-BRYN-SU008	description		Llewelyn Road to Penywern Road (A474) via Llewellyn Avenue & Dynevor Avenue, Caerwern , Bryncoch	685	687
+FR-GCG-C001	settlement		Gwaun Cae Gurwen	709	711
+FR-GCG-SU005	settlement		Gwaun-Cae-Gurwen	713	715
+FR-NEA-SU066	description		New Road to Ashleigh Terrace (B4290), Llandarcy - Jersey Marine	753	755
+FR-NEA-SU082	description		Monastery Road, Neath to Neath Canal Towing Path over the Neath River	759	761
+FR-NEA-W011	description		Gnoll Estate Country Park path to Cimla Road (B4287) via Hawthorn Avenue & Cimla Crescent, Neath	763	765
+FR-PON-SU004	description		Ynysmeudwy Road to New Road to Brecon Road (B4603), Pontardawe	771	773
+FR-PON-SU005	description		Swansea Road (B4603) to Cwmtawe Comprehensive School, Pontardawe	775	777
+FR-PON-SU019	description		New Road, Rhos to Graig Road (A474), Alltwen via Pen Yr Alltwen, Bryn Llewelyn & Alltwen Hill	785	787
+FR-PON-SU024	description		Cwmtawe Comprehensive School to NCN 43 link, Pontardawe	793	795
+FR-PON-W007	description		Cwmtawe Comprehensive School to Ynisderw Road, Pontardawe	801	803
+FR-PON-W011	description		Gywn Street to Alltwen Hill via Penrhiwiau, Heol Glanllechau & Lon Tanyrallt, Alt-Wen	807	809
+FR-PT-SU017	description		Abbots Close to Ty Fry Road & Landore Avenue via Margam Road, Margam	817	819
+FR-PT-SU092	description		Knights Road to Ty'r Groes Drive via Landore Avenue, Ty Fry Road, Bertha Road & College Green, Margam	841	843
+FR-PT-SU115	description		Village Road to Moor Road allotments via traffic-free path between Village Gardens and Brooklyn Gardens	851	853
+FR-PT-SU117	description		Village Road to Moor Road allotments via traffic-free path between Windsor Village and Pentre Afan	855	857
+FR-PT-W006	description		Newbridge Road to Aberavon Promenade via Darwin Road, Mariners Point & Mariners Quay, Aberavon	861	863
+FR-SEV-SU002	description		Dulais Road & Church Road (A4109) to Martyn’s Avenue, Seven Sisters	879	881
+FR-SKW-SU006	settlement		Skewen	889	891
+FR-SKW-SU006	description		Leisure Complex (B4290) to Mid & West Wales Fire Brigade (A48), Skewen via Cycle Way	889	891
+FR-SKW-SU011	settlement		Skewen	895	897
+FR-SKW-SU011	description		Neath Abbey Business Park link to Monastery Road, Neath Abbey	895	897
+FR-BRYN-C002	description		Main Road to Furzeland Drive via footpath behind Bryncoch C in W Primary School	905	907
+FR-BRYN-SU0002	description		Dŵr-Y-Felyn Road to Main Road via Cloda Avenue & Ty'n Yr Heol Road, Caerwern	909	911
+FR-BRYN-W005	settlement		Bryncoch	933	935
+FR-BRYN-W005	description		Leiros Parc Drive to Penywern Road (A474) via Herons Way & Daphne Road, Rhydding	933	935
+FR-GCG-W001	settlement		Gwaun Cae Gurwen	951	953
+FR-NEA-SU068	description		Ffordd Coed Darcy to Ffordd Amazon path, Llandarcy - Jersey Marine	999	1001
+FR-PON-SU022	description		Neath Road (A474), Rhos to Alltwen Hill, Alltwen via Primrose Lane, path, Lon Y Wern & Heol Y Parc	1027	1029
+FR-PT-SU095	description		A48 to Bridgend County Council Boundary (railway line) via Water Street (B4283)	1051	1053
+FR-PT-SU116	description		Village Road to Moor Road allotments via traffic-free path between Pentre Afan and Village Gardens	1057	1059
+FR-SKW-SU004	description		Crymlyn Road to Jersey Marine Junction North, Skewen via Cycle Way	1067	1069
+FR-TON-W001	description		Henfaes Road / Quarry Road junction to Tonnau Primary School via School Road	1079	1081

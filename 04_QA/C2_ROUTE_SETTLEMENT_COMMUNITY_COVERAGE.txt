@@ -1,0 +1,48 @@
+NPT C2 ROUTE SETTLEMENT / COMMUNITY COVERAGE AUDIT
+
+ROUTE_N=416
+UNIQUE_ROUTE_SETTLEMENT_N=20
+NPT_COMMUNITY_FEATURE_N=33
+NPT_LOCAL_AUTH=CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT
+
+DIRECT_COMMUNITY_MATCH_N=13
+DIRECT_LOCALITY_MATCH_N=2
+QUALIFIED_LOCALITY_MATCH_N=1
+AMBIGUOUS_DIRECT_MATCH_N=0
+UNRESOLVED_N=4
+
+SETTLEMENT_CLASSIFICATIONS
+Blaengwrach	routes=2	DIRECT_COMMUNITY_MATCH	candidate=Blaengwrach
+Brynamman	routes=7	QUALIFIED_LOCALITY_MATCH	candidate=Gwaun-Cae-Gurwen
+Bryncoch	routes=18	UNRESOLVED	candidate=
+Cilfrew	routes=7	DIRECT_LOCALITY_MATCH	candidate=Blaenhonddan
+Croeserw	routes=4	UNRESOLVED	candidate=
+Crynant	routes=3	DIRECT_COMMUNITY_MATCH	candidate=Crynant
+Cwmafan	routes=15	UNRESOLVED	candidate=
+Cwmavon	routes=1	DIRECT_COMMUNITY_MATCH	candidate=Cwmavon
+Cymmer	routes=5	DIRECT_LOCALITY_MATCH	candidate=Cymer and Glyncorrwg
+Glynneath	routes=7	DIRECT_COMMUNITY_MATCH	candidate=Glynneath
+Gwaun Cae Gurwen	routes=6	DIRECT_COMMUNITY_MATCH	candidate=Gwaun-Cae-Gurwen
+Gwaun-Cae-Gurwen	routes=1	DIRECT_COMMUNITY_MATCH	candidate=Gwaun-Cae-Gurwen
+Margam	routes=1	DIRECT_COMMUNITY_MATCH	candidate=Margam
+Neath	routes=126	DIRECT_COMMUNITY_MATCH	candidate=Neath
+Pontardawe	routes=40	DIRECT_COMMUNITY_MATCH	candidate=Pontardawe
+Port Talbot	routes=119	DIRECT_COMMUNITY_MATCH	candidate=Port Talbot
+Resolven	routes=11	DIRECT_COMMUNITY_MATCH	candidate=Resolven
+Seven Sisters	routes=6	DIRECT_COMMUNITY_MATCH	candidate=Seven Sisters
+Skewen	routes=32	UNRESOLVED	candidate=
+Tonna	routes=5	DIRECT_COMMUNITY_MATCH	candidate=Tonna
+
+UNRESOLVED_OR_AMBIGUOUS
+Bryncoch	routes=18	best=0.762|Blaenhonddan|LOCALITY|Bryn-Coch North
+Croeserw	routes=4	best=0.640|Gwynfi and Croeserw|COMMUNITY|Gwynfi and Croeserw
+Cwmafan	routes=15	best=0.714|Cwmavon|COMMUNITY|Cwmavon
+Skewen	routes=32	best=0.462|Pelenna|COMMUNITY|Pelenna
+
+DIAGNOSTIC_ONLY=YES
+COMMUNITY_GEOGRAPHY_SELECTED=NO
+SETTLEMENT_CROSSWALK_FROZEN=NO
+COMMUNITY_TO_LSOA_INTERSECTION_PERFORMED=NO
+WIMD_VALUES_ASSIGNED_TO_ROUTES=NO
+NORMALISATION_PERFORMED=NO
+MCDA_RESULTS_CALCULATED=NO

@@ -1,0 +1,69 @@
+NPT C5 ACTIVE NAPTAN / COMMUNITY SEMANTICS AUDIT
+
+STATUS_RULE_CANDIDATE=ACTIVE_ONLY
+ACTIVE_STATUS_FILTER_APPLIED_FOR_DIAGNOSTIC=YES
+
+SELECTED_COMMUNITY_ACTIVE_RECORD_N=783
+SELECTED_COMMUNITY_N=16
+
+ACTIVE_STOPTYPE_COUNTS
+BCT=758
+BCS=17
+RLY=2
+RSE=6
+
+ACTIVE_MODE_GROUP_COUNTS
+BUS_COACH=775
+RAIL=8
+OTHER=0
+
+UNIQUE_COMMONNAME_COUNTS
+BUS_COACH=492
+RAIL=3
+OTHER=0
+
+INACTIVE_STOPTYPE_COUNTS
+BCT=31
+
+ACTIVE_OUTSIDE_SELECTED_COMMUNITIES
+BCS=14
+BCT=1565
+RLY=10
+RSE=19
+
+COMMUNITY_SUMMARY
+Blaengwrach	BCT=6	BCS=0	RLY=0	RSE=0	bus_records=6	rail_records=0	bus_commonname_n=6	rail_commonname_n=0
+Blaenhonddan	BCT=100	BCS=0	RLY=0	RSE=0	bus_records=100	rail_records=0	bus_commonname_n=61	rail_commonname_n=0
+Coedffranc	BCT=83	BCS=0	RLY=1	RSE=2	bus_records=83	rail_records=3	bus_commonname_n=55	rail_commonname_n=1
+Crynant	BCT=24	BCS=0	RLY=0	RSE=0	bus_records=24	rail_records=0	bus_commonname_n=15	rail_commonname_n=0
+Cwmavon	BCT=56	BCS=0	RLY=0	RSE=0	bus_records=56	rail_records=0	bus_commonname_n=40	rail_commonname_n=0
+Cymer and Glyncorrwg	BCT=42	BCS=0	RLY=0	RSE=0	bus_records=42	rail_records=0	bus_commonname_n=25	rail_commonname_n=0
+Glynneath	BCT=45	BCS=0	RLY=0	RSE=0	bus_records=45	rail_records=0	bus_commonname_n=26	rail_commonname_n=0
+Gwaun-Cae-Gurwen	BCT=38	BCS=0	RLY=0	RSE=0	bus_records=38	rail_records=0	bus_commonname_n=24	rail_commonname_n=0
+Gwynfi and Croeserw	BCT=41	BCS=0	RLY=0	RSE=0	bus_records=41	rail_records=0	bus_commonname_n=25	rail_commonname_n=0
+Margam	BCT=22	BCS=0	RLY=0	RSE=0	bus_records=22	rail_records=0	bus_commonname_n=13	rail_commonname_n=0
+Neath	BCT=136	BCS=11	RLY=1	RSE=3	bus_records=147	rail_records=4	bus_commonname_n=97	rail_commonname_n=1
+Pontardawe	BCT=59	BCS=0	RLY=0	RSE=0	bus_records=59	rail_records=0	bus_commonname_n=41	rail_commonname_n=0
+Port Talbot	BCT=38	BCS=6	RLY=0	RSE=1	bus_records=44	rail_records=1	bus_commonname_n=31	rail_commonname_n=1
+Resolven	BCT=25	BCS=0	RLY=0	RSE=0	bus_records=25	rail_records=0	bus_commonname_n=17	rail_commonname_n=0
+Seven Sisters	BCT=27	BCS=0	RLY=0	RSE=0	bus_records=27	rail_records=0	bus_commonname_n=14	rail_commonname_n=0
+Tonna	BCT=16	BCS=0	RLY=0	RSE=0	bus_records=16	rail_records=0	bus_commonname_n=9	rail_commonname_n=0
+
+SEMANTIC_BOUNDARY
+BCT=ON_STREET_BUS_COACH_STOP
+BCS=BUS_COACH_STATION_BAY_OR_STAND
+RLY=NATIONAL_RAIL_ACCESS_AREA
+RSE=NATIONAL_RAIL_STATION_ENTRANCE
+RAW_RECORD_COUNTS_MIX_DIFFERENT_NODE_SEMANTICS=YES
+RAIL_RLY_AND_RSE_MAY_REPRESENT_SAME_STATION_COMPLEX=YES
+UNIQUE_COMMONNAME_IS_DIAGNOSTIC_NOT_FROZEN_STOP_GROUPING=YES
+
+DIAGNOSTIC_ONLY=YES
+C5_ACTIVE_STOP_FILTER_FROZEN=NO
+C5_STOPTYPE_RULE_FROZEN=NO
+C5_MODE_AGGREGATION_RULE_FROZEN=NO
+C5_CONSTRUCT_FROZEN=NO
+C5_ROUTE_RAW_VALUES_ASSIGNED=NO
+C5_NORMALISATION_PERFORMED=NO
+C5_WEIGHT_ASSIGNED=NO
+MCDA_RESULTS_CALCULATED=NO

@@ -1,0 +1,417 @@
+published_order,route_id,section,settlement,route_use,description,impact_class,impact_ordinal
+1,FR-NEA-SU0003,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,Neath Station forecourt,VERY_HIGH,5
+2,FR-NEA-SU0004,HIGH_PRIORITY_SECTION,Neath,Cycling,"Water Street, Neath",VERY_HIGH,5
+3,FR-NEA-SU002-1,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,Brynhyfryd Road to Briton Ferry Road,VERY_HIGH,5
+4,FR-NEA-SU0031,HIGH_PRIORITY_SECTION,Neath,Cycling,"Victoria Gardens, Neath",VERY_HIGH,5
+5,FR-NEA-SU008,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,"The Square to Neath Abbey Road, Neath",VERY_HIGH,5
+6,FR-NEA-SU010,HIGH_PRIORITY_SECTION,Neath,Cycling,Windsor Road to Bridge Street,VERY_HIGH,5
+7,FR-NEA-SU011,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,Milland Road to Commercial Street,VERY_HIGH,5
+8,FR-NEA-SU021,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,London Road to Angel Square,VERY_HIGH,5
+9,FR-NEA-SU022,HIGH_PRIORITY_SECTION,Neath,Cycling,"Alfred Street, Neath",VERY_HIGH,5
+10,FR-NEA-SU023,HIGH_PRIORITY_SECTION,Neath,Cycling,"St David Street, Neath",VERY_HIGH,5
+11,FR-NEA-SU026,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,"Old Road, Cwrt Sart",VERY_HIGH,5
+12,FR-NEA-SU028,HIGH_PRIORITY_SECTION,Neath,Cycling,Brynhyfryd Road,VERY_HIGH,5
+13,FR-NEA-SU029,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,Cimla Road to Milland Road,VERY_HIGH,5
+14,FR-NEA-SU030,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,Briton Ferry Train Station to NCN 4 & 46,VERY_HIGH,5
+15,FR-NEA-SU032,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,Neath to Briton Ferry,VERY_HIGH,5
+16,FR-NEA-SU033,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,Key link to settlements,VERY_HIGH,5
+17,FR-NEA-SU034,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,Windsor Road to Briton Ferry Road via Pendrill Street,VERY_HIGH,5
+18,FR-NEA-SU035,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,Route to Melin school,VERY_HIGH,5
+19,FR-NEA-SU036,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,Route to Melin School,VERY_HIGH,5
+20,FR-NEA-SU037,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,Cimla to Briton Ferry,VERY_HIGH,5
+21,FR-NEA-SU049-C,HIGH_PRIORITY_SECTION,Neath,Cycling,"Beechwood Avenue, Neath",VERY_HIGH,5
+22,FR-NEA-SU054,HIGH_PRIORITY_SECTION,Neath,Cycling,"Alfo Road, Neath",VERY_HIGH,5
+23,FR-NEA-SU058,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,"Old Road, Cwrt Sart",VERY_HIGH,5
+24,FR-NEA-SU059,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,Llansawel Crescent,VERY_HIGH,5
+25,FR-NEA-SU061,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,"Regent Street West, Briton Ferry",VERY_HIGH,5
+26,FR-NEA-SU062,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,"Rockingham Terrace to Railway Terrace, Briton Ferry",VERY_HIGH,5
+27,FR-NEA-SU064,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,"Rockingham Terrace to Neath Road (A474) via Hoo Street, Briton Ferry",VERY_HIGH,5
+28,FR-NEA-SU065,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,"Neath Road (A474) to Villiers Street, Briton Ferry",VERY_HIGH,5
+29,FR-NEA-SU084,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,"London Road to Lewis Road roundabout via Geoffrey Street, Bilton Road, Wellfield Avenue, Llewellyn Street and Lewis Road.",VERY_HIGH,5
+30,FR-NEA-W004,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,"Shufflebotham Lane, Neath",VERY_HIGH,5
+31,FR-NEA-W010,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,"Creswell Road, Neath",VERY_HIGH,5
+32,FR-NEA-W012,HIGH_PRIORITY_SECTION,Neath,Walking,"Eastland Road (B4434) to Cimla Road (B4287) via Lewis Road & Westernmoor Road, Mount Pleasant",VERY_HIGH,5
+33,FR-NEA-W013,HIGH_PRIORITY_SECTION,Neath,Walking,"Crythan Road to Briton Ferry Road (A474), Neath",VERY_HIGH,5
+34,FR-NEA-W017,HIGH_PRIORITY_SECTION,Neath,Walking,Pencaerau to Mount Pleasant via Old Road,VERY_HIGH,5
+35,FR-NEA-W023,HIGH_PRIORITY_SECTION,Neath,Walking,"Shelone Road crossing to Olive Branch Crescent via Elm Road, Gethin Street & Glanymor Street, Brynhyfryd",VERY_HIGH,5
+36,FR-PT-SU001,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Port Talbot to Llettyharri via Grove Place, Oakwood Street, King Street & Ynys Y Gored",VERY_HIGH,5
+37,FR-PT-SU010,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Dyffryn Road to Central Road via Woodfield Street, Taibach",VERY_HIGH,5
+38,FR-PT-SU011-C,HIGH_PRIORITY_SECTION,Port Talbot,Cycling,"Commercial Road to Theodore Road, Taibach",VERY_HIGH,5
+39,FR-PT-SU014-C,HIGH_PRIORITY_SECTION,Port Talbot,Cycling,"Dyffryn Road, Taibach to Ty Fry Road, Margam via Margam Road (A48)",VERY_HIGH,5
+40,FR-PT-SU023,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Forge Road to Oakwood Street, Port Talbot",VERY_HIGH,5
+41,FR-PT-SU026,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Station Road, Port Talbot to Port Talbot Shopping Centre",VERY_HIGH,5
+42,FR-PT-SU027,HIGH_PRIORITY_SECTION,Port Talbot,Cycling,"Station Road, Port Talbot",VERY_HIGH,5
+43,FR-PT-SU028,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Cramic Way to Heilbron Way (A48), Port Talbot",VERY_HIGH,5
+44,FR-PT-SU029,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Heilbronn Way (A48), Port Talbot",VERY_HIGH,5
+45,FR-PT-SU032,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Talbot Road (A48), Port Talbot",VERY_HIGH,5
+46,FR-PT-SU034,HIGH_PRIORITY_SECTION,Port Talbot,Cycling,"Water Street to Harbourside Road (A4241) via Green Park Street, Port Talbot",VERY_HIGH,5
+47,FR-PT-SU035,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Green Park Street, Port Talbot",VERY_HIGH,5
+48,FR-PT-SU036,HIGH_PRIORITY_SECTION,Port Talbot,Cycling,"Water Street (A4241) to The Princess Margaret Way, Aberavon via Ysguthan Road & Victoria Road, Aberavon",VERY_HIGH,5
+49,FR-PT-SU037,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"The Princess Margaret Way to Vivian Park Drive via Dalton Road, Aberavon",VERY_HIGH,5
+50,FR-PT-SU038,HIGH_PRIORITY_SECTION,Port Talbot,Cycling,"Farm Drive to Dalton Road via Severn Crescent & Swn Y Mor, Aberavon",VERY_HIGH,5
+51,FR-PT-SU039,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Moorland Road to Dalton Road via Romney Road, Aberavon",VERY_HIGH,5
+52,FR-PT-SU041,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Victoria Road, Aberavon to Southdown Road, Sandfields via Hospital Road, Park Drive & Acacia Avenue, Aberavon",VERY_HIGH,5
+53,FR-PT-SU044,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Afan Way (A4241) extension to Victoria Road, Aberavon avoiding overpass",VERY_HIGH,5
+54,FR-PT-SU045,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Water Street (A4241) to Neath Port Talbot Hospital via Corporation Road, Julian Terrace & Rhodes Avenue, Port Talbot",VERY_HIGH,5
+55,FR-PT-SU046,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Corporation Road Roundabout to Newton Avenue via Bailey Street, John Street & Hopkin Street, Port Talbot",VERY_HIGH,5
+56,FR-PT-SU048,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Newton Avenue, Port Talbot",VERY_HIGH,5
+57,FR-PT-SU055,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Western Avenue, Sandfields",VERY_HIGH,5
+58,FR-PT-SU062,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Fairway, Sandfields",VERY_HIGH,5
+59,FR-PT-SU063,HIGH_PRIORITY_SECTION,Port Talbot,Cycling,"Southdown Road, Sandfields",VERY_HIGH,5
+60,FR-PT-SU081,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Baglan Road (A48) to Heilbron Way (B4286), Baglan",VERY_HIGH,5
+61,FR-PT-SU082,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Prior Street link to Forge Road, Port Talbot",VERY_HIGH,5
+62,FR-PT-SU088,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Old Road to Neath Road (A474) via Swan Road, Baglan",VERY_HIGH,5
+63,FR-PT-SU091,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Dalton Road to Victoria Road via Moorland Road & Sandown Road, Aberavon",VERY_HIGH,5
+64,FR-PT-SU097,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,Marine Drive,VERY_HIGH,5
+65,FR-PT-SU098,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Glan Hafren to Baglan Primary School, Port Talbot",VERY_HIGH,5
+66,FR-PT-SU100,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,Afan Way (A4241) to Vivian Park Drive via Poplars & Subway,VERY_HIGH,5
+67,FR-PT-SU102,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Vivian Park Drive, Aberavon",VERY_HIGH,5
+68,FR-PT-SU103,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Water Street (A4241) to Aberafan Shopping Centre, Port Talbot",VERY_HIGH,5
+69,FR-PT-SU104,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Bailey Steet toward Port Talbot Town, Port Talbot",VERY_HIGH,5
+70,FR-PT-SU113,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,NCN887 Port Talbot Town Centre around Port Talbot Multistorey Car Park and Civic Centre.,VERY_HIGH,5
+71,FR-PT-SU122,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Talbot Road to Theodore Road via Eagle Street, Devonshire Place, Gower Street, and Rice Street.",VERY_HIGH,5
+72,FR-PT-W0010,HIGH_PRIORITY_SECTION,Port Talbot,Walking,"Duke Street, Prince Street, Pant Celydd, Toronto Avenue, Knights Road,",VERY_HIGH,5
+73,FR-PT-W016,HIGH_PRIORITY_SECTION,Port Talbot,Walking,"Park View to Pen Y Cae via Connaught Street & Talcennau Road, Port Talbot",VERY_HIGH,5
+74,FR-PT-W017,HIGH_PRIORITY_SECTION,Port Talbot,Walking,"Abbey Road (A4107) to Beverley Street via Connaught Street, Port Talbot",VERY_HIGH,5
+75,FR-PT-W018,HIGH_PRIORITY_SECTION,Port Talbot,Walking,"Evelyn Terrace to Tan Y Groes Street to Beverley Street to Grange Street, Port Talbot",VERY_HIGH,5
+76,FR-PT-W019,HIGH_PRIORITY_SECTION,Port Talbot,Walking,"Manor Street, Port Talbot",VERY_HIGH,5
+77,FR-PT-W020,HIGH_PRIORITY_SECTION,Port Talbot,Walking,"Oakwood Street, Port Talbot",VERY_HIGH,5
+78,FR-SKW-SU0002,HIGH_PRIORITY_SECTION,Skewen,Walking and Cycling,"Siding Terrace & New Road (A4230) to Stanley Road, Skewen",VERY_HIGH,5
+79,FR-SKW-SU0003,HIGH_PRIORITY_SECTION,Skewen,Walking and Cycling,"Dynevor Road to Station Road, Skewen",VERY_HIGH,5
+80,FR-SKW-SU001,HIGH_PRIORITY_SECTION,Skewen,Walking and Cycling,"New Road & St John's Terrace (A4230), Skewen",VERY_HIGH,5
+81,FR-SKW-SU002,HIGH_PRIORITY_SECTION,Skewen,Walking and Cycling,"Station Road to New Road (A4230) to Stanley Road to Old Road to Burrows Road (A4290), Skewen",VERY_HIGH,5
+82,FR-SKW-SU019,HIGH_PRIORITY_SECTION,Skewen,Walking and Cycling,Brookville Drive to Woodland Close to Dynevor Road,VERY_HIGH,5
+83,FR-SKW-SU021,HIGH_PRIORITY_SECTION,Skewen,Walking and Cycling,"Wern Road to Stanley Road, Skewen",VERY_HIGH,5
+84,FR-SKW-SU024,HIGH_PRIORITY_SECTION,Skewen,Walking and Cycling,Skewen Park,VERY_HIGH,5
+85,FR-SKW-W001,HIGH_PRIORITY_SECTION,Skewen,Walking,"Cae Nant Terrace link to Picton Road, Skewen",VERY_HIGH,5
+86,FR-SKW-W004,HIGH_PRIORITY_SECTION,Skewen,Walking,"Queens Road, Skewen",VERY_HIGH,5
+87,FR-CWM-SU001,HIGH_PRIORITY_SECTION,Cwmafan,Walking and Cycling,"Heol Camlas, Cwmafan",HIGH,4
+88,FR-CWM-SU002,HIGH_PRIORITY_SECTION,Cwmafan,Walking and Cycling,"Depot Road, Cwmafan",HIGH,4
+89,FR-CWM-W001,HIGH_PRIORITY_SECTION,Cwmafan,Walking,"Cwmafan Road, Cwmafan",HIGH,4
+90,FR-CWM-W004,HIGH_PRIORITY_SECTION,Cwmafan,Walking and Cycling,"NCN 887, Cwmafan",HIGH,4
+91,FR-CWM-W005,HIGH_PRIORITY_SECTION,Cwmafan,Walking,Heol Jiwbili,HIGH,4
+92,FR-GLYN-SU005,HIGH_PRIORITY_SECTION,Glynneath,Walking and Cycling,"B4242, Glyn-Neath",HIGH,4
+93,FR-GLYN-SU006,HIGH_PRIORITY_SECTION,Glynneath,Walking and Cycling,Maes Y Parc,HIGH,4
+94,FR-GLYN-W001,HIGH_PRIORITY_SECTION,Glynneath,Walking,Park Avenue to Morfa Glas,HIGH,4
+95,FR-NAB-SU013,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,The Highlands to Drummau Road,HIGH,4
+96,FR-NEA-SU005,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,"Llantwit Road (B4434) to Pen Y Dre to Prince of Wales Drive, Neath",HIGH,4
+97,FR-NEA-SU006,HIGH_PRIORITY_SECTION,Neath,Cycling,"Riverside Drive (B4434), Neath",HIGH,4
+98,FR-NEA-SU012,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,Milland Road,HIGH,4
+99,FR-NEA-SU013,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,"Gibbs Row, NCN 46 to Neath Train Station",HIGH,4
+100,FR-NEA-SU014,HIGH_PRIORITY_SECTION,Neath,Cycling,Maes Yr Haf Road to Neath Station,HIGH,4
+101,FR-NEA-SU015,HIGH_PRIORITY_SECTION,Neath,Cycling,"Castle Street, Neath",HIGH,4
+102,FR-NEA-SU016,HIGH_PRIORITY_SECTION,Neath,Cycling,"Wind Street, Neath",HIGH,4
+103,FR-NEA-SU017,HIGH_PRIORITY_SECTION,Neath,Cycling,Prince of Wales Drive,HIGH,4
+104,FR-NEA-SU018,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,Rosser Street,HIGH,4
+105,FR-NEA-SU019,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,Gnoll Park Road to Llantwit Road,HIGH,4
+106,FR-NEA-SU020,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,Hane Street,HIGH,4
+107,FR-NEA-SU024,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,"Preswylfa Brook to Victoria GaRoadens, Neath",HIGH,4
+108,FR-NEA-SU025,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,Milland Road,HIGH,4
+109,FR-NEA-SU027,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,"Afan Valley Road, Cimla",HIGH,4
+110,FR-NEA-SU031,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,Church Street to Bethel Street,HIGH,4
+111,FR-NEA-SU038,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,"St Joseph's School, Cimla",HIGH,4
+112,FR-NEA-SU051,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,"Milland Road, Neath",HIGH,4
+113,FR-NEA-SU053,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,Old Road to Primrose Road,HIGH,4
+114,FR-NEA-SU060,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,"Giants Grave Road, Giants Grave",HIGH,4
+115,FR-NEA-SU063,HIGH_PRIORITY_SECTION,Neath,Cycling,"Wharf Road, Briton Ferry",HIGH,4
+116,FR-NEA-SU083,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,Briton Ferry towards Efail Fach via Incline which is listed with Cadw for its archaeological importance.,HIGH,4
+117,FR-NEA-W003,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,"Old Market Street, Neath",HIGH,4
+118,FR-NEA-W007,HIGH_PRIORITY_SECTION,Neath,Walking and Cycling,"Gnoll Park Road to Dyfed Road via Foster Road & Woodland Road, Neath",HIGH,4
+119,FR-NEA-W008,HIGH_PRIORITY_SECTION,Neath,Walking,"Neath Train Station to Car Park, Neath",HIGH,4
+120,FR-NEA-W009,HIGH_PRIORITY_SECTION,Neath,Walking,"Fairyland to Dyfed Road, Neath",HIGH,4
+121,FR-NEA-W012-1,HIGH_PRIORITY_SECTION,Neath,Walking,Wellfield Avenue between Wellfield Avenue T-junction and Westernmoor Road,HIGH,4
+122,FR-NEA-W014,HIGH_PRIORITY_SECTION,Neath,Walking,"D C Griffiths Way, Neath",HIGH,4
+123,FR-NEA-W016,HIGH_PRIORITY_SECTION,Neath,Walking,"Caederwen Road to Groves Road to Kingdon Owen Road, Mount Pleasant",HIGH,4
+124,FR-NEA-W020,HIGH_PRIORITY_SECTION,Neath,Walking,"Herbert Road to A474 via Evan's Road & School Road, Pencaerau",HIGH,4
+125,FR-NEA-W024,HIGH_PRIORITY_SECTION,Neath,Walking,"George Street, Mount Pleasant",HIGH,4
+126,FR-NEA-W025,HIGH_PRIORITY_SECTION,Neath,Walking,The Parade to Neath Station via Maes Yr Haf Road and subway,HIGH,4
+127,FR-PON-C0010,HIGH_PRIORITY_SECTION,Pontardawe,Cycling,Glan Yr Afon Roundabout to Gurnos Road via B4599,HIGH,4
+128,FR-PON-SU002,HIGH_PRIORITY_SECTION,Pontardawe,Walking and Cycling,"Herbert Street to High Street (A4603) via Holly Street, Arthur Terrace, Grove Road, Woodland Road & Brecon Road (A4603), Pontardawe",HIGH,4
+129,FR-PON-SU006,HIGH_PRIORITY_SECTION,Pontardawe,Cycling,"Wern Road to NCN 43, Ystalyfera",HIGH,4
+130,FR-PON-SU017,HIGH_PRIORITY_SECTION,Pontardawe,Walking and Cycling,"A474, Pontardawe",HIGH,4
+131,FR-PON-SU033,HIGH_PRIORITY_SECTION,Pontardawe,Walking and Cycling,Ynysderw Park Road to Herbert Street via A474 Swansea Road,HIGH,4
+132,FR-PON-W004,HIGH_PRIORITY_SECTION,Pontardawe,Walking,"Herbert Street to James Street (A474) to Gelligron Road (A474), Pontardawe",HIGH,4
+133,FR-PT-C002,HIGH_PRIORITY_SECTION,Port Talbot,Cycling,"Port Talbot Bus Station to NCN 4, Port Talbot",HIGH,4
+134,FR-PT-SU006,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Wildbrook to Dyffryn Road via Conduit Place & Conduit Street, Taibach",HIGH,4
+135,FR-PT-SU007,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Park View, Port Talbot to Dyffryn Road via M4, Taibach",HIGH,4
+136,FR-PT-SU009,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Incline Row to Dyffryn Road, Taibach",HIGH,4
+137,FR-PT-SU012,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Margam Road (A48) to Harbour Way (A4241) via Penrhyn Street & Central Road, Taibach",HIGH,4
+138,FR-PT-SU013,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Prince Street, Taibach",HIGH,4
+139,FR-PT-SU016,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Ty Fry Road, Margam to Margam Road, Taibach via Wern Road, Geifr Road, Penderyn Avenue, Groeswen Park & Groes Wen Lane, Taibach",HIGH,4
+140,FR-PT-SU024,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Mansel Street, Port Talbot",HIGH,4
+141,FR-PT-SU042,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Newbridge Road, Aberavon link to Riverside Road, Port Talbot",HIGH,4
+142,FR-PT-SU043,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Afan Way (A4241) to Newbridge Road, Aberavon via Harvey Crescent",HIGH,4
+143,FR-PT-SU047,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Afan Way (A4241) to Rhodes Avenue via Pendarvis Street & Brwyna Avenue, Port Talbot",HIGH,4
+144,FR-PT-SU049,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Afan Way to Julian Terrace via Frederick Street & Lilian Street, Port Talbot",HIGH,4
+145,FR-PT-SU050,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Pendarvis Terrace, Aberavon",HIGH,4
+146,FR-PT-SU054,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Purcell Avenue to Handel Avenue to Seaway Parade, Sandfields",HIGH,4
+147,FR-PT-SU058,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Golden Avenue, Sandfields",HIGH,4
+148,FR-PT-SU059,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Golden Avenue to Purcell Avenue via Citrine Avenue, Silver Avenue & Parry Road, Sandfields",HIGH,4
+149,FR-PT-SU066,HIGH_PRIORITY_SECTION,Port Talbot,Cycling,"Southville Road, Sandfields",HIGH,4
+150,FR-PT-SU084,HIGH_PRIORITY_SECTION,Port Talbot,Walking,"Pinewood Terrace, Baglan",HIGH,4
+151,FR-PT-SU085,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Old Road to Sunny Mount via Willow Way & Glan Hafren, Baglan",HIGH,4
+152,FR-PT-SU087,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Baglan Primary School to Blaenbaglan Primary School via Lodge Drive, Willow Grove & Maes Ty Canol, Baglan",HIGH,4
+153,FR-PT-SU099,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Newbridge Road to Moorland Road via Lake Road, St Paul's Road & Sunny Road, Aberavon",HIGH,4
+154,FR-PT-SU105,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,New crossing or replacement bridge over the A48 from Briton Ferry McDonalds to the Quays,HIGH,4
+155,FR-PT-SU106,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,Bridge Street to Neath Abbey Business Park,HIGH,4
+156,FR-PT-SU114,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,Nobel Avenue,HIGH,4
+157,FR-PT-SU118,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,Lady Charlotte Lane,HIGH,4
+158,FR-PT-SU119,HIGH_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Wood Street, Elba Avenue, Wilden Avenue",HIGH,4
+159,FR-PT-W003,HIGH_PRIORITY_SECTION,Port Talbot,Walking,"Sunnybank Road, Aberavon",HIGH,4
+160,FR-PT-W0050,HIGH_PRIORITY_SECTION,Port Talbot,Walking,Commercial Road to Harbour Way / Port Talbot Works West Gate roundabout via Central Road and Harbour Way,HIGH,4
+161,FR-PT-W007,HIGH_PRIORITY_SECTION,Port Talbot,Walking,"Moorland Road, Aberavon",HIGH,4
+162,FR-PT-W021,HIGH_PRIORITY_SECTION,Port Talbot,Walking,Heilbronn Way (A48) to Cramic Way via Port Talbot Parkway,HIGH,4
+163,FR-PT-W022,HIGH_PRIORITY_SECTION,Port Talbot,Walking,"Commercial Road to Dyffryn Road via Caradog Street & Constant Road, Taibach",HIGH,4
+164,FR-PT-W023,HIGH_PRIORITY_SECTION,Port Talbot,Walking,"Incline Row, Taibach",HIGH,4
+165,FR-RES-SU002,HIGH_PRIORITY_SECTION,Resolven,Walking and Cycling,"Commercial Road (B4464), Resolven",HIGH,4
+166,FR-SKW-SU008,HIGH_PRIORITY_SECTION,Skewen,Walking and Cycling,"Old Road (B4290), Skewen",HIGH,4
+167,FR-SKW-SU013,HIGH_PRIORITY_SECTION,Skewen,Walking and Cycling,"Brook Street link to Bethlehem Road, Skewen",HIGH,4
+168,FR-SKW-SU014,HIGH_PRIORITY_SECTION,Skewen,Walking and Cycling,"Cardonnel Road to Bosworth Road to Parc Wern, Skewen",HIGH,4
+169,FR-SKW-SU016,HIGH_PRIORITY_SECTION,Skewen,Walking and Cycling,"Winifred Road, Skewen",HIGH,4
+170,NPT-PT-SU056,HIGH_PRIORITY_SECTION,Port Talbot,Cycling,Western Avenue to Victoria Road via The Princess Margaret Way,HIGH,4
+171,FR-CROE-W003,MEDIUM_PRIORITY_SECTION,Croeserw,Walking,"Viaduct Road to Croeserw via Eastern Avenue, South Avenue and Bryn Siriol",MEDIUM,3
+172,FR-CRY-SU001,MEDIUM_PRIORITY_SECTION,Crynant,Walking and Cycling,"Neath Road, Crynant",MEDIUM,3
+173,FR-CWM-SU003,MEDIUM_PRIORITY_SECTION,Cwmafan,Walking and Cycling,"Residential link, Cwmafan,",MEDIUM,3
+174,FR-CWM-SU004,MEDIUM_PRIORITY_SECTION,Cwmafan,Walking and Cycling,"Cwmafan Road, Cwmafan",MEDIUM,3
+175,FR-CWM-SU005,MEDIUM_PRIORITY_SECTION,Cwmafan,Walking and Cycling,"Ynys y Gwas Hill, Cwmafan",MEDIUM,3
+176,FR-CWM-SU006,MEDIUM_PRIORITY_SECTION,Cwmafan,Walking and Cycling,"NCN 887, Cwmafan",MEDIUM,3
+177,FR-CWM-SU008,MEDIUM_PRIORITY_SECTION,Cwmafan,Walking and Cycling,"River Afan path, Cwmafan",MEDIUM,3
+178,FR-CWM-W002,MEDIUM_PRIORITY_SECTION,Cwmafan,Walking,"Tabernacle Terrace, Cwmafan",MEDIUM,3
+179,FR-CWM-W003,MEDIUM_PRIORITY_SECTION,Cwmafan,Walking,"Old Market Place, Cwmafan",MEDIUM,3
+180,FR-CWM-W006,MEDIUM_PRIORITY_SECTION,Cwmafan,Walking,Afan Valley Road to Ynys Y Gwas,MEDIUM,3
+181,FR-CWM-W007,MEDIUM_PRIORITY_SECTION,Cwmafan,Walking,"B4286, Cwmavon",MEDIUM,3
+182,FR-CWM-W008,MEDIUM_PRIORITY_SECTION,Cwmavon,Walking,Ty'r Owen Row to Pontrhydyfen RFC via NCN 887,MEDIUM,3
+183,FR-CYM-SU001,MEDIUM_PRIORITY_SECTION,Cymmer,Walking and Cycling,Route Connecting Cymer to NCN route to Glyncorrwg,MEDIUM,3
+184,FR-CYM-SU002,MEDIUM_PRIORITY_SECTION,Cymmer,Walking and Cycling,NCN 885 Glenavon St to Maesteg Road,MEDIUM,3
+185,FR-CYM-W001,MEDIUM_PRIORITY_SECTION,Cymmer,Walking,Brytwn Road,MEDIUM,3
+186,FR-CYM-W002,MEDIUM_PRIORITY_SECTION,Cymmer,Walking,Station Road to Cymmer Afan Primary School via Margam Street,MEDIUM,3
+187,FR-GCG-SU001,MEDIUM_PRIORITY_SECTION,Gwaun Cae Gurwen,Cycling,Brynamman Road,MEDIUM,3
+188,FR-GCG-SU002,MEDIUM_PRIORITY_SECTION,Gwaun Cae Gurwen,Walking and Cycling,Garnant to Gwaun Cae Gurwen,MEDIUM,3
+189,FR-GCG-SU003,MEDIUM_PRIORITY_SECTION,Gwaun Cae Gurwen,Walking and Cycling,Gwaun Cae Gurwen to Cwmgors,MEDIUM,3
+190,FR-GCG-SU004,MEDIUM_PRIORITY_SECTION,Gwaun Cae Gurwen,Walking and Cycling,"Brook Terrace, Tairgwaith",MEDIUM,3
+191,FR-GLYN-SU003,MEDIUM_PRIORITY_SECTION,Glynneath,Walking and Cycling,Glyn Neath Main Road,MEDIUM,3
+192,FR-GLYN-SU004,MEDIUM_PRIORITY_SECTION,Glynneath,Walking and Cycling,New Street to High Street,MEDIUM,3
+193,FR-LBA-SU002,MEDIUM_PRIORITY_SECTION,Brynamman,Walking and Cycling,"Amman Road, Lower Brynamman",MEDIUM,3
+194,FR-LBA-SU004,MEDIUM_PRIORITY_SECTION,Brynamman,Walking and Cycling,Gwilym Road,MEDIUM,3
+195,FR-LBA-SU006,MEDIUM_PRIORITY_SECTION,Brynamman,Walking and Cycling,Ystradowen to Cwmtwrch Ystradowen to Cwmtwrch,MEDIUM,3
+196,FR-NAB-SU002,MEDIUM_PRIORITY_SECTION,Neath,Walking and Cycling,Dŵr Y Felin Road,MEDIUM,3
+197,FR-NAB-SU004,MEDIUM_PRIORITY_SECTION,Neath,Cycling,Stratton Way to NPT College and Dŵr Y Felin Road,MEDIUM,3
+198,FR-NAB-SU014,MEDIUM_PRIORITY_SECTION,Neath,Walking and Cycling,Tennant Canal,MEDIUM,3
+199,FR-NAB-SU016,MEDIUM_PRIORITY_SECTION,Neath,Walking and Cycling,"Neath Abbey Road, Neath Abbey",MEDIUM,3
+200,FR-NEA-SU007,MEDIUM_PRIORITY_SECTION,Neath,Cycling,Croff Road (B4434) River Crossing Neath to Town Centre,MEDIUM,3
+201,FR-NEA-SU040,MEDIUM_PRIORITY_SECTION,Neath,Walking and Cycling,"Crynant Road, Local Route",MEDIUM,3
+202,FR-NEA-SU041,MEDIUM_PRIORITY_SECTION,Neath,Walking and Cycling,Link from residential areas in Cimla to Primary Route,MEDIUM,3
+203,FR-NEA-SU050,MEDIUM_PRIORITY_SECTION,Neath,Walking and Cycling,Milland Road to Milland Industrial Estate,MEDIUM,3
+204,FR-NEA-SU052,MEDIUM_PRIORITY_SECTION,Neath,Walking and Cycling,Milland Road access via footbridge,MEDIUM,3
+205,FR-NEA-W018,MEDIUM_PRIORITY_SECTION,Neath,Walking,"Meadow Road, Pencaerau",MEDIUM,3
+206,FR-PON-SU001,MEDIUM_PRIORITY_SECTION,Pontardawe,Walking and Cycling,"Brynawel, Alltywerin, Cefn Llan Road, Gelligron Road (A474) &",MEDIUM,3
+207,FR-PON-SU007,MEDIUM_PRIORITY_SECTION,Pontardawe,Walking and Cycling,"Glan Yr Afon to St Davids Road, Ystalyfera",MEDIUM,3
+208,FR-PON-SU010,MEDIUM_PRIORITY_SECTION,Pontardawe,Walking and Cycling,"Pontardawe to Gellinudd via Herbert Street & Graig Road (A474),",MEDIUM,3
+209,FR-PON-SU014,MEDIUM_PRIORITY_SECTION,Pontardawe,Walking and Cycling,"Tawe Terrace to A474 via Herbert Street, Pontardawe",MEDIUM,3
+210,FR-PON-SU015,MEDIUM_PRIORITY_SECTION,Pontardawe,Walking and Cycling,"Ffordd Parc Ynysderw to A474, Pontardawe",MEDIUM,3
+211,FR-PON-SU016,MEDIUM_PRIORITY_SECTION,Pontardawe,Cycling,"Ffordd Parc Ynysderw to A474, Pontardawe",MEDIUM,3
+212,FR-PON-SU018,MEDIUM_PRIORITY_SECTION,Pontardawe,Walking and Cycling,"Graig Road to Alloy Industrial Estate, Pontardawe",MEDIUM,3
+213,FR-PON-SU026,MEDIUM_PRIORITY_SECTION,Pontardawe,Walking and Cycling,Brecon Road (B4603) to Grove Road,MEDIUM,3
+214,FR-PON-SU029,MEDIUM_PRIORITY_SECTION,Pontardawe,Walking and Cycling,"Pen Yr Allt to Penywern Road, Ystalyfera",MEDIUM,3
+215,FR-PON-W006,MEDIUM_PRIORITY_SECTION,Pontardawe,Walking,"Allt-y-cham Drive to James Street (A474), Pontardawe",MEDIUM,3
+216,FR-PON-W016,MEDIUM_PRIORITY_SECTION,Pontardawe,Walking,"Wern Road to Cyfyng Road, Ystalyfera",MEDIUM,3
+217,FR-PT-C040,MEDIUM_PRIORITY_SECTION,Port Talbot,Cycling,Moorland Road to The Princess Margaret Way via Bevin Avenue,MEDIUM,3
+218,FR-PT-SU008,MEDIUM_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Jenkins Terrace, Taibach",MEDIUM,3
+219,FR-PT-SU018,MEDIUM_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Road, Tollgate Road, Morfa Road, Saltoun Street & Knights Road,",MEDIUM,3
+220,FR-PT-SU053,MEDIUM_PRIORITY_SECTION,Port Talbot,Cycling,RNLI Port Talbot Lifeboat Station to Purcell Avenue via The Princess Margaret Way and Scarlet Avenue,MEDIUM,3
+221,FR-PT-SU067,MEDIUM_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Christchurch Road to Neath Port Talbot Hospital via Aberavon Road, Port Talbot",MEDIUM,3
+222,FR-PT-SU068,MEDIUM_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Baglan Way, Port Talbot",MEDIUM,3
+223,FR-PT-SU069,MEDIUM_PRIORITY_SECTION,Port Talbot,Cycling,"Seaway Parade (A4241) to Neath Port Talbot Hospital via Baglan Way, Port Talbot",MEDIUM,3
+224,FR-PT-SU079-C,MEDIUM_PRIORITY_SECTION,Port Talbot,Cycling,Central Avenue to A48 via Seaway Parade,MEDIUM,3
+225,FR-PT-SU080,MEDIUM_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Sunnycroft Roundabout to Baglan Way via Seaway Parade (A4241), Baglan",MEDIUM,3
+226,FR-PT-SU083,MEDIUM_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Sunnycroft Roundabout, Baglan",MEDIUM,3
+227,FR-PT-SU086,MEDIUM_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Elmwood Road to Baglan Primary School, Baglan",MEDIUM,3
+228,FR-PT-SU089,MEDIUM_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Brunel Way to Seaway Parade via Baglan Energy Park, Baglan",MEDIUM,3
+229,FR-PT-SU110-C,MEDIUM_PRIORITY_SECTION,Port Talbot,Cycling,"Connecting link on Brunel Way, Briton Ferry",MEDIUM,3
+230,FR-PT-SU120,MEDIUM_PRIORITY_SECTION,Port Talbot,Walking and Cycling,Tan-y-Groes Place to M4 underpass via Pen-y-Cae Road,MEDIUM,3
+231,FR-PT-W005,MEDIUM_PRIORITY_SECTION,Port Talbot,Walking,"Dickens Avenue, Aberavon",MEDIUM,3
+232,FR-PT-W014,MEDIUM_PRIORITY_SECTION,Port Talbot,Walking,"Church Road, Baglan",MEDIUM,3
+233,FR-PT-W024,MEDIUM_PRIORITY_SECTION,Port Talbot,Walking,"Earl Road, Margam",MEDIUM,3
+234,FR-PT-W026,MEDIUM_PRIORITY_SECTION,Port Talbot,Walking,"Pen Y Cae Road, Port Talbot to subway",MEDIUM,3
+235,FR-PT-W040,MEDIUM_PRIORITY_SECTION,Port Talbot,Walking,Moorland Road to The Princess Margaret Way via Bevin Avenue,MEDIUM,3
+236,FR-RES-SU003,MEDIUM_PRIORITY_SECTION,Resolven,Walking and Cycling,"Clydach Avenue, Resolven",MEDIUM,3
+237,FR-RES-SU007,MEDIUM_PRIORITY_SECTION,Resolven,Walking and Cycling,"Neath Road (B4434), Resolven",MEDIUM,3
+238,FR-RES-SU008,MEDIUM_PRIORITY_SECTION,Resolven,Walking and Cycling,"Ynys Fach Avenue, Resolven",MEDIUM,3
+239,FR-RES-SU009,MEDIUM_PRIORITY_SECTION,Resolven,Walking and Cycling,Heol Herbert,MEDIUM,3
+240,FR-SKW-SU007,MEDIUM_PRIORITY_SECTION,Skewen,Cycling,"Dynevor Road, Skewen",MEDIUM,3
+241,FR-SKW-SU009,MEDIUM_PRIORITY_SECTION,Skewen,Walking and Cycling,"Jenkins Road, Skewen to Neath Abbey Business Park",MEDIUM,3
+242,FR-SKW-SU015,MEDIUM_PRIORITY_SECTION,Skewen,Walking and Cycling,"Parc Y Deri, Skewen",MEDIUM,3
+243,FR-SKW-SU017,MEDIUM_PRIORITY_SECTION,Skewen,Walking and Cycling,"New Road to Wern Road, Skewen via Tenant Park",MEDIUM,3
+244,FR-SKW-SU018,MEDIUM_PRIORITY_SECTION,Skewen,Cycling,"Crymlyn Road, Skewen",MEDIUM,3
+245,FR-SKW-SU023,MEDIUM_PRIORITY_SECTION,Skewen,Walking and Cycling,Parc Wern to Compton Road rail bridge,MEDIUM,3
+246,FR-SKW-W003,MEDIUM_PRIORITY_SECTION,Skewen,Walking,"Dynevor Road to Drummau Road, Skewen",MEDIUM,3
+247,FR-SKW-W006,MEDIUM_PRIORITY_SECTION,Skewen,Walking,"Pale Road link to Bosworth Road, Skewen",MEDIUM,3
+248,FR-SKW-W008,MEDIUM_PRIORITY_SECTION,Skewen,Walking,"Pen Yr Alley Avenue, Skewen",MEDIUM,3
+249,FR-TON-SU001,MEDIUM_PRIORITY_SECTION,Tonna,Walking and Cycling,Henfaes Road to Park Street (B4434),MEDIUM,3
+250,FR-ADU-SU001,LOW_PRIORITY_SECTION,Neath,Cycling,"Ffynnon Dawel, access to residential area from Main Road (A4230, A4109), Aberdulais",LOW,2
+251,FR-ADU-SU002,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,"Tonna to Cadoxton via Main Road (A4230, A4109, A465), Station Road & Dulais Fach Road (B4434), Neath",LOW,2
+252,FR-BLAE-SU001,LOW_PRIORITY_SECTION,Blaengwrach,Walking and Cycling,"Cwmgwrach to B4242 via Blaengwrach, Heol Wenallt - High Street - Chain Road - A465, Neath",LOW,2
+253,FR-BLAE-SU002,LOW_PRIORITY_SECTION,Blaengwrach,Walking and Cycling,"Blaengwrach to Glyn Neath via Empire Avenue & Parish Road, Neath",LOW,2
+254,FR-BRYN-SU0001,LOW_PRIORITY_SECTION,Bryncoch,Walking and Cycling,"Bryncoch to Neath Road (A474) via Main Road, Neath",LOW,2
+255,FR-BRYN-SU005,LOW_PRIORITY_SECTION,Bryncoch,Walking and Cycling,"Dŵr y Felin to Penywern Road via Llygad Yr Haul, Caerwern",LOW,2
+256,FR-BRYN-SU007,LOW_PRIORITY_SECTION,Bryncoch,Walking and Cycling,"Llygad Yr Haul to Dŵr Y Felin Road, Caerwern",LOW,2
+257,FR-BRYN-SU008,LOW_PRIORITY_SECTION,Bryncoch,Walking and Cycling,"Llewelyn Road to Penywern Road (A474) via Llewellyn Avenue & Dynevor Avenue, Caerwern , Bryncoch",LOW,2
+258,FR-BRYN-W008,LOW_PRIORITY_SECTION,Bryncoch,Walking,"Heol Y Felin to Dynevor Avenue via Heol Illtyd, Caerwern",LOW,2
+259,FR-CIL-C001,LOW_PRIORITY_SECTION,Cilfrew,Walking and Cycling,"Penscynor, Cilfrew",LOW,2
+260,FR-CIL-C002,LOW_PRIORITY_SECTION,Cilfrew,Walking and Cycling,"Penscynor, Cilfrew to Main Road (A4230)",LOW,2
+261,FR-CIL-SU001,LOW_PRIORITY_SECTION,Cilfrew,Walking and Cycling,"Main Road, Cilfrew",LOW,2
+262,FR-CIL-SU003,LOW_PRIORITY_SECTION,Cilfrew,Walking and Cycling,"Main Road & Church Road (A4230), Cadoxton-Juxta-Neath",LOW,2
+263,FR-CIL-SU005,LOW_PRIORITY_SECTION,Cilfrew,Walking and Cycling,Main Road to Cefn Yr Allt via footbridge,LOW,2
+264,FR-CROE-SU001,LOW_PRIORITY_SECTION,Croeserw,Walking and Cycling,"Eastern Avenue, Croeserw",LOW,2
+265,FR-CROE-W001,LOW_PRIORITY_SECTION,Croeserw,Walking,"Heol Dwyfor, Croeserw",LOW,2
+266,FR-CROE-W002,LOW_PRIORITY_SECTION,Croeserw,Walking,Maesteg Road to Eastern Avenue via NCN885,LOW,2
+267,FR-GCG-C001,LOW_PRIORITY_SECTION,Gwaun Cae Gurwen,Cycling,Pontardawe to Cwmgors,LOW,2
+268,FR-GCG-SU005,LOW_PRIORITY_SECTION,Gwaun-Cae-Gurwen,Walking and Cycling,Tairgwaith to Cwmllynfell via the reservoir.,LOW,2
+269,FR-LBA-SU001,LOW_PRIORITY_SECTION,Brynamman,Walking and Cycling,Brynamman to Ystradgynlais,LOW,2
+270,FR-LBA-SU005,LOW_PRIORITY_SECTION,Brynamman,Walking and Cycling,Ystradowen to Cwmtwrch,LOW,2
+271,FR-NAB-SU003,LOW_PRIORITY_SECTION,Neath,Cycling,Dŵr Y Felin Road,LOW,2
+272,FR-NAB-SU005,LOW_PRIORITY_SECTION,Neath,Cycling,Dŵr Y Felin Road,LOW,2
+273,FR-NAB-SU006,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,"Brookfield Wern Fraith, Neath Abbey",LOW,2
+274,FR-NAB-SU008,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,Taillwyd Road,LOW,2
+275,FR-NAB-SU009,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,Neath Abbey Road to Longford Road,LOW,2
+276,FR-NAB-SU011,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,Longford Road to Rhyd Hir,LOW,2
+277,FR-NAB-SU015,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,Penywern Road,LOW,2
+278,FR-NAB-W002,LOW_PRIORITY_SECTION,Neath,Walking,Heol Glynderwen to Wern Fraith,LOW,2
+279,FR-NAB-W003,LOW_PRIORITY_SECTION,Neath,Walking,Brookfield to Heol Glynderwen via Mill Race and Millbank,LOW,2
+280,FR-NAB-W006,LOW_PRIORITY_SECTION,Neath,Walking,Stratton Way,LOW,2
+281,FR-NEA-SU004,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,Main Road (A4109) to Cricket Ground,LOW,2
+282,FR-NEA-SU039,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,Link to Cimla Hospital,LOW,2
+283,FR-NEA-SU042,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,"Castle Drive, Cimla",LOW,2
+284,FR-NEA-SU046,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,"Heol y Ffynon, Cimla",LOW,2
+285,FR-NEA-SU055,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,B4287 to Cefn Saeson Comprehensive School,LOW,2
+286,FR-NEA-SU066,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,"New Road to Ashleigh Terrace (B4290), Llandarcy - Jersey Marine",LOW,2
+287,FR-NEA-SU069,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,Llandarcy to Jersey Marine route,LOW,2
+288,FR-NEA-SU082,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,"Monastery Road, Neath to Neath Canal Towing Path over the Neath River",LOW,2
+289,FR-NEA-W011,LOW_PRIORITY_SECTION,Neath,Walking,"Gnoll Estate Country Park path to Cimla Road (B4287) via Hawthorn Avenue & Cimla Crescent, Neath",LOW,2
+290,FR-NEA-W021,LOW_PRIORITY_SECTION,Neath,Walking,"Gnoll to Afan Valley Road (B4287), Cimla",LOW,2
+291,FR-NEA-W022,LOW_PRIORITY_SECTION,Neath,Walking,"Parc Newydd, Brynhyfryd",LOW,2
+292,FR-PON-SU004,LOW_PRIORITY_SECTION,Pontardawe,Walking and Cycling,"Ynysmeudwy Road to New Road to Brecon Road (B4603), Pontardawe",LOW,2
+293,FR-PON-SU005,LOW_PRIORITY_SECTION,Pontardawe,Walking and Cycling,"Swansea Road (B4603) to Cwmtawe Comprehensive School, Pontardawe",LOW,2
+294,FR-PON-SU009,LOW_PRIORITY_SECTION,Pontardawe,Walking and Cycling,Cwmtawe Comprehensive School Street,LOW,2
+295,FR-PON-SU012,LOW_PRIORITY_SECTION,Pontardawe,Walking and Cycling,Pontardawe Industrial Estate path,LOW,2
+296,FR-PON-SU013,LOW_PRIORITY_SECTION,Pontardawe,Walking and Cycling,"Lon Hir, Gellinudd",LOW,2
+297,FR-PON-SU019,LOW_PRIORITY_SECTION,Pontardawe,Walking and Cycling,"New Road, Rhos to Graig Road (A474), Alltwen via Pen Yr Alltwen, Bryn Llewelyn & Alltwen Hill",LOW,2
+298,FR-PON-SU021,LOW_PRIORITY_SECTION,Pontardawe,Walking and Cycling,"Gwyns Place to A4067, Alltwen",LOW,2
+299,FR-PON-SU024,LOW_PRIORITY_SECTION,Pontardawe,Cycling,"Cwmtawe Comprehensive School to NCN 43 link, Pontardawe",LOW,2
+300,FR-PON-SU031,LOW_PRIORITY_SECTION,Pontardawe,Walking and Cycling,"Swansea Road (B4603) to A474, Pontardawe",LOW,2
+301,FR-PON-SU032,LOW_PRIORITY_SECTION,Pontardawe,Walking and Cycling,Swansea Canal between Pontardawe and Godre'r Graig,LOW,2
+302,FR-PON-W007,LOW_PRIORITY_SECTION,Pontardawe,Walking,"Cwmtawe Comprehensive School to Ynisderw Road, Pontardawe",LOW,2
+303,FR-PON-W008,LOW_PRIORITY_SECTION,Pontardawe,Walking,"Ffordd Parc Ynysderw crossing, Pontardawe",LOW,2
+304,FR-PON-W011,LOW_PRIORITY_SECTION,Pontardawe,Walking,"Gywn Street to Alltwen Hill via Penrhiwiau, Heol Glanllechau & Lon Tanyrallt, Alt-Wen",LOW,2
+305,FR-PON-W017,LOW_PRIORITY_SECTION,Pontardawe,Walking and Cycling,"Godre'r Graig to NCN 43 link, Pantyffynnon",LOW,2
+306,FR-PT-SU002,LOW_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Llettyharri to River Afan path, Llettyharri",LOW,2
+307,FR-PT-SU005,LOW_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Wildbrook to Tan Y Groes Place, Taibach",LOW,2
+308,FR-PT-SU017,LOW_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Abbots Close to Ty Fry Road & Landore Avenue via Margam Road, Margam",LOW,2
+309,FR-PT-SU020-C,LOW_PRIORITY_SECTION,Port Talbot,Cycling,"Cefn Gwrgan Road, Margam",LOW,2
+310,FR-PT-SU021,LOW_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Brynhyfryd to Abbots Close (NCN 4), Margam",LOW,2
+311,FR-PT-SU022,LOW_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Margam to Pyle via Margam Road & Pyle Road (A48),",LOW,2
+312,FR-PT-SU052,LOW_PRIORITY_SECTION,Port Talbot,Cycling,"The Princess Margaret Way, Sandfields",LOW,2
+313,FR-PT-SU072,LOW_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Village Gardens to Baglan Moors Health Centre, Baglan",LOW,2
+314,FR-PT-SU073,LOW_PRIORITY_SECTION,Port Talbot,Cycling,"Windsor Village, Baglan",LOW,2
+315,FR-PT-SU074,LOW_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Cathedral Way, Baglan",LOW,2
+316,FR-PT-SU075,LOW_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Moor Road, Baglan",LOW,2
+317,FR-PT-SU077,LOW_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Seaway Parade (A4241) to Central Avenue, Baglan",LOW,2
+318,FR-PT-SU092,LOW_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Knights Road to Ty'r Groes Drive via Landore Avenue, Ty Fry Road, Bertha Road & College Green, Margam",LOW,2
+319,FR-PT-SU093,LOW_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Christchurch Road, Baglan",LOW,2
+320,FR-PT-SU101,LOW_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Plas Newydd, Baglan",LOW,2
+321,FR-PT-SU108,LOW_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"North Bank Road, Port Talbot",LOW,2
+322,FR-PT-SU115,LOW_PRIORITY_SECTION,Port Talbot,Walking and Cycling,Village Road to Moor Road allotments via traffic-free path between Village Gardens and Brooklyn Gardens,LOW,2
+323,FR-PT-SU117,LOW_PRIORITY_SECTION,Port Talbot,Walking and Cycling,Village Road to Moor Road allotments via traffic-free path between Windsor Village and Pentre Afan,LOW,2
+324,FR-PT-SU121,LOW_PRIORITY_SECTION,Port Talbot,Walking and Cycling,Newbridge to Princess Margaret Way via NCN,LOW,2
+325,FR-PT-W006,LOW_PRIORITY_SECTION,Port Talbot,Walking,"Newbridge Road to Aberavon Promenade via Darwin Road, Mariners Point & Mariners Quay, Aberavon",LOW,2
+326,FR-RES-SU001,LOW_PRIORITY_SECTION,Resolven,Walking and Cycling,"Glyn-Neath Road, Glyn-Neath",LOW,2
+327,FR-RES-SU004,LOW_PRIORITY_SECTION,Resolven,Walking and Cycling,"Neath Canal, Resolven",LOW,2
+328,FR-RES-SU005,LOW_PRIORITY_SECTION,Resolven,Walking and Cycling,Cwmgwrach to Melincourt,LOW,2
+329,FR-RES-SU006,LOW_PRIORITY_SECTION,Resolven,Walking and Cycling,"Neath Road (B4434), Resolven",LOW,2
+330,FR-RES-W001,LOW_PRIORITY_SECTION,Resolven,Walking,"John Street, Resolven",LOW,2
+331,FR-SEV-SU001,LOW_PRIORITY_SECTION,Seven Sisters,Walking and Cycling,"Brynhyfryd Terrace to Heol Y Felin (A4109), Seven Sisters",LOW,2
+332,FR-SEV-SU002,LOW_PRIORITY_SECTION,Seven Sisters,Walking and Cycling,"Dulais Road & Church Road (A4109) to Martyn’s Avenue, Seven Sisters",LOW,2
+333,FR-SEV-W001,LOW_PRIORITY_SECTION,Seven Sisters,Walking,"Church Road (A4109) to High Street, Seven Sisters",LOW,2
+334,FR-SEV-W002,LOW_PRIORITY_SECTION,Seven Sisters,Walking,"Heol Hen to Blaendulais Primary School, Seven Sisters",LOW,2
+335,FR-SKW-SU003,LOW_PRIORITY_SECTION,Skewen,Walking and Cycling,"Pen Yr Heol (B4290), Skewen",LOW,2
+336,FR-SKW-SU006,LOW_PRIORITY_SECTION,Skewen,Cycling,"Leisure Complex (B4290) to Mid & West Wales Fire Brigade (A48), Skewen via Cycle Way",LOW,2
+337,FR-SKW-SU010,LOW_PRIORITY_SECTION,Skewen,Walking and Cycling,"Monastery Road, Neath Abbey",LOW,2
+338,FR-SKW-SU011,LOW_PRIORITY_SECTION,Skewen,Walking and Cycling,"Neath Abbey Business Park link to Monastery Road, Neath Abbey",LOW,2
+339,FR-SKW-SU012,LOW_PRIORITY_SECTION,Skewen,Walking and Cycling,Neath Abbey Business Park,LOW,2
+340,FR-SKW-SU020,LOW_PRIORITY_SECTION,Skewen,Walking and Cycling,Park Avenue to Siding Terrace (A4230),LOW,2
+341,FR-SKW-W007,LOW_PRIORITY_SECTION,Skewen,Walking,"Parc Bryn link to Pen Y Bryn, Skewen",LOW,2
+342,FR-BRYN-C002,LOW_PRIORITY_SECTION,Bryncoch,Cycling,Main Road to Furzeland Drive via footpath behind Bryncoch C in W Primary School,VERY_LOW,1
+343,FR-BRYN-SU0002,LOW_PRIORITY_SECTION,Bryncoch,Cycling,"Dŵr-Y-Felyn Road to Main Road via Cloda Avenue & Ty'n Yr Heol Road, Caerwern",VERY_LOW,1
+344,FR-BRYN-SU001,LOW_PRIORITY_SECTION,Bryncoch,Walking and Cycling,"Main Road, Bryncoch to Neath Road (A474), Bryncoch",VERY_LOW,1
+345,FR-BRYN-SU002-C,LOW_PRIORITY_SECTION,Bryncoch,Cycling,"Cloda Avenue to Ty'n Yr Heol Road, Caerwern",VERY_LOW,1
+346,FR-BRYN-SU003,LOW_PRIORITY_SECTION,Bryncoch,Walking and Cycling,"Neath Road (A474) to Main Road, Bryncoch",VERY_LOW,1
+347,FR-BRYN-SU004,LOW_PRIORITY_SECTION,Bryncoch,Walking and Cycling,"Heol Llwyn Celyn to Priory Court, Caerwern",VERY_LOW,1
+348,FR-BRYN-SU006,LOW_PRIORITY_SECTION,Bryncoch,Walking,Heol Llwynon,VERY_LOW,1
+349,FR-BRYN-SU009,LOW_PRIORITY_SECTION,Bryncoch,Walking and Cycling,Dyffryn Road and Farmers Road,VERY_LOW,1
+350,FR-BRYN-W001,LOW_PRIORITY_SECTION,Bryncoch,Walking and Cycling,"Elias Drive to Main Road via Furzeland Drive, Bryncoch",VERY_LOW,1
+351,FR-BRYN-W002,LOW_PRIORITY_SECTION,Bryncoch,Walking,"Furzeland Drive to Main Road, Bryncoch",VERY_LOW,1
+352,FR-BRYN-W003,LOW_PRIORITY_SECTION,Bryncoch,Walking and Cycling,"Elias Drive to Main Road, Bryncoch",VERY_LOW,1
+353,FR-BRYN-W005,LOW_PRIORITY_SECTION,Bryncoch,Walking,"Leiros Parc Drive to Penywern Road (A474) via Herons Way & Daphne Road, Rhydding",VERY_LOW,1
+354,FR-BRYN-W006,LOW_PRIORITY_SECTION,Bryncoch,Walking,"Leiros Parc Road to Penywern Road (A474), Rhydding",VERY_LOW,1
+355,FR-CIL-SU002,LOW_PRIORITY_SECTION,Cilfrew,Walking and Cycling,"Main Road (A4230) to Penscynor, Cadoxton",VERY_LOW,1
+356,FR-CIL-SU004,LOW_PRIORITY_SECTION,Cilfrew,Walking and Cycling,Cadoxton Park Link,VERY_LOW,1
+357,FR-CRY-C001,LOW_PRIORITY_SECTION,Seven Sisters,Cycling,Seven Sisters to Crynant,VERY_LOW,1
+358,FR-CRY-C002,LOW_PRIORITY_SECTION,Crynant,Cycling,Crynant to Ystradgynlais,VERY_LOW,1
+359,FR-CWM-SU007,LOW_PRIORITY_SECTION,Cwmafan,Walking and Cycling,"Oakwood Ave, Pontrhydyfen",VERY_LOW,1
+360,FR-CYM-SU003,LOW_PRIORITY_SECTION,Cymmer,Walking and Cycling,Afan Road to Brynheulog,VERY_LOW,1
+361,FR-GCG-W001,LOW_PRIORITY_SECTION,Gwaun Cae Gurwen,Walking,"New Road, Tairgwaith",VERY_LOW,1
+362,FR-GLYN-SU001,LOW_PRIORITY_SECTION,Glynneath,Walking and Cycling,"B4242, Glyn-Neath",VERY_LOW,1
+363,FR-GLYN-SU002,LOW_PRIORITY_SECTION,Glynneath,Walking and Cycling,Glyn-Neath to RCT,VERY_LOW,1
+364,FR-LBA-SU003,LOW_PRIORITY_SECTION,Brynamman,Walking and Cycling,"Parc Street, Lower Brynamman",VERY_LOW,1
+365,FR-LBA-W001,LOW_PRIORITY_SECTION,Brynamman,Walking,"School Street, Lower Brynamman",VERY_LOW,1
+366,FR-NAB-SU007,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,Taillwyd Road to Dŵr Y Felin Road,VERY_LOW,1
+367,FR-NAB-SU010,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,Rhyd Hir to Longford Lane,VERY_LOW,1
+368,FR-NAB-SU012,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,Heol Penderyn,VERY_LOW,1
+369,FR-NAB-SU017,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,Longford Lane to Swiss Cottage via Longford Road,VERY_LOW,1
+370,FR-NAB-W004,LOW_PRIORITY_SECTION,Neath,Walking,Rhiwlas,VERY_LOW,1
+371,FR-NAB-W005,LOW_PRIORITY_SECTION,Neath,Walking,The Highlands to Cwm-Clydach Pond,VERY_LOW,1
+372,FR-NEA-C001,LOW_PRIORITY_SECTION,Crynant,Cycling,Aberdulais to Crynant,VERY_LOW,1
+373,FR-NEA-SU001,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,Neath Canal Route,VERY_LOW,1
+374,FR-NEA-SU002,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,Ynysygerwyn Cricket Ground to Abergarwed,VERY_LOW,1
+375,FR-NEA-SU003,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,"Fforest Hill, Aberdulais",VERY_LOW,1
+376,FR-NEA-SU043,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,Glannant Way,VERY_LOW,1
+377,FR-NEA-SU044,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,Wood View to Brynau Wood,VERY_LOW,1
+378,FR-NEA-SU045,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,"Mackworth Drive, Cimla",VERY_LOW,1
+379,FR-NEA-SU048,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,Gnoll to Cimla,VERY_LOW,1
+380,FR-NEA-SU056,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,B4287 to Pen Y Star,VERY_LOW,1
+381,FR-NEA-SU057,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,Pontrhydyfen to B4287,VERY_LOW,1
+382,FR-NEA-SU067,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,"Tennant Canal Path, Jersey Marine",VERY_LOW,1
+383,FR-NEA-SU068,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,"Ffordd Coed Darcy to Ffordd Amazon path, Llandarcy - Jersey Marine",VERY_LOW,1
+384,FR-NEA-SU070,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,"Heathland Way, Llandarcy",VERY_LOW,1
+385,FR-NEA-SU071,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,"The Greenway to Tank Farm Road, Llandarcy",VERY_LOW,1
+386,FR-NEA-SU072,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,"Crymlyn Road, Skewen",VERY_LOW,1
+387,FR-NEA-SU073,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,"Crymlyn Road to M4 path, Skewen",VERY_LOW,1
+388,FR-NEA-SU074,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,"Path to Darcy Business Park, Llandarcy",VERY_LOW,1
+389,FR-NEA-SU075,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,"Darcy Business Park, Llandarcy",VERY_LOW,1
+390,FR-NEA-SU079,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,Link route between C00100 and C00110,VERY_LOW,1
+391,FR-NEA-SU080,LOW_PRIORITY_SECTION,Neath,Cycling,Swansea Uni Fabien Way to Baldwins Bridge,VERY_LOW,1
+392,FR-PON-SU011,LOW_PRIORITY_SECTION,Pontardawe,Walking and Cycling,"link to Cwm Nant Llwyd Road, Ashwood Drive & Lon",VERY_LOW,1
+393,FR-PON-SU020,LOW_PRIORITY_SECTION,Pontardawe,Walking and Cycling,"Gwyn Street to Gwyns Place to The Triangle, Alltwen",VERY_LOW,1
+394,FR-PON-SU022,LOW_PRIORITY_SECTION,Pontardawe,Walking and Cycling,"Neath Road (A474), Rhos to Alltwen Hill, Alltwen via Primrose Lane, path, Lon Y Wern & Heol Y Parc",VERY_LOW,1
+395,FR-PON-SU023,LOW_PRIORITY_SECTION,Pontardawe,Walking and Cycling,Bryn Coch to Rhos via Neath Road (A474),VERY_LOW,1
+396,FR-PON-SU030,LOW_PRIORITY_SECTION,Pontardawe,Walking and Cycling,"Graig Road, Godre'r-Graig to NCN43",VERY_LOW,1
+397,FR-PON-SU034,LOW_PRIORITY_SECTION,Pontardawe,Walking and Cycling,Heol Alfred Wallace,VERY_LOW,1
+398,FR-PON-W012,LOW_PRIORITY_SECTION,Pontardawe,Walking,"Delffordd to Heol Y Nant, Rhos",VERY_LOW,1
+399,FR-PON-W013,LOW_PRIORITY_SECTION,Pontardawe,Walking,"Delffordd, Rhos",VERY_LOW,1
+400,FR-PON-W014,LOW_PRIORITY_SECTION,Pontardawe,Walking,"Heol Y Nant, Rhos",VERY_LOW,1
+401,FR-PT-SU004,LOW_PRIORITY_SECTION,Port Talbot,Walking and Cycling,Route connecting Goytre to Bryn,VERY_LOW,1
+402,FR-PT-SU019,LOW_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Harbour Way (A4241), Margam",VERY_LOW,1
+403,FR-PT-SU076,LOW_PRIORITY_SECTION,Port Talbot,Walking and Cycling,"Village Road to Moor Road, Baglan",VERY_LOW,1
+404,FR-PT-SU095,LOW_PRIORITY_SECTION,Margam,Walking and Cycling,A48 to Bridgend County Council Boundary (railway line) via Water Street (B4283),VERY_LOW,1
+405,FR-PT-SU096,LOW_PRIORITY_SECTION,Neath,Walking and Cycling,B4290 to Tennant Canal Path,VERY_LOW,1
+406,FR-PT-SU116,LOW_PRIORITY_SECTION,Port Talbot,Walking and Cycling,Village Road to Moor Road allotments via traffic-free path between Pentre Afan and Village Gardens,VERY_LOW,1
+407,FR-PT-W025,LOW_PRIORITY_SECTION,Port Talbot,Walking,"Margam Road (A48) to Afan College, Margam",VERY_LOW,1
+408,FR-RES-SU010,LOW_PRIORITY_SECTION,Resolven,Walking and Cycling,Heol Wenallt to NCN 46,VERY_LOW,1
+409,FR-SEV-SU003,LOW_PRIORITY_SECTION,Seven Sisters,Walking and Cycling,Heol Heddwch and Tan-y-Rhiw,VERY_LOW,1
+410,FR-SKW-SU004,LOW_PRIORITY_SECTION,Skewen,Walking and Cycling,"Crymlyn Road to Jersey Marine Junction North, Skewen via Cycle Way",VERY_LOW,1
+411,FR-SKW-SU005,LOW_PRIORITY_SECTION,Skewen,Walking and Cycling,"Pen Yr Heol (B4290), Skewen",VERY_LOW,1
+412,FR-SKW-SU022,LOW_PRIORITY_SECTION,Skewen,Walking and Cycling,"B4290, Llandarcy Interchange to M4/A465 cycleway",VERY_LOW,1
+413,FR-TON-SU002,LOW_PRIORITY_SECTION,Tonna,Walking and Cycling,Neath Road to Henfaes Road (B4434),VERY_LOW,1
+414,FR-TON-SU003,LOW_PRIORITY_SECTION,Tonna,Cycling,Neath Road (B4434),VERY_LOW,1
+415,FR-TON-W001,LOW_PRIORITY_SECTION,Tonna,Walking,Henfaes Road / Quarry Road junction to Tonnau Primary School via School Road,VERY_LOW,1
+416,FR-TON-W002,LOW_PRIORITY_SECTION,Tonna,Walking,Henfaes Road to Tonnau Primary School via School Road,VERY_LOW,1

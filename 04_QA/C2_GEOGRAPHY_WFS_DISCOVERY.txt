@@ -1,0 +1,16 @@
+NPT C2 OFFICIAL GEOGRAPHY WFS DISCOVERY
+
+BUA_SOURCE=Built Up Areas (Wales) 2022
+BUA_PROVIDER=Office for National Statistics
+BUA_FEATURE_TYPE=geonode:bua_2022_wales
+BUA_TITLE=Bua 2022 Wales
+BUA_CRS=urn:ogc:def:crs:EPSG::27700
+
+LSOA_2021_CANDIDATE_N=3
+LSOA_2021_CANDIDATE=geonode:lsoa_2021_w_hwm | lsoa_2021_w_hwm | urn:ogc:def:crs:EPSG::27700
+LSOA_2021_CANDIDATE=geonode:lsoa_wales_2021_hwm | lsoa_wales_2021_hwm | urn:ogc:def:crs:EPSG::27700
+LSOA_2021_CANDIDATE=geonode:ruc_lsoa_2021 | ruc_lsoa_2021 | urn:ogc:def:crs:EPSG::27700
+
+ROUTE_SETTLEMENT_MAPPING_PERFORMED=NO
+WIMD_VALUES_ASSIGNED_TO_ROUTES=NO
+MCDA_RESULTS_CALCULATED=NO

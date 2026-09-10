@@ -1,0 +1,63 @@
+NPT ALIGNMENT / MISMATCH CLASSIFICATION
+
+ANALYSIS_LEVEL=COMMUNITY
+COMMUNITY_N=16
+
+MODEL_HIGH_SIGNAL_DEFINITION=TOP5_IN_AT_LEAST_ONE_OF_FIVE_WEIGHT_SCENARIOS
+MODEL_ROBUST_HIGH_SIGNAL_DEFINITION=TOP5_IN_ALL_FIVE_WEIGHT_SCENARIOS
+OFFICIAL_HIGH_SIGNAL_DEFINITION=TOP5_COMMUNITIES_BY_VERY_HIGH_OR_HIGH_ROUTE_SHARE
+
+CLASSIFICATION_RULES
+ROBUST_ALIGNMENT=MODEL_TOP5_5_OF_5_AND_OFFICIAL_TOP5
+CONDITIONAL_ALIGNMENT=MODEL_TOP5_1_TO_4_OF_5_AND_OFFICIAL_TOP5
+HIGH_CONTEXT_LOW_OFFICIAL_MISMATCH=MODEL_TOP5_AT_LEAST_1_AND_OFFICIAL_NOT_TOP5
+LOW_CONTEXT_HIGH_OFFICIAL_MISMATCH=MODEL_TOP5_0_AND_OFFICIAL_TOP5
+NEITHER_HIGH_RESIDUAL=MODEL_TOP5_0_AND_OFFICIAL_NOT_TOP5
+
+CLASSIFICATION_COUNTS
+ROBUST_ALIGNMENT=1
+CONDITIONAL_ALIGNMENT=3
+HIGH_CONTEXT_LOW_OFFICIAL_MISMATCH=7
+LOW_CONTEXT_HIGH_OFFICIAL_MISMATCH=1
+NEITHER_HIGH_RESIDUAL=4
+
+ROBUST_ALIGNMENT
+Port Talbot	model_top5_n=5	best_rank=1.5	worst_rank=4.0	official_high_share=0.630252	official_share_rank=1.0
+
+CONDITIONAL_ALIGNMENT
+Neath	model_top5_n=4	best_rank=1.0	worst_rank=9.0	official_high_share=0.531746	official_share_rank=2.0
+Coedffranc	model_top5_n=4	best_rank=1.0	worst_rank=9.0	official_high_share=0.406250	official_share_rank=4.0
+Glynneath	model_top5_n=3	best_rank=1.0	worst_rank=8.0	official_high_share=0.428571	official_share_rank=3.0
+
+HIGH_CONTEXT_LOW_OFFICIAL_MISMATCH
+Pontardawe	model_top5_n=2	best_rank=4.0	worst_rank=10.0	official_high_share=0.150000	official_share_rank=6.0
+Gwynfi and Croeserw	model_top5_n=2	best_rank=2.0	worst_rank=13.0	official_high_share=0.000000	official_share_rank=12.0
+Blaengwrach	model_top5_n=1	best_rank=3.0	worst_rank=14.0	official_high_share=0.000000	official_share_rank=12.0
+Blaenhonddan	model_top5_n=1	best_rank=5.0	worst_rank=13.0	official_high_share=0.000000	official_share_rank=12.0
+Cymer and Glyncorrwg	model_top5_n=1	best_rank=5.0	worst_rank=14.0	official_high_share=0.000000	official_share_rank=12.0
+Margam	model_top5_n=1	best_rank=3.0	worst_rank=14.0	official_high_share=0.000000	official_share_rank=12.0
+Tonna	model_top5_n=1	best_rank=5.0	worst_rank=16.0	official_high_share=0.000000	official_share_rank=12.0
+
+LOW_CONTEXT_HIGH_OFFICIAL_MISMATCH
+Cwmavon	model_top5_n=0	best_rank=8.0	worst_rank=14.0	official_high_share=0.312500	official_share_rank=5.0
+
+NEITHER_HIGH_RESIDUAL
+Resolven	model_top5_n=0	best_rank=6.0	worst_rank=13.0	official_high_share=0.090909	official_share_rank=7.0
+Crynant	model_top5_n=0	best_rank=12.0	worst_rank=16.0	official_high_share=0.000000	official_share_rank=12.0
+Gwaun-Cae-Gurwen	model_top5_n=0	best_rank=6.0	worst_rank=11.0	official_high_share=0.000000	official_share_rank=12.0
+Seven Sisters	model_top5_n=0	best_rank=7.0	worst_rank=16.0	official_high_share=0.000000	official_share_rank=12.0
+
+INTERPRETATION_BOUNDARY
+CLASSIFICATION_IS_DESCRIPTIVE_DECISION_SUPPORT=YES
+CLASSIFICATION_IS_CAUSAL_VALIDATION=NO
+OFFICIAL_IMPACT_IS_MODEL_INPUT=NO
+OFFICIAL_TOP5_THRESHOLD_IS_RANK_BASED=YES
+ARBITRARY_PERCENTAGE_IMPACT_THRESHOLD_USED=NO
+MODEL_TOP5_SIGNAL_DEPENDS_ON_WEIGHT_SCENARIOS=YES
+HIGH_CONTEXT_LOW_OFFICIAL_MEANS_OFFICIAL_ASSESSMENT_IS_WRONG=NO
+LOW_CONTEXT_HIGH_OFFICIAL_MEANS_MODEL_INVALID=NO
+MISMATCH_IDENTIFIES_DIFFERENT_EVIDENCE_OR_OBJECTIVES=YES
+WITHIN_COMMUNITY_ROUTE_VARIATION_REMAINS_UNEXPLAINED=YES
+
+ALIGNMENT_MISMATCH_CLASSIFICATION_COMPLETE=YES
+NEXT=INTERPRET_MISMATCH_DRIVERS_AND_BUILD_DECISION_SUPPORT_SYNTHESIS

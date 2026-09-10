@@ -1,0 +1,13 @@
+# Python 3.14.6 was used for the frozen analytical run.
+#
+# Canonical scripts otherwise use only the Python standard library.
+#
+# GDAL Python bindings must match the installed GDAL runtime/library.
+# Frozen environment:
+#   GDAL / osgeo 3.13.0
+#
+# On platforms where pip cannot build GDAL against the local native library,
+# install GDAL using the platform package manager and verify that
+# `from osgeo import ogr, gdal` succeeds.
+
+GDAL==3.13.0

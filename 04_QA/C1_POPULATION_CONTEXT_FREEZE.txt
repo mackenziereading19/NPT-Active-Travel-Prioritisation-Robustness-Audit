@@ -1,0 +1,48 @@
+NPT C1 POPULATION CONTEXT FREEZE
+
+C1_CONSTRUCT=COMMUNITY_USUAL_RESIDENT_POPULATION_2021
+C1_SOURCE=CENSUS_2021_TS001_OUTPUT_AREA_POPULATION
+C1_AGGREGATION=FROZEN_OA_TO_ROUTE_COMMUNITY_ASSIGNMENT
+C1_DIRECTION=HIGHER_POPULATION_MORE_POPULATION_CONTEXT
+
+ROUTE_N=416
+COMMUNITY_N=16
+ASSIGNED_OA_N=295
+COMMUNITY_POPULATION_TOTAL=86915
+UNIQUE_C1_VALUE_N=15
+C1_RAW_MIN=1071
+C1_RAW_MAX=18428
+
+COMMUNITY_VALUES
+Blaengwrach	population=1071	oa_n=4	parent_lsoa_n=1	routes=2
+Blaenhonddan	population=11417	oa_n=40	parent_lsoa_n=7	routes=25
+Coedffranc	population=12713	oa_n=36	parent_lsoa_n=8	routes=32
+Crynant	population=1936	oa_n=6	parent_lsoa_n=1	routes=3
+Cwmavon	population=5669	oa_n=19	parent_lsoa_n=4	routes=16
+Cymer and Glyncorrwg	population=2623	oa_n=10	parent_lsoa_n=2	routes=5
+Glynneath	population=4216	oa_n=15	parent_lsoa_n=3	routes=7
+Gwaun-Cae-Gurwen	population=4216	oa_n=15	parent_lsoa_n=3	routes=14
+Gwynfi and Croeserw	population=2110	oa_n=9	parent_lsoa_n=2	routes=4
+Margam	population=2739	oa_n=9	parent_lsoa_n=2	routes=1
+Neath	population=18428	oa_n=68	parent_lsoa_n=13	routes=126
+Pontardawe	population=7172	oa_n=22	parent_lsoa_n=4	routes=40
+Port Talbot	population=5753	oa_n=19	parent_lsoa_n=4	routes=119
+Resolven	population=2165	oa_n=8	parent_lsoa_n=2	routes=11
+Seven Sisters	population=2022	oa_n=7	parent_lsoa_n=1	routes=6
+Tonna	population=2665	oa_n=8	parent_lsoa_n=2	routes=5
+
+INTERPRETATION_BOUNDARY
+C1_IS_ROUTE_CATCHMENT_POPULATION=NO
+C1_IS_POPULATION_WITHIN_ROUTE_BUFFER=NO
+C1_IS_ESTIMATED_ROUTE_USERS=NO
+C1_IS_POPULATION_CAUSALLY_AFFECTED=NO
+C1_IS_SETTLEMENT_COMMUNITY_CONTEXT_PROXY=YES
+C1_IMPUTES_SAME_RAW_VALUE_WITHIN_FROZEN_COMMUNITY=YES
+
+C1_SOURCE_CONSTRUCTION_COMPLETE=YES
+C1_CONSTRUCT_FROZEN=YES
+C1_ROUTE_RAW_VALUES_ASSIGNED=YES
+C1_RAW_VALUES_FROZEN=YES
+C1_NORMALISATION_PERFORMED=NO
+C1_WEIGHT_ASSIGNED=NO
+MCDA_RESULTS_CALCULATED=NO

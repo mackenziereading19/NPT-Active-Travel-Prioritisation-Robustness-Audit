@@ -1,0 +1,47 @@
+NPT C2 COMMUNITY / LSOA OVERLAP AUDIT
+
+COMMUNITY_N=16
+LSOA_N=90
+POSITIVE_AREA_INTERSECTION_N=129
+
+RELATION_COUNTS
+FULL_LSOA_N=15
+NEAR_FULL_LSOA_N=34
+MAJORITY_LSOA_N=5
+PARTIAL_LSOA_N=3
+MINOR_SLIVER_N=72
+
+MATERIAL_SPLIT_LSOA_N=1
+
+COMMUNITY_SUMMARY
+Blaengwrach	intersections=5	full=0	near_full=1	majority=0	partial=0	sliver=4	material_split_lsoas=0
+Blaenhonddan	intersections=14	full=1	near_full=4	majority=1	partial=1	sliver=7	material_split_lsoas=0
+Coedffranc	intersections=10	full=3	near_full=5	majority=0	partial=0	sliver=2	material_split_lsoas=0
+Crynant	intersections=6	full=0	near_full=1	majority=0	partial=0	sliver=5	material_split_lsoas=0
+Cwmavon	intersections=9	full=1	near_full=2	majority=0	partial=1	sliver=5	material_split_lsoas=0
+Cymer and Glyncorrwg	intersections=7	full=0	near_full=1	majority=1	partial=0	sliver=5	material_split_lsoas=1
+Glynneath	intersections=8	full=0	near_full=2	majority=0	partial=0	sliver=6	material_split_lsoas=0
+Gwaun-Cae-Gurwen	intersections=5	full=0	near_full=3	majority=0	partial=0	sliver=2	material_split_lsoas=0
+Gwynfi and Croeserw	intersections=3	full=0	near_full=1	majority=0	partial=1	sliver=1	material_split_lsoas=1
+Margam	intersections=5	full=0	near_full=0	majority=1	partial=0	sliver=4	material_split_lsoas=0
+Neath	intersections=17	full=8	near_full=5	majority=0	partial=0	sliver=4	material_split_lsoas=0
+Pontardawe	intersections=10	full=2	near_full=2	majority=0	partial=0	sliver=6	material_split_lsoas=0
+Port Talbot	intersections=11	full=0	near_full=4	majority=0	partial=0	sliver=7	material_split_lsoas=0
+Resolven	intersections=7	full=0	near_full=0	majority=2	partial=0	sliver=5	material_split_lsoas=0
+Seven Sisters	intersections=4	full=0	near_full=1	majority=0	partial=0	sliver=3	material_split_lsoas=0
+Tonna	intersections=8	full=0	near_full=2	majority=0	partial=0	sliver=6	material_split_lsoas=0
+
+MATERIAL_SPLIT_LSOAS
+W01000921|Neath Port Talbot 021G
+  Cymer and Glyncorrwg	share_of_lsoa_area=0.588078
+  Gwynfi and Croeserw	share_of_lsoa_area=0.411876
+
+DIAGNOSTIC_ONLY=YES
+FULL_LSOA_POPULATION_ALLOCATION_FROZEN=NO
+AREA_WEIGHTED_POPULATION_ALLOCATION_FROZEN=NO
+OUTPUT_AREA_DATA_ACQUIRED=NO
+COMMUNITY_WIMD_VALUES_CALCULATED=NO
+ROUTE_WIMD_VALUES_ASSIGNED=NO
+NORMALISATION_PERFORMED=NO
+POLICY_WEIGHTS_ASSIGNED=NO
+MCDA_RESULTS_CALCULATED=NO

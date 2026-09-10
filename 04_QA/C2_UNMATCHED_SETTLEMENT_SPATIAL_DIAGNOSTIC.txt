@@ -1,0 +1,173 @@
+NPT C2 UNMATCHED SETTLEMENT SPATIAL DIAGNOSTIC
+
+UNIQUE_ROUTE_SETTLEMENT_N=20
+UNMATCHED_NORMALIZED_SETTLEMENT_N=5
+
+========================================================================================
+SETTLEMENT=Blaengwrach
+ROUTE_N=2
+
+TOP_BUA_NAME_CANDIDATES
+0.700	W45000515	EN=Blaengarw	CY=
+0.696	W45000254	EN=Blaenannerch	CY=
+0.636	W45000525	EN=Llanbradach	CY=
+0.632	W45000378	EN=Blaina	CY=Y Blaenau
+0.600	W45000405	EN=Cwmgwrach	CY=
+
+TOP_WIMD_LSOA_NAME_CANDIDATES
+1.000	W01000893	Blaengwrach
+0.444	W01000945	Pelenna
+0.444	W01000892	Baglan 4
+0.444	W01000891	Baglan 3
+0.444	W01000890	Baglan 2
+
+BUA_OVERLAP_FOR_TOP_LSOA_CANDIDATES
+LSOA=W01000893|Blaengwrach|name_similarity=1.000
+  share=0.029411	area=438125.000	W45000405	EN=Cwmgwrach	CY=
+  share=0.011018	area=164135.114	W45000395	EN=Glyn-neath	CY=Glyn-nedd
+LSOA=W01000945|Pelenna|name_similarity=0.444
+  share=0.011715	area=234369.978	W45000495	EN=Pontrhydyfen	CY=
+LSOA=W01000892|Baglan 4|name_similarity=0.444
+  share=0.264680	area=1115059.747	W45000537	EN=Port Talbot	CY=
+  share=0.149761	area=630923.027	W45000508	EN=Baglan	CY=
+LSOA=W01000891|Baglan 3|name_similarity=0.444
+  share=0.907327	area=421408.762	W45000508	EN=Baglan	CY=
+LSOA=W01000890|Baglan 2|name_similarity=0.444
+  share=0.408540	area=445284.685	W45000508	EN=Baglan	CY=
+
+========================================================================================
+SETTLEMENT=Bryncoch
+ROUTE_N=18
+
+TOP_BUA_NAME_CANDIDATES
+0.737	W45000226	EN=Penrhyn-coch	CY=
+0.667	W45000303	EN=Roch	CY=
+0.625	W45000271	EN=Abercych	CY=
+0.625	W45000208	EN=Bryncrug	CY=
+0.625	W45000187	EN=Abersoch	CY=
+
+TOP_WIMD_LSOA_NAME_CANDIDATES
+0.970	W01001986	Bryn-coch South 3 and Dyffryn 2
+0.970	W01001985	Bryn-coch North
+0.970	W01000907	Bryn-coch South 4
+0.970	W01000905	Bryn-coch South 2
+0.970	W01000904	Bryn-coch South 1
+
+BUA_OVERLAP_FOR_TOP_LSOA_CANDIDATES
+LSOA=W01001986|Bryn-coch South 3 and Dyffryn 2|name_similarity=0.970
+  share=0.189114	area=1120995.430	W45000476	EN=Neath	CY=Castell-nedd
+LSOA=W01001985|Bryn-coch North|name_similarity=0.970
+  share=0.124220	area=714785.394	W45000476	EN=Neath	CY=Castell-nedd
+LSOA=W01000907|Bryn-coch South 4|name_similarity=0.970
+  share=1.000000	area=408762.819	W45000476	EN=Neath	CY=Castell-nedd
+LSOA=W01000905|Bryn-coch South 2|name_similarity=0.970
+  share=1.000000	area=303396.854	W45000476	EN=Neath	CY=Castell-nedd
+LSOA=W01000904|Bryn-coch South 1|name_similarity=0.970
+  share=0.899944	area=381121.115	W45000476	EN=Neath	CY=Castell-nedd
+
+========================================================================================
+SETTLEMENT=Glynneath
+ROUTE_N=7
+
+TOP_BUA_NAME_CANDIDATES
+1.000	W45000395	EN=Glyn-neath	CY=Glyn-nedd
+0.714	W45000476	EN=Neath	CY=Castell-nedd
+0.667	W45000364	EN=Llanarth (Monmouthshire)	CY=Llannarth
+0.588	W45000352	EN=Ebbw Vale	CY=Glyn Ebwy
+0.500	W45000609	EN=Penarth	CY=
+
+TOP_WIMD_LSOA_NAME_CANDIDATES
+0.970	W01000926	Glynneath 2
+0.970	W01000925	Glynneath 1
+0.526	W01000937	Neath East 4
+0.526	W01000936	Neath East 3
+0.526	W01000935	Neath East 2
+
+BUA_OVERLAP_FOR_TOP_LSOA_CANDIDATES
+LSOA=W01000926|Glynneath 2|name_similarity=0.970
+  share=0.081788	area=551313.191	W45000395	EN=Glyn-neath	CY=Glyn-nedd
+  share=0.004614	area=31100.287	W45000383	EN=Pontneddfechan	CY=
+LSOA=W01000925|Glynneath 1|name_similarity=0.970
+  share=0.024898	area=478301.695	W45000395	EN=Glyn-neath	CY=Glyn-nedd
+LSOA=W01000937|Neath East 4|name_similarity=0.526
+  share=0.504384	area=710817.865	W45000476	EN=Neath	CY=Castell-nedd
+LSOA=W01000936|Neath East 3|name_similarity=0.526
+  share=0.249737	area=311962.532	W45000476	EN=Neath	CY=Castell-nedd
+LSOA=W01000935|Neath East 2|name_similarity=0.526
+  share=1.000000	area=230666.557	W45000476	EN=Neath	CY=Castell-nedd
+
+========================================================================================
+SETTLEMENT=Margam
+ROUTE_N=1
+
+TOP_BUA_NAME_CANDIDATES
+0.769	W45000436	EN=Markham	CY=
+0.571	W45000259	EN=Cardigan	CY=Aberteifi
+0.571	W45000041	EN=Greenfield (Flintshire)	CY=Maes-Glas
+0.533	W45000413	EN=Trimsaran	CY=
+0.533	W45000281	EN=Fishguard	CY=Abergwaun
+
+TOP_WIMD_LSOA_NAME_CANDIDATES
+0.970	W01000933	Margam 2
+0.970	W01000932	Margam 1
+0.462	W01000892	Baglan 4
+0.462	W01000891	Baglan 3
+0.462	W01000890	Baglan 2
+
+BUA_OVERLAP_FOR_TOP_LSOA_CANDIDATES
+LSOA=W01000933|Margam 2|name_similarity=0.970
+  share=0.047151	area=2055996.303	W45000537	EN=Port Talbot	CY=
+  share=0.012169	area=530625.000	W45000574	EN=Eglwys Nunydd	CY=
+  share=0.005375	area=234375.000	W45000568	EN=Coedhirwaun	CY=
+  share=0.000311	area=13540.412	W45000580	EN=Pyle	CY=Y Pil
+LSOA=W01000932|Margam 1|name_similarity=0.970
+  share=0.782218	area=5090289.253	W45000537	EN=Port Talbot	CY=
+LSOA=W01000892|Baglan 4|name_similarity=0.462
+  share=0.264680	area=1115059.747	W45000537	EN=Port Talbot	CY=
+  share=0.149761	area=630923.027	W45000508	EN=Baglan	CY=
+LSOA=W01000891|Baglan 3|name_similarity=0.462
+  share=0.907327	area=421408.762	W45000508	EN=Baglan	CY=
+LSOA=W01000890|Baglan 2|name_similarity=0.462
+  share=0.408540	area=445284.685	W45000508	EN=Baglan	CY=
+
+========================================================================================
+SETTLEMENT=Skewen
+ROUTE_N=32
+
+TOP_BUA_NAME_CANDIDATES
+0.615	W45000311	EN=Keeston	CY=
+0.615	W45000073	EN=Gaerwen	CY=
+0.588	W45000548	EN=Portskewett	CY=Porthsgiwed
+0.571	W45000531	EN=Caer-went	CY=Caerwent
+0.571	W45000513	EN=Chepstow	CY=Cas-Gwent
+
+TOP_WIMD_LSOA_NAME_CANDIDATES
+0.462	W01000945	Pelenna
+0.462	W01000888	Allt-wen
+0.444	W01000965	Seven Sisters
+0.400	W01000954	Resolven 2
+0.400	W01000953	Resolven 1
+
+BUA_OVERLAP_FOR_TOP_LSOA_CANDIDATES
+LSOA=W01000945|Pelenna|name_similarity=0.462
+  share=0.011715	area=234369.978	W45000495	EN=Pontrhydyfen	CY=
+LSOA=W01000888|Allt-wen|name_similarity=0.462
+  share=0.178228	area=781250.000	W45000421	EN=Alltwen	CY=
+  share=0.009096	area=39872.964	W45000419	EN=Rhos	CY=
+  share=0.000501	area=2198.206	W45000412	EN=Pontardawe	CY=
+LSOA=W01000965|Seven Sisters|name_similarity=0.444
+  share=0.074148	area=863969.030	W45000373	EN=Seven Sisters	CY=Blaendulais
+LSOA=W01000954|Resolven 2|name_similarity=0.400
+  share=0.029353	area=544344.572	W45000428	EN=Resolven	CY=Resolfen
+LSOA=W01000953|Resolven 1|name_similarity=0.400
+  share=0.017859	area=200030.428	W45000428	EN=Resolven	CY=Resolfen
+
+========================================================================================
+
+DIAGNOSTIC_ONLY=YES
+MANUAL_SETTLEMENT_ALIAS_CREATED=NO
+SETTLEMENT_MAPPING_FROZEN=NO
+BUA_TO_LSOA_CROSSWALK_FROZEN=NO
+WIMD_VALUES_ASSIGNED_TO_ROUTES=NO
+NORMALISATION_PERFORMED=NO
+MCDA_RESULTS_CALCULATED=NO

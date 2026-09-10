@@ -1,0 +1,77 @@
+# C2 LSOA Boundary Freeze
+
+## Decision
+
+Canonical 2021 LSOA boundary source:
+
+`geonode:lsoa_2021_w_hwm`
+
+Source file:
+
+`01_Source/C2_Geography_Discovery/lsoa_2021_w_hwm.geojson`
+
+## Rationale
+
+Two candidate base 2021 Wales LSOA layers were tested:
+
+- `geonode:lsoa_2021_w_hwm`;
+- `geonode:lsoa_wales_2021_hwm`.
+
+Both contained:
+
+- 2,173 input feature records;
+- 1,917 unique `lsoa21cd` values;
+- 97 duplicated LSOA codes;
+- 256 duplicate feature records beyond the unique-code universe.
+
+After dissolving by `lsoa21cd`, both produced:
+
+- 1,917 unique LSOA geometries;
+- zero invalid geometries;
+- 1,917 topologically equivalent geometries;
+- zero LSOA-name mismatches.
+
+Therefore the two tested base layers are analytically equivalent for the
+required geography.
+
+`geonode:lsoa_2021_w_hwm` is selected as the canonical source to avoid
+maintaining duplicate equivalent inputs.
+
+## Mandatory dissolve rule
+
+All source features must be dissolved by `lsoa21cd` before spatial use.
+
+Input feature count must not be interpreted as LSOA count.
+
+The canonical Wales geography is 1,917 unique LSOA codes.
+
+## NPT reduction
+
+Only the 90 LSOA codes present in the frozen NPT WIMD 2025 table are retained
+in the C2 analytical geometry.
+
+Required assertions:
+
+- output features = 90;
+- unique `lsoa21cd` = 90;
+- exact WIMD code-set match = YES;
+- invalid geometries = 0.
+
+`W01001986` is represented by two source polygon records and must be dissolved
+to one LSOA geometry.
+
+## Evidence boundary
+
+This layer provides LSOA geography for settlement-level contextual
+aggregation.
+
+It is not 2026 candidate-route geometry.
+
+BOUNDARY_LAYER_SELECTED=YES
+CANONICAL_LSOA_FEATURE_TYPE=geonode:lsoa_2021_w_hwm
+DISSOLVE_KEY=lsoa21cd
+EXPECTED_WALES_UNIQUE_LSOA_N=1917
+EXPECTED_NPT_LSOA_N=90
+SETTLEMENT_MAPPING_PERFORMED=NO
+WIMD_VALUES_ASSIGNED_TO_ROUTES=NO
+MCDA_RESULTS_CALCULATED=NO

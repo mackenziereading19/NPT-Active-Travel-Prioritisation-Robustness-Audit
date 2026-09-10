@@ -1,0 +1,201 @@
+NPT C2 OA TO COMMUNITY ASSIGNMENT AUDIT
+
+OA_N=485
+COMMUNITY_N=16
+
+COMMUNITY_RELATION_COUNTS
+FULLY_WITHIN_COMMUNITY_N=190
+NEAR_FULLY_WITHIN_COMMUNITY_N=86
+HIGH_OVERLAP_COMMUNITY_N=13
+MAJORITY_OVERLAP_COMMUNITY_N=3
+MATERIAL_MULTI_COMMUNITY_SPLIT_N=3
+MINOR_OVERLAP_ONLY_N=45
+NO_SELECTED_COMMUNITY_OVERLAP_N=145
+
+POINT_MAX_AREA_AGREE_N=295
+POINT_MAX_AREA_DISAGREE_N=0
+POINT_MAX_AREA_NOT_COMPARABLE_N=190
+POINT_UNRESOLVED_OA_N=190
+MATERIAL_MULTI_COMMUNITY_SPLIT_OA_N=3
+NO_SELECTED_COMMUNITY_OVERLAP_OA_N=145
+
+MATERIAL_MULTI_COMMUNITY_SPLIT_OAS
+W00004893	population=161	max_area=Cymer and Glyncorrwg	max_share=0.911226357	second_share=0.088707330	point=Cymer and Glyncorrwg	agree=YES
+W00004896	population=325	max_area=Cymer and Glyncorrwg	max_share=0.948224585	second_share=0.051454780	point=Cymer and Glyncorrwg	agree=YES
+W00004897	population=328	max_area=Cymer and Glyncorrwg	max_share=0.503474914	second_share=0.496525086	point=Cymer and Glyncorrwg	agree=YES
+
+POINT_VS_MAX_AREA_DISAGREEMENTS
+
+NO_SELECTED_COMMUNITY_OVERLAP_OAS
+W00004706	population=391	parent_lsoa=W01000883
+W00004707	population=335	parent_lsoa=W01000885
+W00004709	population=304	parent_lsoa=W01000884
+W00004710	population=343	parent_lsoa=W01000884
+W00004712	population=316	parent_lsoa=W01000885
+W00004713	population=301	parent_lsoa=W01000884
+W00004714	population=341	parent_lsoa=W01000886
+W00004715	population=264	parent_lsoa=W01000886
+W00004716	population=223	parent_lsoa=W01000885
+W00004717	population=349	parent_lsoa=W01000886
+W00004718	population=352	parent_lsoa=W01000886
+W00004719	population=316	parent_lsoa=W01000886
+W00004720	population=242	parent_lsoa=W01000883
+W00004721	population=276	parent_lsoa=W01000883
+W00004722	population=198	parent_lsoa=W01000883
+W00004723	population=212	parent_lsoa=W01000883
+W00004731	population=301	parent_lsoa=W01000888
+W00004733	population=303	parent_lsoa=W01000888
+W00004736	population=354	parent_lsoa=W01000888
+W00004738	population=326	parent_lsoa=W01000891
+W00004739	population=319	parent_lsoa=W01000892
+W00004740	population=272	parent_lsoa=W01000891
+W00004741	population=445	parent_lsoa=W01000892
+W00004742	population=269	parent_lsoa=W01000891
+W00004743	population=278	parent_lsoa=W01000891
+W00004744	population=421	parent_lsoa=W01000890
+W00004745	population=305	parent_lsoa=W01000890
+W00004746	population=290	parent_lsoa=W01000892
+W00004747	population=262	parent_lsoa=W01000892
+W00004748	population=221	parent_lsoa=W01000889
+W00004749	population=259	parent_lsoa=W01000890
+W00004750	population=302	parent_lsoa=W01000892
+W00004751	population=231	parent_lsoa=W01000890
+W00004752	population=319	parent_lsoa=W01000890
+W00004753	population=352	parent_lsoa=W01000892
+W00004755	population=244	parent_lsoa=W01000889
+W00004756	population=414	parent_lsoa=W01000889
+W00004759	population=296	parent_lsoa=W01000891
+W00004767	population=154	parent_lsoa=W01000895
+W00004768	population=248	parent_lsoa=W01000895
+W00004769	population=241	parent_lsoa=W01000895
+W00004772	population=281	parent_lsoa=W01000894
+W00004774	population=262	parent_lsoa=W01000894
+W00004775	population=287	parent_lsoa=W01000895
+W00004776	population=264	parent_lsoa=W01000895
+W00004777	population=290	parent_lsoa=W01000895
+W00004778	population=233	parent_lsoa=W01000897
+W00004779	population=281	parent_lsoa=W01000897
+W00004780	population=273	parent_lsoa=W01000897
+W00004782	population=333	parent_lsoa=W01000896
+W00004783	population=323	parent_lsoa=W01000896
+W00004784	population=284	parent_lsoa=W01000896
+W00004785	population=310	parent_lsoa=W01000896
+W00004786	population=286	parent_lsoa=W01000897
+W00004787	population=257	parent_lsoa=W01000897
+W00004789	population=342	parent_lsoa=W01000898
+W00004790	population=290	parent_lsoa=W01000898
+W00004889	population=300	parent_lsoa=W01000919
+W00004890	population=260	parent_lsoa=W01000919
+W00004905	population=274	parent_lsoa=W01000922
+W00004906	population=235	parent_lsoa=W01000922
+W00004907	population=241	parent_lsoa=W01001986
+W00004908	population=224	parent_lsoa=W01000922
+W00004909	population=304	parent_lsoa=W01000922
+W00004912	population=274	parent_lsoa=W01001986
+W00004932	population=378	parent_lsoa=W01000927
+W00005019	population=395	parent_lsoa=W01000944
+W00005024	population=283	parent_lsoa=W01000945
+W00005071	population=273	parent_lsoa=W01000956
+W00005073	population=165	parent_lsoa=W01000955
+W00005074	population=240	parent_lsoa=W01000955
+W00005075	population=354	parent_lsoa=W01000956
+W00005076	population=495	parent_lsoa=W01000955
+W00005077	population=236	parent_lsoa=W01000956
+W00005078	population=323	parent_lsoa=W01000956
+W00005080	population=247	parent_lsoa=W01000957
+W00005081	population=298	parent_lsoa=W01000958
+W00005082	population=276	parent_lsoa=W01000957
+W00005083	population=272	parent_lsoa=W01000957
+W00005084	population=321	parent_lsoa=W01000958
+W00005085	population=221	parent_lsoa=W01000957
+W00005086	population=195	parent_lsoa=W01000957
+W00005087	population=210	parent_lsoa=W01000957
+W00005088	population=403	parent_lsoa=W01000960
+W00005089	population=343	parent_lsoa=W01000960
+W00005090	population=257	parent_lsoa=W01000960
+W00005091	population=291	parent_lsoa=W01000959
+W00005092	population=167	parent_lsoa=W01000960
+W00005093	population=308	parent_lsoa=W01000959
+W00005094	population=192	parent_lsoa=W01000957
+W00005095	population=252	parent_lsoa=W01000959
+W00005096	population=251	parent_lsoa=W01000960
+W00005097	population=304	parent_lsoa=W01000959
+W00005098	population=351	parent_lsoa=W01000960
+W00005099	population=282	parent_lsoa=W01000958
+W00005100	population=352	parent_lsoa=W01000958
+W00005101	population=300	parent_lsoa=W01000958
+W00005102	population=269	parent_lsoa=W01000961
+W00005103	population=407	parent_lsoa=W01000964
+W00005104	population=293	parent_lsoa=W01000964
+W00005105	population=245	parent_lsoa=W01000964
+W00005106	population=287	parent_lsoa=W01000961
+W00005107	population=313	parent_lsoa=W01000964
+W00005108	population=295	parent_lsoa=W01000962
+W00005109	population=294	parent_lsoa=W01000964
+W00005110	population=246	parent_lsoa=W01000961
+W00005111	population=290	parent_lsoa=W01000963
+W00005112	population=299	parent_lsoa=W01000962
+W00005113	population=286	parent_lsoa=W01000963
+W00005114	population=306	parent_lsoa=W01000962
+W00005115	population=301	parent_lsoa=W01000963
+W00005116	population=380	parent_lsoa=W01000962
+W00005117	population=341	parent_lsoa=W01000963
+W00005118	population=325	parent_lsoa=W01000963
+W00005119	population=313	parent_lsoa=W01000963
+W00005120	population=277	parent_lsoa=W01000961
+W00005121	population=259	parent_lsoa=W01000961
+W00005122	population=245	parent_lsoa=W01000961
+W00005123	population=260	parent_lsoa=W01000964
+W00005124	population=256	parent_lsoa=W01000962
+W00005132	population=310	parent_lsoa=W01000967
+W00005133	population=374	parent_lsoa=W01000967
+W00005135	population=421	parent_lsoa=W01000968
+W00005141	population=255	parent_lsoa=W01000966
+W00005142	population=238	parent_lsoa=W01000966
+W00005144	population=252	parent_lsoa=W01000967
+W00005145	population=506	parent_lsoa=W01000968
+W00005146	population=262	parent_lsoa=W01000968
+W00005161	population=240	parent_lsoa=W01000973
+W00005162	population=277	parent_lsoa=W01001900
+W00005163	population=280	parent_lsoa=W01000973
+W00005164	population=263	parent_lsoa=W01000973
+W00005165	population=233	parent_lsoa=W01001900
+W00005166	population=238	parent_lsoa=W01001900
+W00005167	population=258	parent_lsoa=W01000973
+W00005168	population=183	parent_lsoa=W01001900
+W00005169	population=289	parent_lsoa=W01000973
+W00005171	population=317	parent_lsoa=W01001900
+W00009940	population=196	parent_lsoa=W01000959
+W00009941	population=375	parent_lsoa=W01000959
+W00010370	population=312	parent_lsoa=W01000927
+W00010379	population=260	parent_lsoa=W01000885
+W00010383	population=397	parent_lsoa=W01000927
+W00010409	population=318	parent_lsoa=W01000885
+W00010416	population=403	parent_lsoa=W01000888
+
+PROVISIONAL_MAX_AREA_COMMUNITY_COUNTS
+Blaengwrach	oa_n=4	population=1071
+Blaenhonddan	oa_n=46	population=12953
+Coedffranc	oa_n=38	population=13289
+Crynant	oa_n=7	population=2410
+Cwmavon	oa_n=20	population=6008
+Cymer and Glyncorrwg	oa_n=12	population=3155
+Glynneath	oa_n=17	population=4742
+Gwaun-Cae-Gurwen	oa_n=17	population=4807
+Gwynfi and Croeserw	oa_n=9	population=2110
+Margam	oa_n=15	population=4499
+Neath	oa_n=73	population=20041
+Pontardawe	oa_n=29	population=9315
+Port Talbot	oa_n=26	population=7667
+Resolven	oa_n=10	population=2643
+Seven Sisters	oa_n=8	population=2274
+Tonna	oa_n=9	population=2952
+
+DIAGNOSTIC_ONLY=YES
+OA_PARENT_LSOA_RULE_FROZEN=NO
+OA_COMMUNITY_ASSIGNMENT_RULE_FROZEN=NO
+POPULATION_ALLOCATION_RULE_FROZEN=NO
+COMMUNITY_WIMD_VALUES_CALCULATED=NO
+ROUTE_WIMD_VALUES_ASSIGNED=NO
+NORMALISATION_PERFORMED=NO
+MCDA_RESULTS_CALCULATED=NO

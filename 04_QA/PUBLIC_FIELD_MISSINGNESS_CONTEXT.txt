@@ -1,0 +1,1316 @@
+NPT ACTIVE TRAVEL — PUBLIC FIELD MISSINGNESS CONTEXT
+
+========================================================================
+ROUTE_ID=FR-NEA-SU084
+PUBLISHED_ORDER=29
+IMPACT_CLASS=VERY_HIGH
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=101
+
+PREVIOUS: London Road to Lewis Road roundabout via Geoffrey Street, Bilton Road,
+ROUTE:    FR-NEA-SU084    Neath         Walking and Cycling                                                                               Very High Impact
+NEXT:     Wellfield Avenue, Llewellyn Street and Lewis Road.
+
+PARSED_SETTLEMENT='Neath'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-NEA-W012
+PUBLISHED_ORDER=32
+IMPACT_CLASS=VERY_HIGH
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=109
+
+PREVIOUS: Eastland Road (B4434) to Cimla Road (B4287) via Lewis Road &
+ROUTE:    FR-NEA-W012     Neath         Walking                                                                                           Very High Impact
+NEXT:     Westernmoor Road, Mount Pleasant
+
+PARSED_SETTLEMENT='Neath'
+PARSED_ROUTE_USE='Walking'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-NEA-W023
+PUBLISHED_ORDER=35
+IMPACT_CLASS=VERY_HIGH
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=117
+
+PREVIOUS: Shelone Road crossing to Olive Branch Crescent via Elm Road, Gethin
+ROUTE:    FR-NEA-W023     Neath         Walking                                                                                           Very High Impact
+NEXT:     Street & Glanymor Street, Brynhyfryd
+
+PARSED_SETTLEMENT='Neath'
+PARSED_ROUTE_USE='Walking'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-SU001
+PUBLISHED_ORDER=36
+IMPACT_CLASS=VERY_HIGH
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=121
+
+PREVIOUS: Port Talbot to Llettyharri via Grove Place, Oakwood Street, King Street &
+ROUTE:    FR-PT-SU001     Port Talbot   Walking and Cycling                                                                               Very High Impact
+NEXT:     Ynys Y Gored
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-SU034
+PUBLISHED_ORDER=46
+IMPACT_CLASS=VERY_HIGH
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=145
+
+PREVIOUS: Water Street to Harbourside Road (A4241) via Green Park Street, Port
+ROUTE:    FR-PT-SU034   Port Talbot   Cycling                                                                                          Very High Impact
+NEXT:     Talbot
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-SU036
+PUBLISHED_ORDER=48
+IMPACT_CLASS=VERY_HIGH
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=151
+
+PREVIOUS: Water Street (A4241) to The Princess Margaret Way, Aberavon via
+ROUTE:    FR-PT-SU036   Port Talbot   Cycling                                                                                          Very High Impact
+NEXT:     Ysguthan Road & Victoria Road, Aberavon
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-SU041
+PUBLISHED_ORDER=52
+IMPACT_CLASS=VERY_HIGH
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=161
+
+PREVIOUS: Victoria Road, Aberavon to Southdown Road, Sandfields via Hospital Road,
+ROUTE:    FR-PT-SU041   Port Talbot   Walking and Cycling                                                                              Very High Impact
+NEXT:     Park Drive & Acacia Avenue, Aberavon
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-SU044
+PUBLISHED_ORDER=53
+IMPACT_CLASS=VERY_HIGH
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=165
+
+PREVIOUS: Afan Way (A4241) extension to Victoria Road, Aberavon avoiding
+ROUTE:    FR-PT-SU044   Port Talbot   Walking and Cycling                                                                              Very High Impact
+NEXT:     overpass
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-SU045
+PUBLISHED_ORDER=54
+IMPACT_CLASS=VERY_HIGH
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=169
+
+PREVIOUS: Water Street (A4241) to Neath Port Talbot Hospital via Corporation Road,
+ROUTE:    FR-PT-SU045   Port Talbot   Walking and Cycling                                                                              Very High Impact
+NEXT:     Julian Terrace & Rhodes Avenue, Port Talbot
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-SU046
+PUBLISHED_ORDER=55
+IMPACT_CLASS=VERY_HIGH
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=173
+
+PREVIOUS: Corporation Road Roundabout to Newton Avenue via Bailey Street, John
+ROUTE:    FR-PT-SU046   Port Talbot   Walking and Cycling                                                                              Very High Impact
+NEXT:     Street & Hopkin Street, Port Talbot
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-SU091
+PUBLISHED_ORDER=63
+IMPACT_CLASS=VERY_HIGH
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=193
+
+PREVIOUS: Dalton Road to Victoria Road via Moorland Road & Sandown Road,
+ROUTE:    FR-PT-SU091   Port Talbot   Walking and Cycling                                                                            Very High Impact
+NEXT:     Aberavon
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-SU113
+PUBLISHED_ORDER=70
+IMPACT_CLASS=VERY_HIGH
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=209
+
+PREVIOUS: NCN887 Port Talbot Town Centre around Port Talbot Multistorey Car Park
+ROUTE:    FR-PT-SU113   Port Talbot   Walking and Cycling                                                                            Very High Impact
+NEXT:     and Civic Centre.
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-SU122
+PUBLISHED_ORDER=71
+IMPACT_CLASS=VERY_HIGH
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=213
+
+PREVIOUS: Talbot Road to Theodore Road via Eagle Street, Devonshire Place, Gower
+ROUTE:    FR-PT-SU122   Port Talbot   Walking and Cycling                                                                            Very High Impact
+NEXT:     Street, and Rice Street.
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-W016
+PUBLISHED_ORDER=73
+IMPACT_CLASS=VERY_HIGH
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=221
+
+PREVIOUS: Park View to Pen Y Cae via Connaught Street & Talcennau Road, Port
+ROUTE:    FR-PT-W016    Port Talbot   Walking                                                                                        Very High Impact
+NEXT:     Talbot
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Walking'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-W018
+PUBLISHED_ORDER=75
+IMPACT_CLASS=VERY_HIGH
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=229
+
+PREVIOUS: Evelyn Terrace to Tan Y Groes Street to Beverley Street to Grange Street,
+ROUTE:    FR-PT-W018      Port Talbot   Walking                                                                                           Very High Impact
+NEXT:     Port Talbot
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Walking'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-SKW-SU002
+PUBLISHED_ORDER=81
+IMPACT_CLASS=VERY_HIGH
+MISSING_SETTLEMENT=YES
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=243
+
+PREVIOUS: Skewen                              Station Road to New Road (A4230) to Stanley Road to Old Road to
+ROUTE:    FR-SKW-SU002                  Walking and Cycling                                                                               Very High Impact
+NEXT:     Burrows Road (A4290), Skewen
+
+PARSED_SETTLEMENT=''
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-NEA-SU083
+PUBLISHED_ORDER=116
+IMPACT_CLASS=HIGH
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=319
+
+PREVIOUS: Briton Ferry towards Efail Fach via Incline which is listed with Cadw for its
+ROUTE:    FR-NEA-SU083    Neath         Walking and Cycling                                                                                   High Impact
+NEXT:     archaeological importance.
+
+PARSED_SETTLEMENT='Neath'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-NEA-W012-1
+PUBLISHED_ORDER=121
+IMPACT_CLASS=HIGH
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=331
+
+PREVIOUS: Wellfield Avenue between Wellfield Avenue T-junction and Westernmoor
+ROUTE:    FR-NEA-W012-1   Neath         Walking                                                                                               High Impact
+NEXT:     Road
+
+PARSED_SETTLEMENT='Neath'
+PARSED_ROUTE_USE='Walking'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PON-SU002
+PUBLISHED_ORDER=128
+IMPACT_CLASS=HIGH
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=347
+
+PREVIOUS: Herbert Street to High Street (A4603) via Holly Street, Arthur Terrace,
+ROUTE:    FR-PON-SU002    Pontardawe    Walking and Cycling                                                                                   High Impact
+NEXT:     Grove Road, Woodland Road & Brecon Road (A4603), Pontardawe
+
+PARSED_SETTLEMENT='Pontardawe'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PON-W004
+PUBLISHED_ORDER=132
+IMPACT_CLASS=HIGH
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=357
+
+PREVIOUS: Herbert Street to James Street (A474) to Gelligron Road (A474),
+ROUTE:    FR-PON-W004     Pontardawe    Walking                                                                                               High Impact
+NEXT:     Pontardawe
+
+PARSED_SETTLEMENT='Pontardawe'
+PARSED_ROUTE_USE='Walking'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-SU012
+PUBLISHED_ORDER=137
+IMPACT_CLASS=HIGH
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=371
+
+PREVIOUS: Margam Road (A48) to Harbour Way (A4241) via Penrhyn Street & Central
+ROUTE:    FR-PT-SU012   Port Talbot   Walking and Cycling                                                                                  High Impact
+NEXT:     Road, Taibach
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-SU016
+PUBLISHED_ORDER=139
+IMPACT_CLASS=HIGH
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=377
+
+PREVIOUS: Ty Fry Road, Margam to Margam Road, Taibach via Wern Road, Geifr
+ROUTE:    FR-PT-SU016   Port Talbot   Walking and Cycling                                                                                  High Impact
+NEXT:     Road, Penderyn Avenue, Groeswen Park & Groes Wen Lane, Taibach
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-SU047
+PUBLISHED_ORDER=143
+IMPACT_CLASS=HIGH
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=387
+
+PREVIOUS: Afan Way (A4241) to Rhodes Avenue via Pendarvis Street & Brwyna
+ROUTE:    FR-PT-SU047   Port Talbot   Walking and Cycling                                                                                  High Impact
+NEXT:     Avenue, Port Talbot
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-SU059
+PUBLISHED_ORDER=148
+IMPACT_CLASS=HIGH
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=399
+
+PREVIOUS: Golden Avenue to Purcell Avenue via Citrine Avenue, Silver Avenue & Parry
+ROUTE:    FR-PT-SU059   Port Talbot   Walking and Cycling                                                                                  High Impact
+NEXT:     Road, Sandfields
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-SU087
+PUBLISHED_ORDER=152
+IMPACT_CLASS=HIGH
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=411
+
+PREVIOUS: Baglan Primary School to Blaenbaglan Primary School via Lodge Drive,
+ROUTE:    FR-PT-SU087    Port Talbot   Walking and Cycling                                                                           High Impact
+NEXT:     Willow Grove & Maes Ty Canol, Baglan
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-SU099
+PUBLISHED_ORDER=153
+IMPACT_CLASS=HIGH
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=415
+
+PREVIOUS: Newbridge Road to Moorland Road via Lake Road, St Paul's Road & Sunny
+ROUTE:    FR-PT-SU099    Port Talbot   Walking and Cycling                                                                           High Impact
+NEXT:     Road, Aberavon
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-SU105
+PUBLISHED_ORDER=154
+IMPACT_CLASS=HIGH
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=419
+
+PREVIOUS: New crossing or replacement bridge over the A48 from Briton Ferry
+ROUTE:    FR-PT-SU105    Port Talbot   Walking and Cycling                                                                           High Impact
+NEXT:     McDonalds to the Quays
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-W0050
+PUBLISHED_ORDER=160
+IMPACT_CLASS=HIGH
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=433
+
+PREVIOUS: Commercial Road to Harbour Way / Port Talbot Works West Gate
+ROUTE:    FR-PT-W0050    Port Talbot   Walking                                                                                       High Impact
+NEXT:     roundabout via Central Road and Harbour Way
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Walking'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-W022
+PUBLISHED_ORDER=163
+IMPACT_CLASS=HIGH
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=441
+
+PREVIOUS: Commercial Road to Dyffryn Road via Caradog Street & Constant Road,
+ROUTE:    FR-PT-W022     Port Talbot   Walking                                                                                       High Impact
+NEXT:     Taibach
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Walking'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-CROE-W003
+PUBLISHED_ORDER=171
+IMPACT_CLASS=MEDIUM
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=467
+
+PREVIOUS: Viaduct Road to Croeserw via Eastern Avenue, South Avenue and
+ROUTE:    FR-CROE-W003   Croeserw     Walking                                                                               Medium Impact
+NEXT:     Bryn Siriol
+
+PARSED_SETTLEMENT='Croeserw'
+PARSED_ROUTE_USE='Walking'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-GCG-SU001
+PUBLISHED_ORDER=187
+IMPACT_CLASS=MEDIUM
+MISSING_SETTLEMENT=YES
+MISSING_DESCRIPTION=NO
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=501
+
+PREVIOUS: Gwaun Cae
+ROUTE:    FR-GCG-SU001                Cycling               Brynamman Road                                                  Medium Impact
+NEXT:     Gurwen
+
+PARSED_SETTLEMENT=''
+PARSED_ROUTE_USE='Cycling'
+PARSED_DESCRIPTION='Brynamman Road'
+
+========================================================================
+ROUTE_ID=FR-GCG-SU002
+PUBLISHED_ORDER=188
+IMPACT_CLASS=MEDIUM
+MISSING_SETTLEMENT=YES
+MISSING_DESCRIPTION=NO
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=507
+
+PREVIOUS: Gwaun Cae
+ROUTE:    FR-GCG-SU002                 Walking and Cycling   Garnant to Gwaun Cae Gurwen                              Medium Impact
+NEXT:     Gurwen
+
+PARSED_SETTLEMENT=''
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION='Garnant to Gwaun Cae Gurwen'
+
+========================================================================
+ROUTE_ID=FR-GCG-SU003
+PUBLISHED_ORDER=189
+IMPACT_CLASS=MEDIUM
+MISSING_SETTLEMENT=YES
+MISSING_DESCRIPTION=NO
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=511
+
+PREVIOUS: Gwaun Cae
+ROUTE:    FR-GCG-SU003                 Walking and Cycling   Gwaun Cae Gurwen to Cwmgors                              Medium Impact
+NEXT:     Gurwen
+
+PARSED_SETTLEMENT=''
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION='Gwaun Cae Gurwen to Cwmgors'
+
+========================================================================
+ROUTE_ID=FR-GCG-SU004
+PUBLISHED_ORDER=190
+IMPACT_CLASS=MEDIUM
+MISSING_SETTLEMENT=YES
+MISSING_DESCRIPTION=NO
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=515
+
+PREVIOUS: Gwaun Cae
+ROUTE:    FR-GCG-SU004                 Walking and Cycling   Brook Terrace, Tairgwaith                                Medium Impact
+NEXT:     Gurwen
+
+PARSED_SETTLEMENT=''
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION='Brook Terrace, Tairgwaith'
+
+========================================================================
+ROUTE_ID=FR-PT-SU053
+PUBLISHED_ORDER=220
+IMPACT_CLASS=MEDIUM
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=583
+
+PREVIOUS: RNLI Port Talbot Lifeboat Station to Purcell Avenue via The
+ROUTE:    FR-PT-SU053    Port Talbot   Cycling                                                                                  Medium Impact
+NEXT:     Princess Margaret Way and Scarlet Avenue
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-SU067
+PUBLISHED_ORDER=221
+IMPACT_CLASS=MEDIUM
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=589
+
+PREVIOUS: Christchurch Road to Neath Port Talbot Hospital via Aberavon
+ROUTE:    FR-PT-SU067     Port Talbot   Walking and Cycling                                                                    Medium Impact
+NEXT:     Road, Port Talbot
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-SU069
+PUBLISHED_ORDER=223
+IMPACT_CLASS=MEDIUM
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=595
+
+PREVIOUS: Seaway Parade (A4241) to Neath Port Talbot Hospital via Baglan
+ROUTE:    FR-PT-SU069     Port Talbot   Cycling                                                                                Medium Impact
+NEXT:     Way, Port Talbot
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-SU080
+PUBLISHED_ORDER=225
+IMPACT_CLASS=MEDIUM
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=601
+
+PREVIOUS: Sunnycroft Roundabout to Baglan Way via Seaway Parade
+ROUTE:    FR-PT-SU080     Port Talbot   Walking and Cycling                                                                    Medium Impact
+NEXT:     (A4241), Baglan
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-ADU-SU001
+PUBLISHED_ORDER=250
+IMPACT_CLASS=LOW
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=662
+
+PREVIOUS: Ffynnon Dawel, access to residential area from Main Road
+ROUTE:    FR-ADU-SU001     Neath         Cycling                                                                          Low Impact
+NEXT:     (A4230, A4109), Aberdulais
+
+PARSED_SETTLEMENT='Neath'
+PARSED_ROUTE_USE='Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-ADU-SU002
+PUBLISHED_ORDER=251
+IMPACT_CLASS=LOW
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=666
+
+PREVIOUS: Tonna to Cadoxton via Main Road (A4230, A4109, A465),
+ROUTE:    FR-ADU-SU002     Neath         Walking and Cycling                                                              Low Impact
+NEXT:     Station Road & Dulais Fach Road (B4434), Neath
+
+PARSED_SETTLEMENT='Neath'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-BLAE-SU001
+PUBLISHED_ORDER=252
+IMPACT_CLASS=LOW
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=670
+
+PREVIOUS: Cwmgwrach to B4242 via Blaengwrach, Heol Wenallt -
+ROUTE:    FR-BLAE-SU001    Blaengwrach   Walking and Cycling                                                              Low Impact
+NEXT:     High Street - Chain Road - A465, Neath
+
+PARSED_SETTLEMENT='Blaengwrach'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-BLAE-SU002
+PUBLISHED_ORDER=253
+IMPACT_CLASS=LOW
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=674
+
+PREVIOUS: Blaengwrach to Glyn Neath via Empire Avenue & Parish
+ROUTE:    FR-BLAE-SU002    Blaengwrach   Walking and Cycling                                                              Low Impact
+NEXT:     Road, Neath
+
+PARSED_SETTLEMENT='Blaengwrach'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-BRYN-SU005
+PUBLISHED_ORDER=255
+IMPACT_CLASS=LOW
+MISSING_SETTLEMENT=YES
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=680
+
+PREVIOUS: Bryncoch                            Dŵr y Felin to Penywern Road via Llygad Yr Haul,
+ROUTE:    FR-BRYN-SU005                  Walking and Cycling                                                              Low Impact
+NEXT:     Caerwern
+
+PARSED_SETTLEMENT=''
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-BRYN-SU008
+PUBLISHED_ORDER=257
+IMPACT_CLASS=LOW
+MISSING_SETTLEMENT=YES
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=686
+
+PREVIOUS: Bryncoch                            Llewelyn Road to Penywern Road (A474) via Llewellyn
+ROUTE:    FR-BRYN-SU008                  Walking and Cycling                                                              Low Impact
+NEXT:     Avenue & Dynevor Avenue, Caerwern , Bryncoch
+
+PARSED_SETTLEMENT=''
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-GCG-C001
+PUBLISHED_ORDER=267
+IMPACT_CLASS=LOW
+MISSING_SETTLEMENT=YES
+MISSING_DESCRIPTION=NO
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=710
+
+PREVIOUS: Gwaun Cae
+ROUTE:    FR-GCG-C001                 Cycling               Pontardawe to Cwmgors                                      Low Impact
+NEXT:     Gurwen
+
+PARSED_SETTLEMENT=''
+PARSED_ROUTE_USE='Cycling'
+PARSED_DESCRIPTION='Pontardawe to Cwmgors'
+
+========================================================================
+ROUTE_ID=FR-GCG-SU005
+PUBLISHED_ORDER=268
+IMPACT_CLASS=LOW
+MISSING_SETTLEMENT=YES
+MISSING_DESCRIPTION=NO
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=714
+
+PREVIOUS: Gwaun-Cae-
+ROUTE:    FR-GCG-SU005                Walking and Cycling   Tairgwaith to Cwmllynfell via the reservoir.               Low Impact
+NEXT:     Gurwen
+
+PARSED_SETTLEMENT=''
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION='Tairgwaith to Cwmllynfell via the reservoir.'
+
+========================================================================
+ROUTE_ID=FR-NEA-SU066
+PUBLISHED_ORDER=286
+IMPACT_CLASS=LOW
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=754
+
+PREVIOUS: New Road to Ashleigh Terrace (B4290), Llandarcy - Jersey
+ROUTE:    FR-NEA-SU066   Neath        Walking and Cycling                                                              Low Impact
+NEXT:     Marine
+
+PARSED_SETTLEMENT='Neath'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-NEA-SU082
+PUBLISHED_ORDER=288
+IMPACT_CLASS=LOW
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=760
+
+PREVIOUS: Monastery Road, Neath to Neath Canal Towing Path over
+ROUTE:    FR-NEA-SU082   Neath        Walking and Cycling                                                              Low Impact
+NEXT:     the Neath River
+
+PARSED_SETTLEMENT='Neath'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-NEA-W011
+PUBLISHED_ORDER=289
+IMPACT_CLASS=LOW
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=764
+
+PREVIOUS: Gnoll Estate Country Park path to Cimla Road (B4287) via
+ROUTE:    FR-NEA-W011    Neath        Walking                                                                          Low Impact
+NEXT:     Hawthorn Avenue & Cimla Crescent, Neath
+
+PARSED_SETTLEMENT='Neath'
+PARSED_ROUTE_USE='Walking'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PON-SU004
+PUBLISHED_ORDER=292
+IMPACT_CLASS=LOW
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=772
+
+PREVIOUS: Ynysmeudwy Road to New Road to Brecon Road (B4603),
+ROUTE:    FR-PON-SU004   Pontardawe   Walking and Cycling                                                              Low Impact
+NEXT:     Pontardawe
+
+PARSED_SETTLEMENT='Pontardawe'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PON-SU005
+PUBLISHED_ORDER=293
+IMPACT_CLASS=LOW
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=776
+
+PREVIOUS: Swansea Road (B4603) to Cwmtawe Comprehensive
+ROUTE:    FR-PON-SU005   Pontardawe   Walking and Cycling                                                              Low Impact
+NEXT:     School, Pontardawe
+
+PARSED_SETTLEMENT='Pontardawe'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PON-SU019
+PUBLISHED_ORDER=297
+IMPACT_CLASS=LOW
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=786
+
+PREVIOUS: New Road, Rhos to Graig Road (A474), Alltwen via Pen Yr
+ROUTE:    FR-PON-SU019   Pontardawe   Walking and Cycling                                                              Low Impact
+NEXT:     Alltwen, Bryn Llewelyn & Alltwen Hill
+
+PARSED_SETTLEMENT='Pontardawe'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PON-SU024
+PUBLISHED_ORDER=299
+IMPACT_CLASS=LOW
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=794
+
+PREVIOUS: Cwmtawe Comprehensive School to NCN 43 link,
+ROUTE:    FR-PON-SU024    Pontardawe    Cycling                                                                       Low Impact
+NEXT:     Pontardawe
+
+PARSED_SETTLEMENT='Pontardawe'
+PARSED_ROUTE_USE='Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PON-W007
+PUBLISHED_ORDER=302
+IMPACT_CLASS=LOW
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=802
+
+PREVIOUS: Cwmtawe Comprehensive School to Ynisderw Road,
+ROUTE:    FR-PON-W007     Pontardawe    Walking                                                                       Low Impact
+NEXT:     Pontardawe
+
+PARSED_SETTLEMENT='Pontardawe'
+PARSED_ROUTE_USE='Walking'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PON-W011
+PUBLISHED_ORDER=304
+IMPACT_CLASS=LOW
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=808
+
+PREVIOUS: Gywn Street to Alltwen Hill via Penrhiwiau, Heol
+ROUTE:    FR-PON-W011     Pontardawe    Walking                                                                       Low Impact
+NEXT:     Glanllechau & Lon Tanyrallt, Alt-Wen
+
+PARSED_SETTLEMENT='Pontardawe'
+PARSED_ROUTE_USE='Walking'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-SU017
+PUBLISHED_ORDER=308
+IMPACT_CLASS=LOW
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=818
+
+PREVIOUS: Abbots Close to Ty Fry Road & Landore Avenue via
+ROUTE:    FR-PT-SU017     Port Talbot   Walking and Cycling                                                           Low Impact
+NEXT:     Margam Road, Margam
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-SU092
+PUBLISHED_ORDER=318
+IMPACT_CLASS=LOW
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=842
+
+PREVIOUS: Knights Road to Ty'r Groes Drive via Landore Avenue, Ty
+ROUTE:    FR-PT-SU092    Port Talbot     Walking and Cycling                                                                Low Impact
+NEXT:     Fry Road, Bertha Road & College Green, Margam
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-SU115
+PUBLISHED_ORDER=322
+IMPACT_CLASS=LOW
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=852
+
+PREVIOUS: Village Road to Moor Road allotments via traffic-free path
+ROUTE:    FR-PT-SU115    Port Talbot     Walking and Cycling                                                                Low Impact
+NEXT:     between Village Gardens and Brooklyn Gardens
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-SU117
+PUBLISHED_ORDER=323
+IMPACT_CLASS=LOW
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=856
+
+PREVIOUS: Village Road to Moor Road allotments via traffic-free path
+ROUTE:    FR-PT-SU117    Port Talbot     Walking and Cycling                                                                Low Impact
+NEXT:     between Windsor Village and Pentre Afan
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-W006
+PUBLISHED_ORDER=325
+IMPACT_CLASS=LOW
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=862
+
+PREVIOUS: Newbridge Road to Aberavon Promenade via Darwin
+ROUTE:    FR-PT-W006     Port Talbot     Walking                                                                            Low Impact
+NEXT:     Road, Mariners Point & Mariners Quay, Aberavon
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Walking'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-SEV-SU002
+PUBLISHED_ORDER=332
+IMPACT_CLASS=LOW
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=880
+
+PREVIOUS: Dulais Road & Church Road (A4109) to Martyn’s Avenue,
+ROUTE:    FR-SEV-SU002      Seven Sisters   Walking and Cycling                                                               Low Impact
+NEXT:     Seven Sisters
+
+PARSED_SETTLEMENT='Seven Sisters'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-SKW-SU006
+PUBLISHED_ORDER=336
+IMPACT_CLASS=LOW
+MISSING_SETTLEMENT=YES
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=890
+
+PREVIOUS: Skewen                                Leisure Complex (B4290) to Mid & West Wales Fire
+ROUTE:    FR-SKW-SU006                      Cycling                                                                           Low Impact
+NEXT:     Brigade (A48), Skewen via Cycle Way
+
+PARSED_SETTLEMENT=''
+PARSED_ROUTE_USE='Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-SKW-SU011
+PUBLISHED_ORDER=338
+IMPACT_CLASS=LOW
+MISSING_SETTLEMENT=YES
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=896
+
+PREVIOUS: Skewen                                Neath Abbey Business Park link to Monastery Road, Neath
+ROUTE:    FR-SKW-SU011                      Walking and Cycling                                                               Low Impact
+NEXT:     Abbey
+
+PARSED_SETTLEMENT=''
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-BRYN-C002
+PUBLISHED_ORDER=342
+IMPACT_CLASS=VERY_LOW
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=906
+
+PREVIOUS: Main Road to Furzeland Drive via footpath behind
+ROUTE:    FR-BRYN-C002      Bryncoch        Cycling                                                                         Very Low Impact
+NEXT:     Bryncoch C in W Primary School
+
+PARSED_SETTLEMENT='Bryncoch'
+PARSED_ROUTE_USE='Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-BRYN-SU0002
+PUBLISHED_ORDER=343
+IMPACT_CLASS=VERY_LOW
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=910
+
+PREVIOUS: Dŵr-Y-Felyn Road to Main Road via Cloda Avenue & Ty'n
+ROUTE:    FR-BRYN-SU0002    Bryncoch        Cycling                                                                         Very Low Impact
+NEXT:     Yr Heol Road, Caerwern
+
+PARSED_SETTLEMENT='Bryncoch'
+PARSED_ROUTE_USE='Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-BRYN-W005
+PUBLISHED_ORDER=353
+IMPACT_CLASS=VERY_LOW
+MISSING_SETTLEMENT=YES
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=934
+
+PREVIOUS: Bryncoch                              Leiros Parc Drive to Penywern Road (A474) via Herons
+ROUTE:    FR-BRYN-W005                    Walking                                                                        Very Low Impact
+NEXT:     Way & Daphne Road, Rhydding
+
+PARSED_SETTLEMENT=''
+PARSED_ROUTE_USE='Walking'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-GCG-W001
+PUBLISHED_ORDER=361
+IMPACT_CLASS=VERY_LOW
+MISSING_SETTLEMENT=YES
+MISSING_DESCRIPTION=NO
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=952
+
+PREVIOUS: Gwaun Cae
+ROUTE:    FR-GCG-W001                     Walking               New Road, Tairgwaith                                     Very Low Impact
+NEXT:     Gurwen
+
+PARSED_SETTLEMENT=''
+PARSED_ROUTE_USE='Walking'
+PARSED_DESCRIPTION='New Road, Tairgwaith'
+
+========================================================================
+ROUTE_ID=FR-NEA-SU068
+PUBLISHED_ORDER=383
+IMPACT_CLASS=VERY_LOW
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=1000
+
+PREVIOUS: Ffordd Coed Darcy to Ffordd Amazon path, Llandarcy -
+ROUTE:    FR-NEA-SU068   Neath        Walking and Cycling                                                          Very Low Impact
+NEXT:     Jersey Marine
+
+PARSED_SETTLEMENT='Neath'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PON-SU022
+PUBLISHED_ORDER=394
+IMPACT_CLASS=VERY_LOW
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=1028
+
+PREVIOUS: Neath Road (A474), Rhos to Alltwen Hill, Alltwen via
+ROUTE:    FR-PON-SU022   Pontardawe    Walking and Cycling                                                          Very Low Impact
+NEXT:     Primrose Lane, path, Lon Y Wern & Heol Y Parc
+
+PARSED_SETTLEMENT='Pontardawe'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-SU095
+PUBLISHED_ORDER=404
+IMPACT_CLASS=VERY_LOW
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=1052
+
+PREVIOUS: A48 to Bridgend County Council Boundary (railway line)
+ROUTE:    FR-PT-SU095    Margam          Walking and Cycling                                                                Very Low Impact
+NEXT:     via Water Street (B4283)
+
+PARSED_SETTLEMENT='Margam'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-PT-SU116
+PUBLISHED_ORDER=406
+IMPACT_CLASS=VERY_LOW
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=1058
+
+PREVIOUS: Village Road to Moor Road allotments via traffic-free path
+ROUTE:    FR-PT-SU116    Port Talbot     Walking and Cycling                                                                Very Low Impact
+NEXT:     between Pentre Afan and Village Gardens
+
+PARSED_SETTLEMENT='Port Talbot'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-SKW-SU004
+PUBLISHED_ORDER=410
+IMPACT_CLASS=VERY_LOW
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=1068
+
+PREVIOUS: Crymlyn Road to Jersey Marine Junction North, Skewen
+ROUTE:    FR-SKW-SU004   Skewen          Walking and Cycling                                                                Very Low Impact
+NEXT:     via Cycle Way
+
+PARSED_SETTLEMENT='Skewen'
+PARSED_ROUTE_USE='Walking and Cycling'
+PARSED_DESCRIPTION=''
+
+========================================================================
+ROUTE_ID=FR-TON-W001
+PUBLISHED_ORDER=415
+IMPACT_CLASS=VERY_LOW
+MISSING_SETTLEMENT=NO
+MISSING_DESCRIPTION=YES
+CLASSIFICATION=POSSIBLE_WRAPPED_CONTINUATION_AFTER
+SOURCE_OCCURRENCE_N=1
+SOURCE_LINE_NO=1080
+
+PREVIOUS: Henfaes Road / Quarry Road junction to Tonnau Primary
+ROUTE:    FR-TON-W001    Tonna           Walking                                                                            Very Low Impact
+NEXT:     School via School Road
+
+PARSED_SETTLEMENT='Tonna'
+PARSED_ROUTE_USE='Walking'
+PARSED_DESCRIPTION=''
+
