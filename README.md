@@ -29,6 +29,10 @@ prioritisation model.
 - **415 of 416 routes** sit inside multi-route community-context ties, so a
   precise independent 1-to-416 route ranking is not defensible.
 
+![Community rank sensitivity across five weight scenarios](05_Output/figures/01_weight_sensitivity.svg)
+
+*Best-to-worst community ranks across five synthetic policy-weight scenarios. These ranges describe sensitivity to alternative weighting assumptions, not statistical confidence intervals or official route priorities.*
+
 See:
 
 - [`05_Output/REPORT.md`](05_Output/REPORT.md)
