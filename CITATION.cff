@@ -5,7 +5,9 @@ type: software
 authors:
   - family-names: Reading
     given-names: Mackenzie
-year: 2026
+version: "1.0.0"
+date-released: "2026-09-15"
+url: "https://github.com/mackenziereading19/NPT-Active-Travel-Prioritisation-Robustness-Audit/releases/tag/v1.0.0"
 license: MIT
 abstract: >-
   Independent reproducible audit of the robustness of public active-travel
